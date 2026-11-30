@@ -1,16 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -27 63 55" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <defs>
-    <linearGradient id="cookedshrimp" x2="70%" y2="100%" gradientUnits="objectBoundingBox">
-      <stop stop-color="#fff0c0" />
-      <stop offset=".35" stop-color="#ffb16c" />
-      <stop offset="1" stop-color="#ed6d4f" />
+    <linearGradient id="flesh" x1="11%" y1="0%" x2="76%" y2="100%">
+      <stop stop-color="#fff2d1"/>
+      <stop offset=".52" stop-color="#ffb481"/>
+      <stop offset="1" stop-color="#ea7557"/>
     </linearGradient>
-    <g id="prawn" stroke="#994e43" stroke-width="1.3">
-      <path d="M17-1q5-3 9-6 3 3-1 7l-4 4q6-2 10 1-4 6-13 6l-5-4z" fill="#ed8259" />
-      <path d="M14-2q0-9-10-11Q-8-15-13-6q-6 11 3 18 8 7 16-1 1-2 3-2 5 1 1 6-8 12-21 7-16-5-15-21 0-16 14-22 18-9 29 6 6 9 0 15-6 4-6-4z" fill="url(#cookedshrimp)" />
-      <path d="M9-17q-3 4-2 6M-1-19q-4 4-3 8m-9-5q-4 6-1 10m-8-2q-1 6 4 10m-5 2q1 6 7 9m0 1q5 3 9 3" fill="none" stroke="#db7957" stroke-width="2.2" />
-      <path d="M-15-12q6-8 14-8" stroke="#fff0c6" stroke-width="2.2" />
-    </g>
   </defs>
-  <use href="#prawn" />
+  <path d="M21-1C14 3 10-2 9-5 7-9 2-10-2-8c-6 2-8 8-4 12 4 6 13 7 20 4 5-2 8 1 6 6-2 6-9 10-18 10-16 0-27-9-28-21-1-11 6-20 15-24 10-5 23-3 30 4 7 7 10 13 2 16Z" fill="#47282f" opacity=".32" transform="translate(1 1.8)"/>
+  <path d="M21-1C14 3 10-2 9-5 7-9 2-10-2-8c-6 2-8 8-4 12 4 6 13 7 20 4 5-2 8 1 6 6-2 6-9 10-18 10-16 0-27-9-28-21-1-11 6-20 15-24 10-5 23-3 30 4 7 7 10 13 2 16Z" fill="url(#flesh)" stroke="#995045" stroke-width="1.4"/>
+  <path d="M16-17q-6 0-8 10M6-22q-7 4-6 12M-9-21q-4 4-3 10m-10-2q-4 7 1 12m-3 8q2 3 8 4m-2 7q6 0 10-3m1 8q6-1 9-5" stroke="#dc7b5d" stroke-width="1.8"/>
+  <path d="M-20-5q2-9 12-13m9-1q9-1 15 4M-14 14q7 5 15 4m9-2 4-1" stroke="#ffe6bd" stroke-width="2"/>
+  <path d="m-6-18 2-1m14 1 2 1m-31 23 1 2m1 5 2 1m23 4 2-1" stroke="#b95545" stroke-width="1.3" opacity=".82"/>
 </svg>

@@ -893,22 +893,23 @@ footer > span {
 .group2 .filmstill::before { background-image: url("img/story/roll2.webp?v=2"); border-width: 0 10.263158vh 0 26.842105vh; }
 .group3 .filmstill::before { background-image: url("img/story/roll3.webp?v=2"); border-width: 0 10.789474vh 0 27.368421vh; }
 .group4 .filmstill::before { background-image: url("img/story/roll4.webp?v=2"); border-width: 0 10.526316vh 0 27.368421vh; }
-.group5 .filmstill::before { background-image: url("img/story/roll5.webp?v=3"); border-width: 0 10.263158vh 0 23.684211vh; }
-.group6 .filmstill::before { background-image: url("img/story/roll6.webp?v=3"); border-width: 0 17.368421vh 20.789474vh 24.736842vh; }
-.group7 .filmstill::before { background-image: url("img/story/roll7.webp?v=3"); border-width: 4.210526vh 21.578947vh 18.947368vh 25.789474vh; }
-.group8 .filmstill::before { background-image: url("img/story/roll8.webp?v=3"); border-width: 4.736842vh 20.526316vh 8.684211vh 25.789474vh; }
-.group9 .filmstill::before { background-image: url("img/story/roll9.webp?v=3"); border-width: 12.105263vh 14.736842vh 7.631579vh 6.842105vh; }
-.group10 .filmstill::before { background-image: url("img/story/roll10.webp?v=3"); border-width: 15.263158vh 17.105263vh 7.894737vh 6.315789vh; }
-.group11 .filmstill::before { background-image: url("img/story/roll11.webp?v=3"); border-width: 15.263158vh 19.473684vh 10.526316vh 5.789474vh; }
-.group12 .filmstill::before { background-image: url("img/story/roll12.webp?v=3"); border-width: 15.263158vh 20.263158vh 11.052632vh 6.052632vh; }
-.group13 .filmstill::before { background-image: url("img/story/roll13.webp?v=3"); border-width: 15.263158vh 20.263158vh 11.052632vh 5.789474vh; }
+.group5 .filmstill::before { background-image: url("img/story/roll5.webp?v=4"); border-width: 0 10.263158vh 0 23.684211vh; }
+.group6 .filmstill::before { background-image: url("img/story/roll6.webp?v=4"); border-width: 0 17.368421vh 20.789474vh 24.736842vh; }
+.group7 .filmstill::before { background-image: url("img/story/roll7.webp?v=4"); border-width: 4.210526vh 21.578947vh 18.947368vh 25.789474vh; }
+.group8 .filmstill::before { background-image: url("img/story/roll8.webp?v=4"); border-width: 4.736842vh 20.526316vh 8.684211vh 25.789474vh; }
+.group9 .filmstill::before { background-image: url("img/story/roll9.webp?v=4"); border-width: 12.105263vh 14.736842vh 7.631579vh 6.842105vh; }
+.group10 .filmstill::before { background-image: url("img/story/roll10.webp?v=4"); border-width: 15.263158vh 17.105263vh 7.894737vh 6.315789vh; }
+.group11 .filmstill::before { background-image: url("img/story/roll11.webp?v=4"); border-width: 15.263158vh 19.473684vh 10.526316vh 5.789474vh; }
+.group12 .filmstill::before { background-image: url("img/story/roll12.webp?v=4"); border-width: 15.263158vh 20.263158vh 11.052632vh 6.052632vh; }
+.group13 .filmstill::before { background-image: url("img/story/roll13.webp?v=4"); border-width: 15.263158vh 20.263158vh 11.052632vh 5.789474vh; }
 .group14 .filmstill::before {
-    background-image: url("img/topshrimpfive.webp?v=3");
+    background-image: url("img/topshrimpfive.webp?v=4");
     background-size: 75.24% 75.24%;
     background-position: 20.77% 58.08%;
 }
 
 @media (max-aspect-ratio: 1/1) {
+    .filmstill { background: #fff; }
     .filmstill::before {
         left: 0;
         top: calc(60vh - 50vw);
@@ -920,16 +921,16 @@ footer > span {
     .group2 .filmstill::before { background-image: url("img/story/pocket2.webp?v=2"); border-width: 0 10vw 0 26.363636vw; }
     .group3 .filmstill::before { background-image: url("img/story/pocket3.webp?v=2"); border-width: 0 10vw 0 26.363636vw; }
     .group4 .filmstill::before { background-image: url("img/story/pocket4.webp?v=2"); border-width: 0 10vw 0 26.363636vw; }
-    .group5 .filmstill::before { background-image: url("img/story/pocket5.webp?v=3"); border-width: 0 10vw 0 23.181818vw; }
-    .group6 .filmstill::before { background-image: url("img/story/pocket6.webp?v=3"); border-width: 0 17.272727vw 20vw 24.090909vw; }
-    .group7 .filmstill::before { background-image: url("img/story/pocket7.webp?v=3"); border-width: 3.636364vw 20.909091vw 18.636364vw 25.454545vw; }
-    .group8 .filmstill::before { background-image: url("img/story/pocket8.webp?v=3"); border-width: 4.090909vw 20vw 8.181818vw 25.454545vw; }
-    .group9 .filmstill::before { background-image: url("img/story/pocket9.webp?v=3"); border-width: 11.363636vw 13.636364vw 6.363636vw 6.363636vw; }
-    .group10 .filmstill::before { background-image: url("img/story/pocket10.webp?v=3"); border-width: 14.545455vw 16.363636vw 7.727273vw 5.454545vw; }
-    .group11 .filmstill::before { background-image: url("img/story/pocket11.webp?v=3"); border-width: 14.545455vw 19.090909vw 10vw 5.454545vw; }
-    .group12 .filmstill::before { background-image: url("img/story/pocket12.webp?v=3"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
-    .group13 .filmstill::before { background-image: url("img/story/pocket13.webp?v=3"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
-    .group14 .filmstill::before { background-image: url("img/topshrimpfive720.webp?v=3"); }
+    .group5 .filmstill::before { background-image: url("img/story/pocket5.webp?v=4"); border-width: 0 10vw 0 23.181818vw; }
+    .group6 .filmstill::before { background-image: url("img/story/pocket6.webp?v=4"); border-width: 0 17.272727vw 20vw 24.090909vw; }
+    .group7 .filmstill::before { background-image: url("img/story/pocket7.webp?v=4"); border-width: 3.636364vw 20.909091vw 18.636364vw 25.454545vw; }
+    .group8 .filmstill::before { background-image: url("img/story/pocket8.webp?v=4"); border-width: 4.090909vw 20vw 8.181818vw 25.454545vw; }
+    .group9 .filmstill::before { background-image: url("img/story/pocket9.webp?v=4"); border-width: 11.363636vw 13.636364vw 6.363636vw 6.363636vw; }
+    .group10 .filmstill::before { background-image: url("img/story/pocket10.webp?v=4"); border-width: 14.545455vw 16.363636vw 7.727273vw 5.454545vw; }
+    .group11 .filmstill::before { background-image: url("img/story/pocket11.webp?v=4"); border-width: 14.545455vw 19.090909vw 10vw 5.454545vw; }
+    .group12 .filmstill::before { background-image: url("img/story/pocket12.webp?v=4"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
+    .group13 .filmstill::before { background-image: url("img/story/pocket13.webp?v=4"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
+    .group14 .filmstill::before { background-image: url("img/topshrimpfive720.webp?v=4"); }
 }
 
 .storycopy {
@@ -1568,13 +1569,6 @@ footer > span {
 
 .ordertotal {
     padding-top: .55em;
-}
-
-.stars {
-    color: #c62a59;
-    font-size: 1.3em;
-    margin-left: auto;
-    margin-right: .4em;
 }
 
 .srating {
@@ -2440,42 +2434,6 @@ footer > span {
     content: "3 / 3";
 }
 
-.burnreport:after {
-    content: "탄 재료 0 / 8";
-}
-
-.grillbad:checked ~ .kitchen .burnreport:after {
-    content: "탄 재료 1 / 8";
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .kitchen .burnreport:after {
-    content: "탄 재료 2 / 8";
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .kitchen .burnreport:after {
-    content: "탄 재료 3 / 8";
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .kitchen .burnreport:after {
-    content: "탄 재료 4 / 8";
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .kitchen .burnreport:after {
-    content: "탄 재료 5 / 8";
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .kitchen .burnreport:after {
-    content: "탄 재료 6 / 8";
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .kitchen .burnreport:after {
-    content: "탄 재료 7 / 8";
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .kitchen .burnreport:after {
-    content: "탄 재료 8 / 8";
-}
-
 #waiting:checked ~ .kitchen .waitingwords,
 #waiting:checked ~ .kitchen .acceptorder {
     display: block;
@@ -3252,126 +3210,6 @@ footer > span {
     content: "불 조절이 아쉬워";
 }
 
-.result:checked ~ .kitchen .guestverdict:after {
-    content: "“음… 오늘은 조금 아쉬워요.”";
-}
-
-.result:checked ~ .kitchen .srating:after {
-    content: "1 / 3";
-}
-
-.result:checked ~ .kitchen .stars:after {
-    content: "★☆☆";
-}
-
-.result:checked ~ .kitchen .guesthappyart {
-    display: none;
-}
-
-.result:checked ~ .kitchen .guestretryart {
-    display: block;
-}
-
-.edible:checked ~ .result:checked ~ .kitchen .guestverdict:after {
-    content: "“맛있어요! 잘 먹을게요.”";
-}
-
-.edible:checked ~ .result:checked ~ .kitchen .srating:after {
-    content: "2 / 3";
-}
-
-.edible:checked ~ .result:checked ~ .kitchen .stars:after {
-    content: "★★☆";
-}
-
-.edible:checked ~ .result:checked ~ .kitchen .guesthappyart {
-    display: block;
-}
-
-.edible:checked ~ .result:checked ~ .kitchen .guestretryart {
-    display: none;
-}
-
-.niceseared.result:checked ~ .kitchen .guestverdict:after {
-    content: "“맛있어요! 잘 먹을게요.”";
-}
-
-.niceseared.result:checked ~ .kitchen .srating:after {
-    content: "2 / 3";
-}
-
-.niceseared.result:checked ~ .kitchen .stars:after {
-    content: "★★☆";
-}
-
-.niceseared.result:checked ~ .kitchen .guesthappyart {
-    display: block;
-}
-
-.niceseared.result:checked ~ .kitchen .guestretryart {
-    display: none;
-}
-
-.perfectnoodle:checked ~ .resultgreat:checked ~ .kitchen .guestverdict:after {
-    content: "“이거다! 다음에도 이걸로 주세요.”";
-}
-
-.perfectnoodle:checked ~ .resultgreat:checked ~ .kitchen .srating:after {
-    content: "3 / 3";
-}
-
-.perfectnoodle:checked ~ .resultgreat:checked ~ .kitchen .stars:after {
-    content: "★★★";
-}
-
-.perfectnoodle:checked ~ .resultgreat:checked ~ .kitchen .guesthappyart {
-    display: block;
-}
-
-.perfectnoodle:checked ~ .resultgreat:checked ~ .kitchen .guestretryart {
-    display: none;
-}
-
-.perfectnoodle:checked ~ .grillbad:checked ~ .resultgreat:checked ~ .kitchen .guestverdict:after {
-    content: "“맛있어요! 잘 먹을게요.”";
-}
-
-.perfectnoodle:checked ~ .grillbad:checked ~ .resultgreat:checked ~ .kitchen .srating:after {
-    content: "2 / 3";
-}
-
-.perfectnoodle:checked ~ .grillbad:checked ~ .resultgreat:checked ~ .kitchen .stars:after {
-    content: "★★☆";
-}
-
-.perfectnoodle:checked ~ .grillbad:checked ~ .resultgreat:checked ~ .kitchen .guesthappyart {
-    display: block;
-}
-
-.perfectnoodle:checked ~ .grillbad:checked ~ .resultgreat:checked ~ .kitchen .guestretryart {
-    display: none;
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .result:checked ~ .kitchen .guestverdict:after {
-    content: "“음… 오늘은 조금 아쉬워요.”";
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .result:checked ~ .kitchen .srating:after {
-    content: "1 / 3";
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .result:checked ~ .kitchen .stars:after {
-    content: "★☆☆";
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .result:checked ~ .kitchen .guesthappyart {
-    display: none;
-}
-
-.grillbad:checked ~ .grillbad:checked ~ .grillbad:checked ~ .result:checked ~ .kitchen .guestretryart {
-    display: block;
-}
-
 .result:checked ~ .kitchen .guestwaitingart {
     display: none;
 }
@@ -3449,7 +3287,7 @@ footer > span {
     .restphoto {
         width: 100%;
         padding-bottom: 100%;
-        background: url("img/topshrimpfive.webp?v=3") center / contain no-repeat;
+        background: url("img/topshrimpfive.webp?v=4") center / contain no-repeat;
     }
     
     .storyrest a {display: block; text-align: center; color: #a70b48; font-weight: bold;}
@@ -3606,26 +3444,38 @@ footer > span {
     color: white;
     font: bold 24px/1 sans-serif;
 }
-.seasonstation .stirpoint { cursor: grab; }
-.stirpoint {
-    width: 18%;
-    height: 15%;
-    min-width: 46px;
-    min-height: 46px;
+.mixcontrol {
+    left: 54%;
+    top: 35%;
+    width: 30%;
+    height: 34%;
+    min-width: 48px;
+    min-height: 48px;
     transform: translate(-50%, -50%);
 }
-.pointone { left: 64%; top: 26%; }
-.pointtwo { left: 59%; top: 68%; }
-.pointthree { left: 20%; top: 47%; }
-.pointtwo .seasonarrow { top: auto; bottom: -5px; }
-.pointthree .seasonarrow { right: auto; left: -8px; }
+.mixcue {
+    display: block;
+    position: absolute;
+    right: 3%;
+    top: 16%;
+    width: 1.48em;
+    height: 1.48em;
+    border: 2px solid #fff2c8;
+    border-radius: 50%;
+    background: #651d37;
+    color: #fff1c8;
+    box-shadow: 0 2px 0 #391523;
+    font: bold 25px/1.48 sans-serif;
+    text-align: center;
+}
+.mixcontrol:active .mixcue { transform: scale(.90); }
 .stirtool {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    transform-origin: 45% 44.64%;
+    transform-origin: 44.77% 44.64%;
 }
 .saucestream {
     position: absolute;
@@ -3638,44 +3488,35 @@ footer > span {
     transform-origin: top center;
 }
 .seasonstate:checked { visibility: hidden !important; }
-#combine:checked ~ #sauce:not(:checked),
-#sauce:checked ~ #stirone:not(:checked),
-#stirone:checked ~ #stirtwo:not(:checked),
-#stirtwo:checked ~ #stirthree:not(:checked),
-#stirthree:checked ~ #cutone:not(:checked),
+.saucegrade:checked ~ #mix:not(:checked),
+#mix:checked ~ #cutone:not(:checked),
 #cutone:checked ~ #cuttwo:not(:checked),
 #cuttwo:checked ~ #toss:not(:checked) { visibility: visible; }
 form:valid > #toss { visibility: hidden !important; }
 #combine:checked ~ .kitchen .panpasta { display: block; }
 #combine:checked ~ .kitchen .shrimpwords,
 #combine:checked ~ .kitchen .squeezebottle { display: none; }
-#combine:checked ~ #sauce:not(:checked) ~ .kitchen .saucewords,
-#combine:checked ~ #sauce:not(:checked) ~ .kitchen .sauceaction,
-#sauce:checked ~ #stirthree:not(:checked) ~ .kitchen .stirwords,
-#sauce:checked ~ #stirthree:not(:checked) ~ .kitchen .stirtool,
-#sauce:checked ~ #stirone:not(:checked) ~ .kitchen .pointone,
-#stirone:checked ~ #stirtwo:not(:checked) ~ .kitchen .pointtwo,
-#stirtwo:checked ~ #stirthree:not(:checked) ~ .kitchen .pointthree,
-#stirthree:checked ~ #toss:not(:checked) ~ .kitchen .chiliwords,
-#stirthree:checked ~ #toss:not(:checked) ~ .kitchen .chiliprep { display: block; }
+#combine:checked ~ #sauce:not(:checked) ~ #sauceoff:not(:checked) ~ .kitchen .saucewords,
+#combine:checked ~ #sauce:not(:checked) ~ #sauceoff:not(:checked) ~ .kitchen .sauceaction,
+#combine:checked ~ #sauce:not(:checked) ~ #sauceoff:not(:checked) ~ .kitchen .saucemeter,
+.saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .stirwords,
+.saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .stirtool,
+.saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .mixcontrol,
+#mix:checked ~ #toss:not(:checked) ~ .kitchen .chiliwords,
+#mix:checked ~ #toss:not(:checked) ~ .kitchen .chiliprep { display: block; }
 #great:checked ~ .kitchen .chiliwords, #okay:checked ~ .kitchen .chiliwords, #miss:checked ~ .kitchen .chiliwords,
 #great:checked ~ .kitchen .chiliprep, #okay:checked ~ .kitchen .chiliprep, #miss:checked ~ .kitchen .chiliprep { display: none !important; }
-#sauce:focus ~ .kitchen .sauceaction, #stirone:focus ~ .kitchen .pointone, #stirtwo:focus ~ .kitchen .pointtwo,
-#stirthree:focus ~ .kitchen .pointthree, #cutone:focus ~ .kitchen .firstcut, #cuttwo:focus ~ .kitchen .nextcut, #toss:focus ~ .kitchen .boardtip { outline: 3px dashed #983747; }
-#stirone:checked ~ .kitchen .stirtool { transform: rotate(100deg); }
-#stirtwo:checked ~ .kitchen .stirtool { transform: rotate(215deg); }
-#sauce:checked ~ .kitchen .sauceswirl { display: block; opacity: .94; }
-#stirone:checked ~ .kitchen .sauceswirl { opacity: .67; }
-#stirtwo:checked ~ .kitchen .sauceswirl { opacity: .36; }
-#stirthree:checked ~ .kitchen .sauceswirl { opacity: 0; }
-.panpasta, .saucedpasta, .sauceswirl { transform-origin: 45% 47%; }
-#sauce:checked ~ .kitchen .saucedpasta { display: block; opacity: .07; }
-#stirone:checked ~ .kitchen .saucedpasta { opacity: .34; }
-#stirtwo:checked ~ .kitchen .saucedpasta { opacity: .71; }
-#stirthree:checked ~ .kitchen .saucedpasta { opacity: 1; }
-#stirone:checked ~ .kitchen .panpasta, #stirone:checked ~ .kitchen .saucedpasta, #stirone:checked ~ .kitchen .sauceswirl { transform: scaleY(.76) rotate(82deg) scaleY(1.32); }
-#stirtwo:checked ~ .kitchen .panpasta, #stirtwo:checked ~ .kitchen .saucedpasta, #stirtwo:checked ~ .kitchen .sauceswirl { transform: scaleY(.76) rotate(170deg) scaleY(1.32); }
-#stirthree:checked ~ .kitchen .panpasta, #stirthree:checked ~ .kitchen .saucedpasta, #stirthree:checked ~ .kitchen .sauceswirl { transform: scaleY(.76) rotate(250deg) scaleY(1.32); }
+.saucegrade:focus ~ .kitchen .sauceaction,
+#mix:focus ~ .kitchen .mixcontrol,
+#cutone:focus ~ .kitchen .firstcut,
+#cuttwo:focus ~ .kitchen .nextcut,
+#toss:focus ~ .kitchen .boardtip { outline: 3px dashed #983747; }
+.saucegrade:checked ~ .kitchen .sauceswirl { display: block; opacity: .94; }
+.saucegrade:checked ~ .kitchen .saucedpasta { display: block; opacity: .07; }
+#mix:checked ~ .kitchen .sauceswirl,
+#mix:checked ~ .kitchen .panpasta { opacity: 0; }
+#mix:checked ~ .kitchen .saucedpasta { opacity: 1; }
+.panpasta, .saucedpasta, .sauceswirl { transform-origin: 44.77% 44.64%; }
 #toss:checked ~ .kitchen .saucedpasta { animation: searcolor 2.4s linear both !important; animation-play-state: paused !important; }
 #toss:checked ~ .heatgrip:active ~ .kitchen .saucedpasta, #toss:checked ~ #heatmobile:checked ~ .kitchen .saucedpasta { animation-play-state: running !important; }
 #toss:checked ~ .kitchen .chiliflakes, .result:checked ~ .kitchen .chiliflakes { display: block; }
@@ -3684,8 +3525,8 @@ form:valid > #toss { visibility: hidden !important; }
     background: #fed0b6;
     color: #902442;
 }
-#combine:checked ~ #stirthree:not(:checked) ~ .ordersteps li:nth-child(3),
-#stirthree:checked ~ #toss:not(:checked) ~ #great:not(:checked) ~ #okay:not(:checked) ~ #miss:not(:checked) ~ .ordersteps li:nth-child(3) {
+#combine:checked ~ #mix:not(:checked) ~ .ordersteps li:nth-child(3),
+#mix:checked ~ #toss:not(:checked) ~ #great:not(:checked) ~ #okay:not(:checked) ~ #miss:not(:checked) ~ .ordersteps li:nth-child(3) {
     background: #52142b;
     color: #fff4df;
 }
@@ -3711,12 +3552,12 @@ form:valid > #toss { visibility: hidden !important; }
 }
 .chiliknife {
     position: absolute;
-    left: 28%;
-    top: 0;
-    width: 30%;
-    height: 64%;
-    object-fit: fill;
-    transform-origin: 80% 13%;
+    left: 41%;
+    top: 52%;
+    width: 52%;
+    height: auto;
+    transform: translate(-50%, -76%) rotate(-59deg);
+    transform-origin: 50% 76%;
 }
 .chiliprep label, .tipcaption { display: none; }
 .chiliprep label {
@@ -3726,29 +3567,30 @@ form:valid > #toss { visibility: hidden !important; }
     transform: translate(-50%, -50%);
 }
 .knifetarget { width: 28%; height: 48%; }
-.firstcut { left: 46%; top: 30%; }
-.nextcut { left: 68%; top: 26%; }
+.firstcut { left: 51%; top: 38%; }
+.nextcut { left: 65%; top: 34%; }
 .boardtip { left: 90%; top: 35%; width: 23%; height: 47%; }
 .boardtip .seasonarrow { top: auto; right: -6px; bottom: -9px; }
-#stirthree:checked ~ #cutone:not(:checked) ~ .kitchen .firstcut,
+#mix:checked ~ #cutone:not(:checked) ~ .kitchen .firstcut,
 #cutone:checked ~ #cuttwo:not(:checked) ~ .kitchen .nextcut,
 #cuttwo:checked ~ #toss:not(:checked) ~ .kitchen .boardtip,
 #cuttwo:checked ~ .kitchen .tipcaption { display: block; }
 #cutone:checked ~ .kitchen .cuttingboard { background-position: 33.3333% center; }
-#cutone:checked ~ .kitchen .chiliknife { left: 49%; top: -4%; }
+#cutone:checked ~ .kitchen .chiliknife { left: 55%; top: 47%; }
 #cuttwo:checked ~ .kitchen .cuttingboard { background-position: 66.6667% center; }
 #cuttwo:checked ~ .kitchen .chiliknife,
 #cuttwo:checked ~ .kitchen .chopcaption { display: none; }
 @keyframes firstchop {
-    0% { transform: translate(-58%, -9%) rotate(-18deg); }
-    24%, 40% { transform: translate(-57%, 10%) rotate(5deg); }
-    80% { transform: translate(0, -8%) rotate(-8deg); }
-    100% { transform: none; }
+    0% { transform: translate(-77%, -62%) rotate(-59deg); }
+    32% { transform: translate(-77%, -53%) rotate(-50deg); }
+    62% { transform: translate(-76%, -87%) rotate(-63deg); }
+    100% { transform: translate(-50%, -76%) rotate(-59deg); }
 }
 @keyframes secondchop {
-    0% { opacity: 1; transform: translateY(-8%) rotate(-12deg); }
-    32% { opacity: 1; transform: translateY(10%) rotate(6deg); }
-    100% { opacity: 0; transform: translate(4%, -16%) rotate(-12deg); }
+    0% { opacity: 1; transform: translate(-50%, -76%) rotate(-59deg); }
+    35% { opacity: 1; transform: translate(-50%, -65%) rotate(-50deg); }
+    58% { opacity: 1; transform: translate(-50%, -62%) rotate(-52deg); }
+    100% { opacity: 0; transform: translate(-41%, -107%) rotate(-60deg); }
 }
 @keyframes boardempty {
     0%, 36% { background-position: 66.6667% center; }
@@ -3786,12 +3628,42 @@ form:valid > #toss { visibility: hidden !important; }
     to { opacity: .94; }
 }
 @media (prefers-reduced-motion: no-preference) {
-    #sauce:checked ~ #stirone:not(:checked) ~ .kitchen .poursauce { display: block; animation: sauceangle .7s ease-in-out both; }
-    #sauce:checked ~ #stirone:not(:checked) ~ .kitchen .saucestream { display: block; animation: saucejet .7s ease-in-out both; }
-    #sauce:checked ~ #stirone:not(:checked) ~ .kitchen .sauceswirl { animation: swirlarrival .56s ease-out both; }
+    .saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .poursauce { display: block; animation: sauceangle .7s ease-in-out both; }
+    .saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .saucestream { display: block; animation: saucejet .7s ease-in-out both; }
+    .saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .sauceswirl { animation: swirlarrival .56s ease-out both; }
     #toss:checked ~ .kitchen .chiliflakes { animation: chiliarrival .72s ease-out both; }
-    .stirtool, .panpasta, .saucedpasta, .sauceswirl { transition: transform .45s cubic-bezier(.23,.72,.35,1), opacity .4s ease-in-out; }
+    #mix:checked ~ #cutone:not(:checked) ~ .kitchen .stirtool {
+        display: block;
+        animation: chopstickturn 1s cubic-bezier(.34,.08,.18,1) both;
+    }
+    #mix:checked ~ #cutone:not(:checked) ~ .kitchen .panpasta,
+    #mix:checked ~ #cutone:not(:checked) ~ .kitchen .saucedpasta,
+    #mix:checked ~ #cutone:not(:checked) ~ .kitchen .sauceswirl {
+        animation: noodlewinding 1s cubic-bezier(.34,.08,.18,1) both;
+        transition: opacity .82s ease-in-out;
+    }
+    #mix:checked ~ #cutone:not(:checked),
+    #mix:checked ~ #cutone:not(:checked) ~ .kitchen .chiliwords,
+    #mix:checked ~ #cutone:not(:checked) ~ .kitchen .chiliprep {
+        animation: prepafterturn 1s steps(1, end) both;
+    }
     .seasonarrow { animation: stirguide .84s ease-in-out infinite alternate; }
+}
+@keyframes chopstickturn {
+    0% { opacity: 1; transform: rotate(0deg); }
+    81% { opacity: 1; transform: rotate(364deg); }
+    91% { opacity: 1; transform: rotate(358deg); }
+    100% { opacity: 0; transform: rotate(360deg) translate(7%, -7%); }
+}
+@keyframes noodlewinding {
+    0% { transform: scaleY(.78) rotate(0deg) scaleY(1.282); }
+    24% { transform: scaleY(.78) rotate(72deg) scale(.85) scaleY(1.282); }
+    81% { transform: scaleY(.78) rotate(354deg) scale(.91) scaleY(1.282); }
+    100% { transform: scaleY(.78) rotate(360deg) scaleY(1.282); }
+}
+@keyframes prepafterturn {
+    from { visibility: hidden; }
+    to { visibility: visible; }
 }
 @keyframes stirguide {
     from { transform: translateY(-3px); }
@@ -3959,5 +3831,135 @@ form:valid > #toss { visibility: hidden !important; }
 }
 
 @media (max-width: 800px) and (prefers-reduced-motion: reduce) {
-    .restphoto { background-image: url("img/topshrimpfive720.webp?v=3"); }
+    .restphoto { background-image: url("img/topshrimpfive720.webp?v=4"); }
 }
+
+.sauceaction > img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+.saucemeter {
+    display: none;
+    position: absolute;
+    z-index: 3;
+    top: 35%;
+    left: 50%;
+    width: 22%;
+    min-width: 92px;
+    height: 12px;
+    border: 2px solid #652638;
+    border-radius: 12px;
+    transform: translateX(-50%);
+    pointer-events: none;
+    background: linear-gradient(to right, #fff4db 35%, #ffc64f 35%, #ffc64f 64%, #fff4db 64%);
+}
+
+.saucemeter i {
+    position: absolute;
+    top: -2px;
+    left: 0;
+    width: 4px;
+    height: 12px;
+    border-radius: 3px;
+    background: #85234c;
+    animation: saucelevel 2.8s linear infinite !important;
+}
+
+.saucepick {
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+
+#combine:checked ~ #sauce:not(:checked) ~ #sauceoff:not(:checked) ~ .kitchen .sauceplain,
+#combine:checked ~ #sauceoff:indeterminate {
+    animation: sauceother 2.8s steps(1,end) infinite !important;
+}
+
+#combine:checked ~ #sauce:not(:checked) ~ #sauceoff:not(:checked) ~ .kitchen .saucegold,
+#combine:checked ~ #sauce:indeterminate {
+    animation: saucewindow 2.8s steps(1,end) infinite !important;
+}
+
+.saucegrade:focus:indeterminate, .saucepick:active { visibility: visible !important; }
+.saucepick:active { z-index: 2; }
+.saucegrade:focus ~ .kitchen .saucemeter i,
+.saucegrade:focus ~ .kitchen .saucepick { animation-play-state: paused !important; }
+
+@keyframes saucelevel {
+    from { left: 0; }
+    to { left: 100%; }
+}
+@keyframes saucewindow {
+    0%, 64%, 100% { visibility: hidden; }
+    35% { visibility: visible; }
+}
+@keyframes sauceother {
+    0%, 64%, 100% { visibility: visible; }
+    35% { visibility: hidden; }
+}
+
+.orderreceipt { counter-reset: rating; }
+.orderreceipt dd::before {
+    content: "☆";
+    display: inline-block;
+    min-width: 1.4em;
+    color: #74554f;
+}
+
+.perfectnoodle:checked ~ .kitchen .noodlereport::before,
+.kitchen .prawnreport::before,
+.kitchen .garlicreport::before,
+#sauce:checked ~ .kitchen .saucereport::before,
+#great:checked ~ .kitchen .heatreport::before {
+    content: "★";
+    color: #b51c4f;
+    counter-increment: rating;
+}
+
+.grillbad.shrimpcount:checked ~ .kitchen .prawnreport::before,
+.grillbad.garliccount:checked ~ .kitchen .garlicreport::before {
+    content: "☆";
+    color: #74554f;
+    counter-increment: none;
+}
+
+.prawnreport::after, .garlicreport::after { content: "노릇하게 익었어"; }
+.grillbad.shrimpcount:checked ~ .kitchen .prawnreport::after,
+.grillbad.garliccount:checked ~ .kitchen .garlicreport::after { content: "탄 재료가 있어"; }
+#sauce:checked ~ .kitchen .saucereport::after { content: "양념이 딱 좋아"; }
+#sauceoff:checked ~ .kitchen .saucereport::after { content: "소스 양이 아쉬워"; }
+.srating::after { content: counter(rating) " / 5"; }
+.retryreaction, .happyreaction { display: none; }
+.result:checked ~ .kitchen .happyreaction { display: block; }
+
+.failednoodle:checked ~ .grillbad.shrimpcount:checked ~ .result:checked ~ .kitchen .happyreaction,
+.failednoodle:checked ~ .grillbad.garliccount:checked ~ .result:checked ~ .kitchen .happyreaction,
+.failednoodle:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .happyreaction,
+.failednoodle:checked ~ .failedheat:checked ~ .kitchen .happyreaction,
+.grillbad.shrimpcount:checked ~ .grillbad.garliccount:checked ~ .result:checked ~ .kitchen .happyreaction,
+.grillbad.shrimpcount:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .happyreaction,
+.grillbad.shrimpcount:checked ~ .failedheat:checked ~ .kitchen .happyreaction,
+.grillbad.garliccount:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .happyreaction,
+.grillbad.garliccount:checked ~ .failedheat:checked ~ .kitchen .happyreaction,
+#sauceoff:checked ~ .failedheat:checked ~ .kitchen .happyreaction {
+    display: none;
+}
+
+.failednoodle:checked ~ .grillbad.shrimpcount:checked ~ .result:checked ~ .kitchen .retryreaction,
+.failednoodle:checked ~ .grillbad.garliccount:checked ~ .result:checked ~ .kitchen .retryreaction,
+.failednoodle:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .retryreaction,
+.failednoodle:checked ~ .failedheat:checked ~ .kitchen .retryreaction,
+.grillbad.shrimpcount:checked ~ .grillbad.garliccount:checked ~ .result:checked ~ .kitchen .retryreaction,
+.grillbad.shrimpcount:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .retryreaction,
+.grillbad.shrimpcount:checked ~ .failedheat:checked ~ .kitchen .retryreaction,
+.grillbad.garliccount:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .retryreaction,
+.grillbad.garliccount:checked ~ .failedheat:checked ~ .kitchen .retryreaction,
+#sauceoff:checked ~ .failedheat:checked ~ .kitchen .retryreaction {
+    display: block;
+}
+
