@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Wok Shift · MOSI 푸드트럭</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body class="truckpage">
 <header>
@@ -20,30 +20,39 @@
         <p>MOSI 푸드트럭<br><strong>새우 칠리 갈릭 볶음면</strong></p>
     </div>
     <form class="truckgame" aria-label="푸드트럭 조리 게임" autocomplete="off">
-        <input id="waiting" type="radio" name="cook" checked hidden class="statecontrol">
-        <input type="radio" id="noodle" name="cook" aria-label="벨을 눌러 주문 받기" class="statecontrol">
+        <input id="waiting" type="radio" name="ticket" checked hidden class="statecontrol">
+        <input type="radio" id="noodle" name="ticket" aria-label="벨을 눌러 주문 받기" class="statecontrol ticket drawone">
+        <input type="radio" id="ticketb" name="ticket" aria-label="벨을 눌러 주문 받기" class="statecontrol ticket drawtwo">
+        <input type="radio" id="ticketc" name="ticket" aria-label="벨을 눌러 주문 받기" class="statecontrol ticket drawthree">
+        <input type="radio" id="ticketd" name="ticket" aria-label="벨을 눌러 주문 받기" class="statecontrol ticket drawfour">
+        <input type="radio" id="rawstage" name="cook" checked hidden>
         <input type="checkbox" id="liftlock" aria-label="스페이스로 면 익힘 고정, 탭으로 면 건지기" class="statecontrol">
         <input id="shrimp" type="radio" name="cook" aria-label="집게로 면 건지기" class="statecontrol doneness edible perfectnoodle">
         <input id="soft" type="radio" name="cook" aria-label="집게로 면 건지기" class="statecontrol doneness edible">
         <input id="firm" type="radio" name="cook" aria-label="집게로 면 건지기" class="statecontrol doneness">
-        <input id="prawn1" type="radio" name="prawn1side" aria-label="첫 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount">
-        <input id="burnprawn1" type="radio" name="prawn1side" aria-label="탄 새우 뒤집기 · 첫 번째 새우" class="statecontrol grillbad ingredient shrimpcount">
-        <input id="prawn2" type="radio" name="prawn2side" aria-label="두 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount">
-        <input id="burnprawn2" type="radio" name="prawn2side" aria-label="탄 새우 뒤집기 · 두 번째 새우" class="statecontrol grillbad ingredient shrimpcount">
-        <input id="prawn3" type="radio" name="prawn3side" aria-label="세 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount">
-        <input id="burnprawn3" type="radio" name="prawn3side" aria-label="탄 새우 뒤집기 · 세 번째 새우" class="statecontrol grillbad ingredient shrimpcount">
-        <input id="prawn4" type="radio" name="prawn4side" aria-label="네 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount">
-        <input id="burnprawn4" type="radio" name="prawn4side" aria-label="탄 새우 뒤집기 · 네 번째 새우" class="statecontrol grillbad ingredient shrimpcount">
-        <input id="prawn5" type="radio" name="prawn5side" aria-label="다섯 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount">
-        <input id="burnprawn5" type="radio" name="prawn5side" aria-label="탄 새우 뒤집기 · 다섯 번째 새우" class="statecontrol grillbad ingredient shrimpcount">
-        <input id="garlic1" type="radio" name="garlic1side" aria-label="첫 번째 마늘 뒤집기" class="statecontrol grillgood ingredient garliccount">
-        <input id="burngarlic1" type="radio" name="garlic1side" aria-label="탄 마늘 뒤집기 · 첫 번째 마늘" class="statecontrol grillbad ingredient garliccount">
-        <input id="garlic2" type="radio" name="garlic2side" aria-label="두 번째 마늘 뒤집기" class="statecontrol grillgood ingredient garliccount">
-        <input id="burngarlic2" type="radio" name="garlic2side" aria-label="탄 마늘 뒤집기 · 두 번째 마늘" class="statecontrol grillbad ingredient garliccount">
-        <input id="garlic3" type="radio" name="garlic3side" aria-label="세 번째 마늘 뒤집기" class="statecontrol grillgood ingredient garliccount">
-        <input id="burngarlic3" type="radio" name="garlic3side" aria-label="탄 마늘 뒤집기 · 세 번째 마늘" class="statecontrol grillbad ingredient garliccount">
-        <input id="toss" type="radio" name="finish" aria-label="건져 둔 면을 팬에 합치기" class="statecontrol finishstate">
-        <button class="heatgrip" type="button" aria-label="팬 손잡이를 누르고 있다가 놓아서 불맛 조절하기"></button>
+        <input id="prawn1" type="radio" name="prawn1side" aria-label="첫 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount batch1">
+        <input id="burnprawn1" type="radio" name="prawn1side" aria-label="탄 새우 뒤집기 · 첫 번째 새우" class="statecontrol grillbad ingredient shrimpcount batch1">
+        <input id="prawn2" type="radio" name="prawn2side" aria-label="두 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount batch2">
+        <input id="burnprawn2" type="radio" name="prawn2side" aria-label="탄 새우 뒤집기 · 두 번째 새우" class="statecontrol grillbad ingredient shrimpcount batch2">
+        <input id="prawn3" type="radio" name="prawn3side" aria-label="세 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount batch3">
+        <input id="burnprawn3" type="radio" name="prawn3side" aria-label="탄 새우 뒤집기 · 세 번째 새우" class="statecontrol grillbad ingredient shrimpcount batch3">
+        <input id="prawn4" type="radio" name="prawn4side" aria-label="네 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount batch4">
+        <input id="burnprawn4" type="radio" name="prawn4side" aria-label="탄 새우 뒤집기 · 네 번째 새우" class="statecontrol grillbad ingredient shrimpcount batch4">
+        <input id="prawn5" type="radio" name="prawn5side" aria-label="다섯 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount batch5">
+        <input id="burnprawn5" type="radio" name="prawn5side" aria-label="탄 새우 뒤집기 · 다섯 번째 새우" class="statecontrol grillbad ingredient shrimpcount batch5">
+        <input id="garlic1" type="radio" name="garlic1side" aria-label="첫 번째 마늘 뒤집기" class="statecontrol grillgood ingredient garliccount batch6">
+        <input id="burngarlic1" type="radio" name="garlic1side" aria-label="탄 마늘 뒤집기 · 첫 번째 마늘" class="statecontrol grillbad ingredient garliccount batch6">
+        <input id="garlic2" type="radio" name="garlic2side" aria-label="두 번째 마늘 뒤집기" class="statecontrol grillgood ingredient garliccount batch7">
+        <input id="burngarlic2" type="radio" name="garlic2side" aria-label="탄 마늘 뒤집기 · 두 번째 마늘" class="statecontrol grillbad ingredient garliccount batch7">
+        <input id="garlic3" type="radio" name="garlic3side" aria-label="세 번째 마늘 뒤집기" class="statecontrol grillgood ingredient garliccount batch8">
+        <input id="burngarlic3" type="radio" name="garlic3side" aria-label="탄 마늘 뒤집기 · 세 번째 마늘" class="statecontrol grillbad ingredient garliccount batch8">
+        <input id="combine" type="checkbox" class="statecontrol seasonstate finishstate" aria-label="건져 둔 면을 팬에 합치기">
+        <input id="sauce" type="checkbox" class="statecontrol seasonstate" aria-label="소스병으로 칠리 갈릭 소스 붓기">
+        <input id="stirone" type="checkbox" class="statecontrol seasonstate" aria-label="오른쪽 위 젓가락으로 면 젓기">
+        <input id="stirtwo" type="checkbox" class="statecontrol seasonstate" aria-label="오른쪽 아래 젓가락으로 면 젓기">
+        <input id="stirthree" type="checkbox" class="statecontrol seasonstate" aria-label="왼쪽 젓가락으로 면 젓기">
+        <input id="toss" type="radio" name="finish" required aria-label="고추통을 흔들어 고추 뿌리기" class="statecontrol finishstate">
+        <button class="heatgrip" type="button" aria-label="팬 손잡이를 누르고 있다가 놓아서 불맛 조절하기"><span class="gripcue" aria-hidden="true"><b>꾹</b><i></i></span></button>
         <input id="heatmobile" type="checkbox" aria-label="팬 손잡이로 불 켜기 또는 끄기" class="statecontrol">
         <input id="great" type="radio" name="finish" aria-label="완성한 한 그릇 건네기" class="statecontrol finishstate result resultgreat niceseared">
         <input id="okay" type="radio" name="finish" aria-label="완성한 한 그릇 건네기" class="statecontrol finishstate result resultok niceseared">
@@ -71,6 +80,9 @@
                                 <img class="panliquid" src="img/game/water.svg" alt="">
                                 <img class="potbubbles" src="img/game/bubbles.svg" alt="">
                                 <img class="panpasta" src="img/game/pasta.svg" alt="">
+                                <img class="saucedpasta" src="img/game/saucedpasta.svg" alt="">
+                                <img class="sauceswirl" src="img/game/sauceswirl.svg" alt="">
+                                <img class="chiliflakes" src="img/game/chiliflakes.svg" alt="">
                                 <img class="panfinish" src="img/game/garnish.svg" alt="">
                             </div>
                         </div>
@@ -78,55 +90,66 @@
                         <img class="noodleskimmer" src="img/game/skimmer.svg" alt="" aria-hidden="true" draggable="false">
                         <img class="wokmotion" src="img/game/tossmotion.svg" alt="" aria-hidden="true" draggable="false">
                     </div>
+                    <div class="seasonstation">
+                        <label class="sauceaction" for="sauce"><img src="img/game/squeezebottle.svg" alt=""><span class="seasonarrow">↓</span></label>
+                        <img class="poursauce" src="img/game/squeezebottle.svg" alt="">
+                        <span class="saucestream"></span>
+                        <img class="stirtool" src="img/game/chopsticks.svg" alt="">
+                        <label class="stirpoint pointone" for="stirone"><span class="seasonarrow">↙</span></label>
+                        <label class="stirpoint pointtwo" for="stirtwo"><span class="seasonarrow">↖</span></label>
+                        <label class="stirpoint pointthree" for="stirthree"><span class="seasonarrow">↘</span></label>
+                        <label class="chiliaction" for="toss"><img src="img/game/chilijar.svg" alt=""><span class="seasonarrow">↓</span></label>
+                        <img class="pepperpour" src="img/game/chilijar.svg" alt="">
+                    </div>
                     <div class="skimmercontrol" aria-hidden="true">
                         <label class="pickperfect" for="shrimp"></label>
                         <label class="pickgood" for="soft"></label>
                         <label class="pickmiss" for="firm"></label>
                     </div>
                     <div class="prawnfield">
-                        <div class="grillitem foodprawn1 shrimpitem">
+                        <div class="grillitem batch1 foodprawn1 shrimpitem">
                             <img class="grillfood" src="img/game/prawn.svg" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
                             <label class="grillgood" for="prawn1"></label>
                             <label class="grillbad" for="burnprawn1"></label>
                         </div>
-                        <div class="grillitem foodprawn2 shrimpitem">
+                        <div class="grillitem batch2 foodprawn2 shrimpitem">
                             <img class="grillfood" src="img/game/prawn.svg" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
                             <label class="grillgood" for="prawn2"></label>
                             <label class="grillbad" for="burnprawn2"></label>
                         </div>
-                        <div class="grillitem foodprawn3 shrimpitem">
+                        <div class="grillitem batch3 foodprawn3 shrimpitem">
                             <img class="grillfood" src="img/game/prawn.svg" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
                             <label class="grillgood" for="prawn3"></label>
                             <label class="grillbad" for="burnprawn3"></label>
                         </div>
-                        <div class="grillitem foodprawn4 shrimpitem">
+                        <div class="grillitem batch4 foodprawn4 shrimpitem">
                             <img class="grillfood" src="img/game/prawn.svg" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
                             <label class="grillgood" for="prawn4"></label>
                             <label class="grillbad" for="burnprawn4"></label>
                         </div>
-                        <div class="grillitem foodprawn5 shrimpitem">
+                        <div class="grillitem batch5 foodprawn5 shrimpitem">
                             <img class="grillfood" src="img/game/prawn.svg" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
                             <label class="grillgood" for="prawn5"></label>
                             <label class="grillbad" for="burnprawn5"></label>
                         </div>
-                        <div class="grillitem foodgarlic1 garlicitem">
+                        <div class="grillitem batch6 foodgarlic1 garlicitem">
                             <img class="grillfood" src="img/game/garlic.svg" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
                             <label class="grillgood" for="garlic1"></label>
                             <label class="grillbad" for="burngarlic1"></label>
                         </div>
-                        <div class="grillitem foodgarlic2 garlicitem">
+                        <div class="grillitem batch7 foodgarlic2 garlicitem">
                             <img class="grillfood" src="img/game/garlic.svg" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
                             <label class="grillgood" for="garlic2"></label>
                             <label class="grillbad" for="burngarlic2"></label>
                         </div>
-                        <div class="grillitem foodgarlic3 garlicitem">
+                        <div class="grillitem batch8 foodgarlic3 garlicitem">
                             <img class="grillfood" src="img/game/garlic.svg" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
                             <label class="grillgood" for="garlic3"></label>
@@ -147,6 +170,9 @@
                     <h2 class="combineinstruction">면 합치기</h2>
                     <span class="grillprogress"><span>새우 </span><span>마늘 </span></span>
                 </div>
+                <div class="saucewords"><h2>소스 붓기</h2></div>
+                <div class="stirwords"><h2>소스에 면 비비기</h2><p>젓가락을 따라 한 바퀴 ↻</p></div>
+                <div class="chiliwords"><h2>고추 뿌리기</h2></div>
                 <div class="tosswords">
                     <h2>불맛 내기</h2>
                 </div>
@@ -155,10 +181,14 @@
                     <p class="guestverdict"></p>
                 </div>
             </div>
-            <label class="acceptorder utensil" for="noodle">
-
+            <div class="acceptorder utensil">
                 <img class="bellfigure" src="img/game/bell.svg" alt="">
-                <span class="objectname">주문 받기</span></label>
+                <span class="objectname">주문 받기</span>
+                <label for="noodle" class="ticketpick drawone"></label>
+                <label for="ticketb" class="ticketpick drawtwo"></label>
+                <label for="ticketc" class="ticketpick drawthree"></label>
+                <label for="ticketd" class="ticketpick drawfour"></label>
+            </div>
             <div class="cookclock" aria-hidden="true"><span class="metertrack"><i></i></span></div>
             <label class="liftkeyboard" for="liftlock">
 
@@ -168,12 +198,12 @@
                 <label class="pickgood" for="soft"></label>
                 <label class="pickmiss" for="firm"></label>
             </div>
-            <label class="addnoodles utensil" for="toss">
+            <label class="addnoodles utensil" for="combine">
 
                 <img class="noodlebowl" src="img/game/noodletray.svg" alt="">
                 <span class="objectname">면 합치기</span></label>
 
-            <label class="heatmobile" for="heatmobile"></label>
+            <label class="heatmobile" for="heatmobile"><span class="gripcue" aria-hidden="true"><b class="heatstart">켜기</b><b class="heatstop">끄기</b><i></i></span></label>
             <div class="servechoices utensil">
                 <img class="parcel" src="img/game/parcel.svg" alt=""><span class="objectname">건네기</span>
                 <label class="pickperfect" for="great"></label>
@@ -192,7 +222,7 @@
                 <button class="nextorder" type="reset">한 번 더 만들기 ↻</button>
             </div>
         </div>
-        <ol class="ordersteps" aria-label="조리 순서"><li>면 익히기</li><li>새우·마늘 굽기</li><li>불맛 내기</li></ol>
+        <ol class="ordersteps" aria-label="조리 순서"><li>면 익히기</li><li>새우·마늘 굽기</li><li>양념 비비기</li><li>불맛 내기</li></ol>
     </form>
 </main>
 </body>

@@ -508,232 +508,428 @@ footer > span {
     transform-style: preserve-3d;
 }
 
-.filmgroup, .filmpose {
+.filmpose {
     position: absolute;
-    top: 0; right: 0; bottom: 0; left: 0;
+    right: 0;
+    left: 0;
     transform-origin: 0 0;
     transform-style: preserve-3d;
 }
 
 .filmstill {
     position: sticky;
-    display: block;
     top: 0;
-    height: 100vh;
-    transform-origin: 0 0;
-    transform-style: preserve-3d;
-}
-
-.filmstage {
     display: block;
-    position: relative;
     height: 100vh;
     transform-origin: 0 0;
 }
 
-.filmart {
+.filmstill::before {
+    box-sizing: border-box;
+    border: 0 solid white;
+    background-origin: padding-box;
+    background-clip: padding-box;
+    content: "";
     position: absolute;
-    display: block;
-    height: 100vh;
-    width: 100vh;
-    top: 0;
     left: calc(55% - 50vh);
+    top: 0;
+    width: 100vh;
+    height: 100vh;
     background-color: white;
     background-repeat: no-repeat;
     background-size: 800% 100%;
 }
 
-.group0 { transform: translateZ(0vh) matrix3d(1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1); }
+.pose0 { top: 0vh; bottom: 500vh; transform: translateZ(0vh) matrix3d(1,0,0,0, 0,1,-0.392,0, 0,0,1,0, 0,0,0,1); }
+.pose0 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.392,0, 0,0,1,0, 0,0,0,1); }
 
-.group0 .filmpose { transform-origin: 0 0vh; }
+.pose1 { top: 0vh; bottom: 500vh; transform: translateZ(-0.024375vh) matrix3d(1,0,0,0, 0,1,-0.385,0, 0,0,1,0, 0,0,0,1); }
+.pose1 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.385,0, 0,0,1,0, 0,0,0,1); }
 
-.group0 .filmstage { transform: matrix3d(1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1); }
+.pose2 { top: 0vh; bottom: 500vh; transform: translateZ(-0.0975vh) matrix3d(1,0,0,0, 0,1,-0.378,0, 0,0,1,0, 0,0,0,1); }
+.pose2 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.378,0, 0,0,1,0, 0,0,0,1); }
 
-.group0 .filmart { background-image: url("img/story/roll0.webp"); }
+.pose3 { top: 0vh; bottom: 500vh; transform: translateZ(-0.219375vh) matrix3d(1,0,0,0, 0,1,-0.371,0, 0,0,1,0, 0,0,0,1); }
+.pose3 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.371,0, 0,0,1,0, 0,0,0,1); }
 
-.group1 { transform: translateZ(-1.56vh) matrix3d(1,0,0,0, 0,1,0.056,0, 0,0,1,0, 0,0,0,1); }
+.pose4 { top: 0vh; bottom: 500vh; transform: translateZ(-0.39vh) matrix3d(1,0,0,0, 0,1,-0.364,0, 0,0,1,0, 0,0,0,1); }
+.pose4 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.364,0, 0,0,1,0, 0,0,0,1); }
 
-.group1 .filmpose { transform-origin: 0 55.71429vh; }
+.pose5 { top: 0vh; bottom: 500vh; transform: translateZ(-0.609375vh) matrix3d(1,0,0,0, 0,1,-0.357,0, 0,0,1,0, 0,0,0,1); }
+.pose5 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.357,0, 0,0,1,0, 0,0,0,1); }
 
-.group1 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.056,0, 0,0,1,0, 0,0,0,1); }
+.pose6 { top: 0vh; bottom: 500vh; transform: translateZ(-0.8775vh) matrix3d(1,0,0,0, 0,1,-0.35,0, 0,0,1,0, 0,0,0,1); }
+.pose6 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.35,0, 0,0,1,0, 0,0,0,1); }
 
-.group1 .filmart { background-image: url("img/story/roll1.webp"); }
+.pose7 { top: 0vh; bottom: 500vh; transform: translateZ(-1.194375vh) matrix3d(1,0,0,0, 0,1,-0.343,0, 0,0,1,0, 0,0,0,1); }
+.pose7 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.343,0, 0,0,1,0, 0,0,0,1); }
 
-.group2 { transform: translateZ(-6.24vh) matrix3d(1,0,0,0, 0,1,0.112,0, 0,0,1,0, 0,0,0,1); }
+.pose8 { top: 0vh; bottom: 500vh; transform: translateZ(-1.56vh) matrix3d(1,0,0,0, 0,1,-0.336,0, 0,0,1,0, 0,0,0,1); }
+.pose8 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.336,0, 0,0,1,0, 0,0,0,1); }
 
-.group2 .filmpose { transform-origin: 0 111.42857vh; }
+.pose9 { top: 0vh; bottom: 500vh; transform: translateZ(-1.974375vh) matrix3d(1,0,0,0, 0,1,-0.329,0, 0,0,1,0, 0,0,0,1); }
+.pose9 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.329,0, 0,0,1,0, 0,0,0,1); }
 
-.group2 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.112,0, 0,0,1,0, 0,0,0,1); }
+.pose10 { top: 0vh; bottom: 500vh; transform: translateZ(-2.4375vh) matrix3d(1,0,0,0, 0,1,-0.322,0, 0,0,1,0, 0,0,0,1); }
+.pose10 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.322,0, 0,0,1,0, 0,0,0,1); }
 
-.group2 .filmart { background-image: url("img/story/roll2.webp"); }
+.pose11 { top: 0vh; bottom: 500vh; transform: translateZ(-2.949375vh) matrix3d(1,0,0,0, 0,1,-0.315,0, 0,0,1,0, 0,0,0,1); }
+.pose11 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.315,0, 0,0,1,0, 0,0,0,1); }
 
-.group3 { transform: translateZ(-14.04vh) matrix3d(1,0,0,0, 0,1,0.168,0, 0,0,1,0, 0,0,0,1); }
+.pose12 { top: 0vh; bottom: 400vh; transform: translateZ(-3.51vh) matrix3d(1,0,0,0, 0,1,-0.308,0, 0,0,1,0, 0,0,0,1); }
+.pose12 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.308,0, 0,0,1,0, 0,0,0,1); }
 
-.group3 .filmpose { transform-origin: 0 167.14286vh; }
+.pose13 { top: 0vh; bottom: 400vh; transform: translateZ(-4.119375vh) matrix3d(1,0,0,0, 0,1,-0.301,0, 0,0,1,0, 0,0,0,1); }
+.pose13 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.301,0, 0,0,1,0, 0,0,0,1); }
 
-.group3 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.168,0, 0,0,1,0, 0,0,0,1); }
+.pose14 { top: 0vh; bottom: 400vh; transform: translateZ(-4.7775vh) matrix3d(1,0,0,0, 0,1,-0.294,0, 0,0,1,0, 0,0,0,1); }
+.pose14 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.294,0, 0,0,1,0, 0,0,0,1); }
 
-.group3 .filmart { background-image: url("img/story/roll3.webp"); }
+.pose15 { top: 0vh; bottom: 400vh; transform: translateZ(-5.484375vh) matrix3d(1,0,0,0, 0,1,-0.287,0, 0,0,1,0, 0,0,0,1); }
+.pose15 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.287,0, 0,0,1,0, 0,0,0,1); }
 
-.group4 { transform: translateZ(-24.96vh) matrix3d(1,0,0,0, 0,1,0.224,0, 0,0,1,0, 0,0,0,1); }
+.pose16 { top: 100vh; bottom: 400vh; transform: translateZ(-34.24vh) matrix3d(1,0,0,0, 0,1,-0.28,0, 0,0,1,0, 0,0,0,1); }
+.pose16 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.28,0, 0,0,1,0, 0,0,0,1); }
 
-.group4 .filmpose { transform-origin: 0 222.85714vh; }
+.pose17 { top: 100vh; bottom: 400vh; transform: translateZ(-34.344375vh) matrix3d(1,0,0,0, 0,1,-0.273,0, 0,0,1,0, 0,0,0,1); }
+.pose17 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.273,0, 0,0,1,0, 0,0,0,1); }
 
-.group4 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.224,0, 0,0,1,0, 0,0,0,1); }
+.pose18 { top: 100vh; bottom: 400vh; transform: translateZ(-34.4975vh) matrix3d(1,0,0,0, 0,1,-0.266,0, 0,0,1,0, 0,0,0,1); }
+.pose18 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.266,0, 0,0,1,0, 0,0,0,1); }
 
-.group4 .filmart { background-image: url("img/story/roll4.webp"); }
+.pose19 { top: 100vh; bottom: 400vh; transform: translateZ(-34.699375vh) matrix3d(1,0,0,0, 0,1,-0.259,0, 0,0,1,0, 0,0,0,1); }
+.pose19 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.259,0, 0,0,1,0, 0,0,0,1); }
 
-.group5 { transform: translateZ(-39vh) matrix3d(1,0,0,0, 0,1,0.28,0, 0,0,1,0, 0,0,0,1); }
+.pose20 { top: 100vh; bottom: 400vh; transform: translateZ(-34.95vh) matrix3d(1,0,0,0, 0,1,-0.252,0, 0,0,1,0, 0,0,0,1); }
+.pose20 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.252,0, 0,0,1,0, 0,0,0,1); }
 
-.group5 .filmpose { transform-origin: 0 278.57143vh; }
+.pose21 { top: 100vh; bottom: 400vh; transform: translateZ(-35.249375vh) matrix3d(1,0,0,0, 0,1,-0.245,0, 0,0,1,0, 0,0,0,1); }
+.pose21 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.245,0, 0,0,1,0, 0,0,0,1); }
 
-.group5 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.28,0, 0,0,1,0, 0,0,0,1); }
+.pose22 { top: 100vh; bottom: 400vh; transform: translateZ(-35.5975vh) matrix3d(1,0,0,0, 0,1,-0.238,0, 0,0,1,0, 0,0,0,1); }
+.pose22 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.238,0, 0,0,1,0, 0,0,0,1); }
 
-.group5 .filmart { background-image: url("img/story/roll5.webp"); }
+.pose23 { top: 100vh; bottom: 400vh; transform: translateZ(-35.994375vh) matrix3d(1,0,0,0, 0,1,-0.231,0, 0,0,1,0, 0,0,0,1); }
+.pose23 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.231,0, 0,0,1,0, 0,0,0,1); }
 
-.group6 { transform: translateZ(-56.16vh) matrix3d(1,0,0,0, 0,1,0.336,0, 0,0,1,0, 0,0,0,1); }
+.pose24 { top: 100vh; bottom: 400vh; transform: translateZ(-36.44vh) matrix3d(1,0,0,0, 0,1,-0.224,0, 0,0,1,0, 0,0,0,1); }
+.pose24 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.224,0, 0,0,1,0, 0,0,0,1); }
 
-.group6 .filmpose { transform-origin: 0 334.28571vh; }
+.pose25 { top: 100vh; bottom: 400vh; transform: translateZ(-36.934375vh) matrix3d(1,0,0,0, 0,1,-0.217,0, 0,0,1,0, 0,0,0,1); }
+.pose25 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.217,0, 0,0,1,0, 0,0,0,1); }
 
-.group6 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.336,0, 0,0,1,0, 0,0,0,1); }
+.pose26 { top: 100vh; bottom: 300vh; transform: translateZ(-37.4775vh) matrix3d(1,0,0,0, 0,1,-0.21,0, 0,0,1,0, 0,0,0,1); }
+.pose26 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.21,0, 0,0,1,0, 0,0,0,1); }
 
-.group6 .filmart { background-image: url("img/story/roll6.webp"); }
+.pose27 { top: 100vh; bottom: 300vh; transform: translateZ(-38.069375vh) matrix3d(1,0,0,0, 0,1,-0.203,0, 0,0,1,0, 0,0,0,1); }
+.pose27 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.203,0, 0,0,1,0, 0,0,0,1); }
 
-.group7 { transform: translateZ(-76.44vh) matrix3d(1,0,0,0, 0,1,0.392,0, 0,0,1,0, 0,0,0,1); }
+.pose28 { top: 100vh; bottom: 300vh; transform: translateZ(-38.71vh) matrix3d(1,0,0,0, 0,1,-0.196,0, 0,0,1,0, 0,0,0,1); }
+.pose28 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.196,0, 0,0,1,0, 0,0,0,1); }
 
-.group7 .filmpose { transform-origin: 0 390vh; }
+.pose29 { top: 100vh; bottom: 300vh; transform: translateZ(-39.399375vh) matrix3d(1,0,0,0, 0,1,-0.189,0, 0,0,1,0, 0,0,0,1); }
+.pose29 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.189,0, 0,0,1,0, 0,0,0,1); }
 
-.group7 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.392,0, 0,0,1,0, 0,0,0,1); }
+.pose30 { top: 100vh; bottom: 300vh; transform: translateZ(-40.1375vh) matrix3d(1,0,0,0, 0,1,-0.182,0, 0,0,1,0, 0,0,0,1); }
+.pose30 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.182,0, 0,0,1,0, 0,0,0,1); }
 
-.group7 .filmart { background-image: url("img/story/roll7.webp"); }
+.pose31 { top: 200vh; bottom: 300vh; transform: translateZ(-58.424375vh) matrix3d(1,0,0,0, 0,1,-0.175,0, 0,0,1,0, 0,0,0,1); }
+.pose31 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.175,0, 0,0,1,0, 0,0,0,1); }
 
-.group8 { transform: translateZ(-99.84vh) matrix3d(1,0,0,0, 0,1,0.448,0, 0,0,1,0, 0,0,0,1); }
+.pose32 { top: 200vh; bottom: 300vh; transform: translateZ(-58.56vh) matrix3d(1,0,0,0, 0,1,-0.168,0, 0,0,1,0, 0,0,0,1); }
+.pose32 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.168,0, 0,0,1,0, 0,0,0,1); }
 
-.group8 .filmpose { transform-origin: 0 445.71429vh; }
+.pose33 { top: 200vh; bottom: 300vh; transform: translateZ(-58.744375vh) matrix3d(1,0,0,0, 0,1,-0.161,0, 0,0,1,0, 0,0,0,1); }
+.pose33 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.161,0, 0,0,1,0, 0,0,0,1); }
 
-.group8 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.448,0, 0,0,1,0, 0,0,0,1); }
+.pose34 { top: 200vh; bottom: 300vh; transform: translateZ(-58.9775vh) matrix3d(1,0,0,0, 0,1,-0.154,0, 0,0,1,0, 0,0,0,1); }
+.pose34 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.154,0, 0,0,1,0, 0,0,0,1); }
 
-.group8 .filmart { background-image: url("img/story/roll8.webp"); }
+.pose35 { top: 200vh; bottom: 300vh; transform: translateZ(-59.259375vh) matrix3d(1,0,0,0, 0,1,-0.147,0, 0,0,1,0, 0,0,0,1); }
+.pose35 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.147,0, 0,0,1,0, 0,0,0,1); }
 
-.group9 { transform: translateZ(-126.36vh) matrix3d(1,0,0,0, 0,1,0.504,0, 0,0,1,0, 0,0,0,1); }
+.pose36 { top: 200vh; bottom: 300vh; transform: translateZ(-59.59vh) matrix3d(1,0,0,0, 0,1,-0.14,0, 0,0,1,0, 0,0,0,1); }
+.pose36 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.14,0, 0,0,1,0, 0,0,0,1); }
 
-.group9 .filmpose { transform-origin: 0 501.42857vh; }
+.pose37 { top: 200vh; bottom: 300vh; transform: translateZ(-59.969375vh) matrix3d(1,0,0,0, 0,1,-0.133,0, 0,0,1,0, 0,0,0,1); }
+.pose37 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.133,0, 0,0,1,0, 0,0,0,1); }
 
-.group9 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.504,0, 0,0,1,0, 0,0,0,1); }
+.pose38 { top: 200vh; bottom: 300vh; transform: translateZ(-60.3975vh) matrix3d(1,0,0,0, 0,1,-0.126,0, 0,0,1,0, 0,0,0,1); }
+.pose38 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.126,0, 0,0,1,0, 0,0,0,1); }
 
-.group9 .filmart { background-image: url("img/story/roll9.webp"); }
+.pose39 { top: 200vh; bottom: 300vh; transform: translateZ(-60.874375vh) matrix3d(1,0,0,0, 0,1,-0.119,0, 0,0,1,0, 0,0,0,1); }
+.pose39 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.119,0, 0,0,1,0, 0,0,0,1); }
 
-.group10 { transform: translateZ(-156vh) matrix3d(1,0,0,0, 0,1,0.56,0, 0,0,1,0, 0,0,0,1); }
+.pose40 { top: 200vh; bottom: 200vh; transform: translateZ(-61.4vh) matrix3d(1,0,0,0, 0,1,-0.112,0, 0,0,1,0, 0,0,0,1); }
+.pose40 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.112,0, 0,0,1,0, 0,0,0,1); }
 
-.group10 .filmpose { transform-origin: 0 557.14286vh; }
+.pose41 { top: 200vh; bottom: 200vh; transform: translateZ(-61.974375vh) matrix3d(1,0,0,0, 0,1,-0.105,0, 0,0,1,0, 0,0,0,1); }
+.pose41 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.105,0, 0,0,1,0, 0,0,0,1); }
 
-.group10 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.56,0, 0,0,1,0, 0,0,0,1); }
+.pose42 { top: 200vh; bottom: 200vh; transform: translateZ(-62.5975vh) matrix3d(1,0,0,0, 0,1,-0.098,0, 0,0,1,0, 0,0,0,1); }
+.pose42 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.098,0, 0,0,1,0, 0,0,0,1); }
 
-.group10 .filmart { background-image: url("img/story/roll10.webp"); }
+.pose43 { top: 200vh; bottom: 200vh; transform: translateZ(-63.269375vh) matrix3d(1,0,0,0, 0,1,-0.091,0, 0,0,1,0, 0,0,0,1); }
+.pose43 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.091,0, 0,0,1,0, 0,0,0,1); }
 
-.group11 { transform: translateZ(-188.76vh) matrix3d(1,0,0,0, 0,1,0.616,0, 0,0,1,0, 0,0,0,1); }
+.pose44 { top: 200vh; bottom: 200vh; transform: translateZ(-63.99vh) matrix3d(1,0,0,0, 0,1,-0.084,0, 0,0,1,0, 0,0,0,1); }
+.pose44 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.084,0, 0,0,1,0, 0,0,0,1); }
 
-.group11 .filmpose { transform-origin: 0 612.85714vh; }
+.pose45 { top: 300vh; bottom: 200vh; transform: translateZ(-72.459375vh) matrix3d(1,0,0,0, 0,1,-0.077,0, 0,0,1,0, 0,0,0,1); }
+.pose45 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.077,0, 0,0,1,0, 0,0,0,1); }
 
-.group11 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.616,0, 0,0,1,0, 0,0,0,1); }
+.pose46 { top: 300vh; bottom: 200vh; transform: translateZ(-72.5775vh) matrix3d(1,0,0,0, 0,1,-0.07,0, 0,0,1,0, 0,0,0,1); }
+.pose46 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.07,0, 0,0,1,0, 0,0,0,1); }
 
-.group11 .filmart { background-image: url("img/story/roll11.webp"); }
+.pose47 { top: 300vh; bottom: 200vh; transform: translateZ(-72.744375vh) matrix3d(1,0,0,0, 0,1,-0.063,0, 0,0,1,0, 0,0,0,1); }
+.pose47 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.063,0, 0,0,1,0, 0,0,0,1); }
 
-.group12 { transform: translateZ(-224.64vh) matrix3d(1,0,0,0, 0,1,0.672,0, 0,0,1,0, 0,0,0,1); }
+.pose48 { top: 300vh; bottom: 200vh; transform: translateZ(-72.96vh) matrix3d(1,0,0,0, 0,1,-0.056,0, 0,0,1,0, 0,0,0,1); }
+.pose48 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.056,0, 0,0,1,0, 0,0,0,1); }
 
-.group12 .filmpose { transform-origin: 0 668.57143vh; }
+.pose49 { top: 300vh; bottom: 200vh; transform: translateZ(-73.224375vh) matrix3d(1,0,0,0, 0,1,-0.049,0, 0,0,1,0, 0,0,0,1); }
+.pose49 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.049,0, 0,0,1,0, 0,0,0,1); }
 
-.group12 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.672,0, 0,0,1,0, 0,0,0,1); }
+.pose50 { top: 300vh; bottom: 200vh; transform: translateZ(-73.5375vh) matrix3d(1,0,0,0, 0,1,-0.042,0, 0,0,1,0, 0,0,0,1); }
+.pose50 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.042,0, 0,0,1,0, 0,0,0,1); }
 
-.group12 .filmart { background-image: url("img/story/roll12.webp"); }
+.pose51 { top: 300vh; bottom: 200vh; transform: translateZ(-73.899375vh) matrix3d(1,0,0,0, 0,1,-0.035,0, 0,0,1,0, 0,0,0,1); }
+.pose51 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.035,0, 0,0,1,0, 0,0,0,1); }
 
-.group13 { transform: translateZ(-263.64vh) matrix3d(1,0,0,0, 0,1,0.728,0, 0,0,1,0, 0,0,0,1); }
+.pose52 { top: 300vh; bottom: 200vh; transform: translateZ(-74.31vh) matrix3d(1,0,0,0, 0,1,-0.028,0, 0,0,1,0, 0,0,0,1); }
+.pose52 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.028,0, 0,0,1,0, 0,0,0,1); }
 
-.group13 .filmpose { transform-origin: 0 724.28571vh; }
+.pose53 { top: 300vh; bottom: 200vh; transform: translateZ(-74.769375vh) matrix3d(1,0,0,0, 0,1,-0.021,0, 0,0,1,0, 0,0,0,1); }
+.pose53 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.021,0, 0,0,1,0, 0,0,0,1); }
 
-.group13 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.728,0, 0,0,1,0, 0,0,0,1); }
+.pose54 { top: 300vh; bottom: 200vh; transform: translateZ(-75.2775vh) matrix3d(1,0,0,0, 0,1,-0.014,0, 0,0,1,0, 0,0,0,1); }
+.pose54 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.014,0, 0,0,1,0, 0,0,0,1); }
 
-.group13 .filmart { background-image: url("img/story/roll13.webp"); }
+.pose55 { top: 300vh; bottom: 100vh; transform: translateZ(-75.834375vh) matrix3d(1,0,0,0, 0,1,-0.007,0, 0,0,1,0, 0,0,0,1); }
+.pose55 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.007,0, 0,0,1,0, 0,0,0,1); }
 
-.group14 { transform: translateZ(-305.76vh) matrix3d(1,0,0,0, 0,1,0.784,0, 0,0,1,0, 0,0,0,1); }
+.pose56 { top: 300vh; bottom: 100vh; transform: translateZ(-76.44vh) matrix3d(1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1); }
+.pose56 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1); }
 
-.group14 .filmpose { transform-origin: 0 780vh; }
+.pose57 { top: 100vh; bottom: 300vh; transform: translateZ(-78.494375vh) matrix3d(1,0,0,0, 0,1,0.007,0, 0,0,1,0, 0,0,0,1); }
+.pose57 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.007,0, 0,0,1,0, 0,0,0,1); }
 
-.group14 .filmstage { transform: matrix3d(1,0,0,0, 0,1,-0.784,0, 0,0,1,0, 0,0,0,1); }
+.pose58 { top: 200vh; bottom: 300vh; transform: translateZ(-79.1975vh) matrix3d(1,0,0,0, 0,1,0.014,0, 0,0,1,0, 0,0,0,1); }
+.pose58 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.014,0, 0,0,1,0, 0,0,0,1); }
 
-.group14 .filmpose .filmart {
+.pose59 { top: 200vh; bottom: 300vh; transform: translateZ(-80.649375vh) matrix3d(1,0,0,0, 0,1,0.021,0, 0,0,1,0, 0,0,0,1); }
+.pose59 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.021,0, 0,0,1,0, 0,0,0,1); }
+
+.pose60 { top: 200vh; bottom: 300vh; transform: translateZ(-82.15vh) matrix3d(1,0,0,0, 0,1,0.028,0, 0,0,1,0, 0,0,0,1); }
+.pose60 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.028,0, 0,0,1,0, 0,0,0,1); }
+
+.pose61 { top: 200vh; bottom: 300vh; transform: translateZ(-83.699375vh) matrix3d(1,0,0,0, 0,1,0.035,0, 0,0,1,0, 0,0,0,1); }
+.pose61 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.035,0, 0,0,1,0, 0,0,0,1); }
+
+.pose62 { top: 200vh; bottom: 300vh; transform: translateZ(-85.2975vh) matrix3d(1,0,0,0, 0,1,0.042,0, 0,0,1,0, 0,0,0,1); }
+.pose62 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.042,0, 0,0,1,0, 0,0,0,1); }
+
+.pose63 { top: 200vh; bottom: 300vh; transform: translateZ(-86.944375vh) matrix3d(1,0,0,0, 0,1,0.049,0, 0,0,1,0, 0,0,0,1); }
+.pose63 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.049,0, 0,0,1,0, 0,0,0,1); }
+
+.pose64 { top: 200vh; bottom: 300vh; transform: translateZ(-88.64vh) matrix3d(1,0,0,0, 0,1,0.056,0, 0,0,1,0, 0,0,0,1); }
+.pose64 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.056,0, 0,0,1,0, 0,0,0,1); }
+
+.pose65 { top: 200vh; bottom: 300vh; transform: translateZ(-90.384375vh) matrix3d(1,0,0,0, 0,1,0.063,0, 0,0,1,0, 0,0,0,1); }
+.pose65 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.063,0, 0,0,1,0, 0,0,0,1); }
+
+.pose66 { top: 200vh; bottom: 300vh; transform: translateZ(-92.1775vh) matrix3d(1,0,0,0, 0,1,0.07,0, 0,0,1,0, 0,0,0,1); }
+.pose66 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.07,0, 0,0,1,0, 0,0,0,1); }
+
+.pose67 { top: 200vh; bottom: 300vh; transform: translateZ(-94.019375vh) matrix3d(1,0,0,0, 0,1,0.077,0, 0,0,1,0, 0,0,0,1); }
+.pose67 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.077,0, 0,0,1,0, 0,0,0,1); }
+
+.pose68 { top: 200vh; bottom: 200vh; transform: translateZ(-95.91vh) matrix3d(1,0,0,0, 0,1,0.084,0, 0,0,1,0, 0,0,0,1); }
+.pose68 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.084,0, 0,0,1,0, 0,0,0,1); }
+
+.pose69 { top: 200vh; bottom: 200vh; transform: translateZ(-97.849375vh) matrix3d(1,0,0,0, 0,1,0.091,0, 0,0,1,0, 0,0,0,1); }
+.pose69 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.091,0, 0,0,1,0, 0,0,0,1); }
+
+.pose70 { top: 200vh; bottom: 200vh; transform: translateZ(-99.8375vh) matrix3d(1,0,0,0, 0,1,0.098,0, 0,0,1,0, 0,0,0,1); }
+.pose70 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.098,0, 0,0,1,0, 0,0,0,1); }
+
+.pose71 { top: 200vh; bottom: 200vh; transform: translateZ(-101.874375vh) matrix3d(1,0,0,0, 0,1,0.105,0, 0,0,1,0, 0,0,0,1); }
+.pose71 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.105,0, 0,0,1,0, 0,0,0,1); }
+
+.pose72 { top: 200vh; bottom: 200vh; transform: translateZ(-103.96vh) matrix3d(1,0,0,0, 0,1,0.112,0, 0,0,1,0, 0,0,0,1); }
+.pose72 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.112,0, 0,0,1,0, 0,0,0,1); }
+
+.pose73 { top: 300vh; bottom: 200vh; transform: translateZ(-94.194375vh) matrix3d(1,0,0,0, 0,1,0.119,0, 0,0,1,0, 0,0,0,1); }
+.pose73 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.119,0, 0,0,1,0, 0,0,0,1); }
+
+.pose74 { top: 300vh; bottom: 200vh; transform: translateZ(-95.6775vh) matrix3d(1,0,0,0, 0,1,0.126,0, 0,0,1,0, 0,0,0,1); }
+.pose74 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.126,0, 0,0,1,0, 0,0,0,1); }
+
+.pose75 { top: 300vh; bottom: 200vh; transform: translateZ(-97.209375vh) matrix3d(1,0,0,0, 0,1,0.133,0, 0,0,1,0, 0,0,0,1); }
+.pose75 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.133,0, 0,0,1,0, 0,0,0,1); }
+
+.pose76 { top: 300vh; bottom: 200vh; transform: translateZ(-98.79vh) matrix3d(1,0,0,0, 0,1,0.14,0, 0,0,1,0, 0,0,0,1); }
+.pose76 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.14,0, 0,0,1,0, 0,0,0,1); }
+
+.pose77 { top: 300vh; bottom: 200vh; transform: translateZ(-100.419375vh) matrix3d(1,0,0,0, 0,1,0.147,0, 0,0,1,0, 0,0,0,1); }
+.pose77 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.147,0, 0,0,1,0, 0,0,0,1); }
+
+.pose78 { top: 300vh; bottom: 200vh; transform: translateZ(-102.0975vh) matrix3d(1,0,0,0, 0,1,0.154,0, 0,0,1,0, 0,0,0,1); }
+.pose78 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.154,0, 0,0,1,0, 0,0,0,1); }
+
+.pose79 { top: 300vh; bottom: 200vh; transform: translateZ(-103.824375vh) matrix3d(1,0,0,0, 0,1,0.161,0, 0,0,1,0, 0,0,0,1); }
+.pose79 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.161,0, 0,0,1,0, 0,0,0,1); }
+
+.pose80 { top: 300vh; bottom: 200vh; transform: translateZ(-105.6vh) matrix3d(1,0,0,0, 0,1,0.168,0, 0,0,1,0, 0,0,0,1); }
+.pose80 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.168,0, 0,0,1,0, 0,0,0,1); }
+
+.pose81 { top: 300vh; bottom: 200vh; transform: translateZ(-107.424375vh) matrix3d(1,0,0,0, 0,1,0.175,0, 0,0,1,0, 0,0,0,1); }
+.pose81 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.175,0, 0,0,1,0, 0,0,0,1); }
+
+.pose82 { top: 300vh; bottom: 100vh; transform: translateZ(-109.2975vh) matrix3d(1,0,0,0, 0,1,0.182,0, 0,0,1,0, 0,0,0,1); }
+.pose82 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.182,0, 0,0,1,0, 0,0,0,1); }
+
+.pose83 { top: 300vh; bottom: 100vh; transform: translateZ(-111.219375vh) matrix3d(1,0,0,0, 0,1,0.189,0, 0,0,1,0, 0,0,0,1); }
+.pose83 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.189,0, 0,0,1,0, 0,0,0,1); }
+
+.pose84 { top: 300vh; bottom: 100vh; transform: translateZ(-113.19vh) matrix3d(1,0,0,0, 0,1,0.196,0, 0,0,1,0, 0,0,0,1); }
+.pose84 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.196,0, 0,0,1,0, 0,0,0,1); }
+
+.pose85 { top: 300vh; bottom: 100vh; transform: translateZ(-115.209375vh) matrix3d(1,0,0,0, 0,1,0.203,0, 0,0,1,0, 0,0,0,1); }
+.pose85 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.203,0, 0,0,1,0, 0,0,0,1); }
+
+.pose86 { top: 300vh; bottom: 100vh; transform: translateZ(-117.2775vh) matrix3d(1,0,0,0, 0,1,0.21,0, 0,0,1,0, 0,0,0,1); }
+.pose86 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.21,0, 0,0,1,0, 0,0,0,1); }
+
+.pose87 { top: 400vh; bottom: 100vh; transform: translateZ(-97.694375vh) matrix3d(1,0,0,0, 0,1,0.217,0, 0,0,1,0, 0,0,0,1); }
+.pose87 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.217,0, 0,0,1,0, 0,0,0,1); }
+
+.pose88 { top: 400vh; bottom: 100vh; transform: translateZ(-99.16vh) matrix3d(1,0,0,0, 0,1,0.224,0, 0,0,1,0, 0,0,0,1); }
+.pose88 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.224,0, 0,0,1,0, 0,0,0,1); }
+
+.pose89 { top: 400vh; bottom: 100vh; transform: translateZ(-100.674375vh) matrix3d(1,0,0,0, 0,1,0.231,0, 0,0,1,0, 0,0,0,1); }
+.pose89 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.231,0, 0,0,1,0, 0,0,0,1); }
+
+.pose90 { top: 400vh; bottom: 100vh; transform: translateZ(-102.2375vh) matrix3d(1,0,0,0, 0,1,0.238,0, 0,0,1,0, 0,0,0,1); }
+.pose90 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.238,0, 0,0,1,0, 0,0,0,1); }
+
+.pose91 { top: 400vh; bottom: 100vh; transform: translateZ(-103.849375vh) matrix3d(1,0,0,0, 0,1,0.245,0, 0,0,1,0, 0,0,0,1); }
+.pose91 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.245,0, 0,0,1,0, 0,0,0,1); }
+
+.pose92 { top: 400vh; bottom: 100vh; transform: translateZ(-105.51vh) matrix3d(1,0,0,0, 0,1,0.252,0, 0,0,1,0, 0,0,0,1); }
+.pose92 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.252,0, 0,0,1,0, 0,0,0,1); }
+
+.pose93 { top: 400vh; bottom: 100vh; transform: translateZ(-107.219375vh) matrix3d(1,0,0,0, 0,1,0.259,0, 0,0,1,0, 0,0,0,1); }
+.pose93 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.259,0, 0,0,1,0, 0,0,0,1); }
+
+.pose94 { top: 400vh; bottom: 100vh; transform: translateZ(-108.9775vh) matrix3d(1,0,0,0, 0,1,0.266,0, 0,0,1,0, 0,0,0,1); }
+.pose94 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.266,0, 0,0,1,0, 0,0,0,1); }
+
+.pose95 { top: 400vh; bottom: 100vh; transform: translateZ(-110.784375vh) matrix3d(1,0,0,0, 0,1,0.273,0, 0,0,1,0, 0,0,0,1); }
+.pose95 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.273,0, 0,0,1,0, 0,0,0,1); }
+
+.pose96 { top: 400vh; bottom: 100vh; transform: translateZ(-112.64vh) matrix3d(1,0,0,0, 0,1,0.28,0, 0,0,1,0, 0,0,0,1); }
+.pose96 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.28,0, 0,0,1,0, 0,0,0,1); }
+
+.pose97 { top: 400vh; bottom: 0vh; transform: translateZ(-114.544375vh) matrix3d(1,0,0,0, 0,1,0.287,0, 0,0,1,0, 0,0,0,1); }
+.pose97 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.287,0, 0,0,1,0, 0,0,0,1); }
+
+.pose98 { top: 400vh; bottom: 0vh; transform: translateZ(-116.4975vh) matrix3d(1,0,0,0, 0,1,0.294,0, 0,0,1,0, 0,0,0,1); }
+.pose98 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.294,0, 0,0,1,0, 0,0,0,1); }
+
+.pose99 { top: 400vh; bottom: 0vh; transform: translateZ(-118.499375vh) matrix3d(1,0,0,0, 0,1,0.301,0, 0,0,1,0, 0,0,0,1); }
+.pose99 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.301,0, 0,0,1,0, 0,0,0,1); }
+
+.pose100 { top: 400vh; bottom: 0vh; transform: translateZ(-120.55vh) matrix3d(1,0,0,0, 0,1,0.308,0, 0,0,1,0, 0,0,0,1); }
+.pose100 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.308,0, 0,0,1,0, 0,0,0,1); }
+
+.pose101 { top: 500vh; bottom: 0vh; transform: translateZ(-91.149375vh) matrix3d(1,0,0,0, 0,1,0.315,0, 0,0,1,0, 0,0,0,1); }
+.pose101 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.315,0, 0,0,1,0, 0,0,0,1); }
+
+.pose102 { top: 500vh; bottom: 0vh; transform: translateZ(-92.5975vh) matrix3d(1,0,0,0, 0,1,0.322,0, 0,0,1,0, 0,0,0,1); }
+.pose102 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.322,0, 0,0,1,0, 0,0,0,1); }
+
+.pose103 { top: 500vh; bottom: 0vh; transform: translateZ(-94.094375vh) matrix3d(1,0,0,0, 0,1,0.329,0, 0,0,1,0, 0,0,0,1); }
+.pose103 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.329,0, 0,0,1,0, 0,0,0,1); }
+
+.pose104 { top: 500vh; bottom: 0vh; transform: translateZ(-95.64vh) matrix3d(1,0,0,0, 0,1,0.336,0, 0,0,1,0, 0,0,0,1); }
+.pose104 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.336,0, 0,0,1,0, 0,0,0,1); }
+
+.pose105 { top: 500vh; bottom: 0vh; transform: translateZ(-97.234375vh) matrix3d(1,0,0,0, 0,1,0.343,0, 0,0,1,0, 0,0,0,1); }
+.pose105 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.343,0, 0,0,1,0, 0,0,0,1); }
+
+.pose106 { top: 500vh; bottom: 0vh; transform: translateZ(-98.8775vh) matrix3d(1,0,0,0, 0,1,0.35,0, 0,0,1,0, 0,0,0,1); }
+.pose106 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.35,0, 0,0,1,0, 0,0,0,1); }
+
+.pose107 { top: 500vh; bottom: 0vh; transform: translateZ(-100.569375vh) matrix3d(1,0,0,0, 0,1,0.357,0, 0,0,1,0, 0,0,0,1); }
+.pose107 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.357,0, 0,0,1,0, 0,0,0,1); }
+
+.pose108 { top: 500vh; bottom: 0vh; transform: translateZ(-102.31vh) matrix3d(1,0,0,0, 0,1,0.364,0, 0,0,1,0, 0,0,0,1); }
+.pose108 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.364,0, 0,0,1,0, 0,0,0,1); }
+
+.pose109 { top: 500vh; bottom: 0vh; transform: translateZ(-104.099375vh) matrix3d(1,0,0,0, 0,1,0.371,0, 0,0,1,0, 0,0,0,1); }
+.pose109 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.371,0, 0,0,1,0, 0,0,0,1); }
+
+.pose110 { top: 500vh; bottom: 0vh; transform: translateZ(-105.9375vh) matrix3d(1,0,0,0, 0,1,0.378,0, 0,0,1,0, 0,0,0,1); }
+.pose110 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.378,0, 0,0,1,0, 0,0,0,1); }
+
+.pose111 { top: 500vh; bottom: 0vh; transform: translateZ(-107.824375vh) matrix3d(1,0,0,0, 0,1,0.385,0, 0,0,1,0, 0,0,0,1); }
+.pose111 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.385,0, 0,0,1,0, 0,0,0,1); }
+
+.pose112 { top: 500vh; bottom: 0vh; transform: translateZ(-109.76vh) matrix3d(1,0,0,0, 0,1,0.392,0, 0,0,1,0, 0,0,0,1); }
+.pose112 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.392,0, 0,0,1,0, 0,0,0,1); }
+
+.cell0 .filmstill::before { background-position: 0% center; }
+.cell1 .filmstill::before { background-position: 14.285714% center; }
+.cell2 .filmstill::before { background-position: 28.571429% center; }
+.cell3 .filmstill::before { background-position: 42.857143% center; }
+.cell4 .filmstill::before { background-position: 57.142857% center; }
+.cell5 .filmstill::before { background-position: 71.428571% center; }
+.cell6 .filmstill::before { background-position: 85.714286% center; }
+.cell7 .filmstill::before { background-position: 100% center; }
+
+.group0 .filmstill::before { background-image: url("img/story/roll0.webp?v=2"); border-width: 0 10.526316vh 0 0; }
+.group1 .filmstill::before { background-image: url("img/story/roll1.webp?v=2"); border-width: 0 10.263158vh 0 27.368421vh; }
+.group2 .filmstill::before { background-image: url("img/story/roll2.webp?v=2"); border-width: 0 10.263158vh 0 26.842105vh; }
+.group3 .filmstill::before { background-image: url("img/story/roll3.webp?v=2"); border-width: 0 10.789474vh 0 27.368421vh; }
+.group4 .filmstill::before { background-image: url("img/story/roll4.webp?v=2"); border-width: 0 10.526316vh 0 27.368421vh; }
+.group5 .filmstill::before { background-image: url("img/story/roll5.webp?v=2"); border-width: 0 10.263158vh 0 23.684211vh; }
+.group6 .filmstill::before { background-image: url("img/story/roll6.webp?v=2"); border-width: 0 17.368421vh 20.789474vh 24.736842vh; }
+.group7 .filmstill::before { background-image: url("img/story/roll7.webp?v=2"); border-width: 4.210526vh 21.578947vh 18.947368vh 25.789474vh; }
+.group8 .filmstill::before { background-image: url("img/story/roll8.webp?v=2"); border-width: 4.736842vh 20.526316vh 8.684211vh 25.789474vh; }
+.group9 .filmstill::before { background-image: url("img/story/roll9.webp?v=2"); border-width: 12.105263vh 14.736842vh 7.631579vh 6.842105vh; }
+.group10 .filmstill::before { background-image: url("img/story/roll10.webp?v=2"); border-width: 15.263158vh 17.105263vh 7.894737vh 6.315789vh; }
+.group11 .filmstill::before { background-image: url("img/story/roll11.webp?v=2"); border-width: 15.263158vh 19.473684vh 10.526316vh 5.789474vh; }
+.group12 .filmstill::before { background-image: url("img/story/roll12.webp?v=2"); border-width: 15.263158vh 20.263158vh 11.052632vh 6.052632vh; }
+.group13 .filmstill::before { background-image: url("img/story/roll13.webp?v=2"); border-width: 15.263158vh 20.263158vh 11.052632vh 5.789474vh; }
+.group14 .filmstill::before {
     background-image: url("img/topshrimpfive.webp");
     background-size: 75.24% 75.24%;
     background-position: 20.77% 58.08%;
 }
 
-.filmpose:nth-child(1) { transform: translateZ(0vh) matrix3d(1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(1) .filmstill { transform: matrix3d(1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(1) .filmart { background-position: 0% center; }
-
-.filmpose:nth-child(2) { transform: translateZ(-0.02438vh) matrix3d(1,0,0,0, 0,1,0.007,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(2) .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.007,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(2) .filmart { background-position: 14.28571% center; }
-
-.filmpose:nth-child(3) { transform: translateZ(-0.0975vh) matrix3d(1,0,0,0, 0,1,0.014,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(3) .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.014,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(3) .filmart { background-position: 28.57143% center; }
-
-.filmpose:nth-child(4) { transform: translateZ(-0.21938vh) matrix3d(1,0,0,0, 0,1,0.021,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(4) .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.021,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(4) .filmart { background-position: 42.85714% center; }
-
-.filmpose:nth-child(5) { transform: translateZ(-0.39vh) matrix3d(1,0,0,0, 0,1,0.028,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(5) .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.028,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(5) .filmart { background-position: 57.14286% center; }
-
-.filmpose:nth-child(6) { transform: translateZ(-0.60938vh) matrix3d(1,0,0,0, 0,1,0.035,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(6) .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.035,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(6) .filmart { background-position: 71.42857% center; }
-
-.filmpose:nth-child(7) { transform: translateZ(-0.8775vh) matrix3d(1,0,0,0, 0,1,0.042,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(7) .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.042,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(7) .filmart { background-position: 85.71429% center; }
-
-.filmpose:nth-child(8) { transform: translateZ(-1.19437vh) matrix3d(1,0,0,0, 0,1,0.049,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(8) .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.049,0, 0,0,1,0, 0,0,0,1); }
-
-.filmpose:nth-child(8) .filmart { background-position: 100% center; }
-
 @media (max-aspect-ratio: 1/1) {
-    .filmart {
-        width: 100vw; height: 100vw; left: 0; top: calc(60vh - 50vw);
+    .filmstill::before {
+        left: 0;
+        top: calc(60vh - 50vw);
+        width: 100vw;
+        height: 100vw;
     }
-    .group0 .filmart { background-image: url("img/story/pocket0.webp"); }
-    .group1 .filmart { background-image: url("img/story/pocket1.webp"); }
-    .group2 .filmart { background-image: url("img/story/pocket2.webp"); }
-    .group3 .filmart { background-image: url("img/story/pocket3.webp"); }
-    .group4 .filmart { background-image: url("img/story/pocket4.webp"); }
-    .group5 .filmart { background-image: url("img/story/pocket5.webp"); }
-    .group6 .filmart { background-image: url("img/story/pocket6.webp"); }
-    .group7 .filmart { background-image: url("img/story/pocket7.webp"); }
-    .group8 .filmart { background-image: url("img/story/pocket8.webp"); }
-    .group9 .filmart { background-image: url("img/story/pocket9.webp"); }
-    .group10 .filmart { background-image: url("img/story/pocket10.webp"); }
-    .group11 .filmart { background-image: url("img/story/pocket11.webp"); }
-    .group12 .filmart { background-image: url("img/story/pocket12.webp"); }
-    .group13 .filmart { background-image: url("img/story/pocket13.webp"); }
-
+    .group0 .filmstill::before { background-image: url("img/story/pocket0.webp?v=2"); border-width: 0 10vw 0 0; }
+    .group1 .filmstill::before { background-image: url("img/story/pocket1.webp?v=2"); border-width: 0 10vw 0 26.818182vw; }
+    .group2 .filmstill::before { background-image: url("img/story/pocket2.webp?v=2"); border-width: 0 10vw 0 26.363636vw; }
+    .group3 .filmstill::before { background-image: url("img/story/pocket3.webp?v=2"); border-width: 0 10vw 0 26.363636vw; }
+    .group4 .filmstill::before { background-image: url("img/story/pocket4.webp?v=2"); border-width: 0 10vw 0 26.363636vw; }
+    .group5 .filmstill::before { background-image: url("img/story/pocket5.webp?v=2"); border-width: 0 10vw 0 23.181818vw; }
+    .group6 .filmstill::before { background-image: url("img/story/pocket6.webp?v=2"); border-width: 0 17.272727vw 20vw 24.090909vw; }
+    .group7 .filmstill::before { background-image: url("img/story/pocket7.webp?v=2"); border-width: 3.636364vw 20.909091vw 18.636364vw 25.454545vw; }
+    .group8 .filmstill::before { background-image: url("img/story/pocket8.webp?v=2"); border-width: 4.090909vw 20vw 8.181818vw 25.454545vw; }
+    .group9 .filmstill::before { background-image: url("img/story/pocket9.webp?v=2"); border-width: 11.363636vw 13.636364vw 6.363636vw 6.363636vw; }
+    .group10 .filmstill::before { background-image: url("img/story/pocket10.webp?v=2"); border-width: 14.545455vw 16.363636vw 7.727273vw 5.454545vw; }
+    .group11 .filmstill::before { background-image: url("img/story/pocket11.webp?v=2"); border-width: 14.545455vw 19.090909vw 10vw 5.454545vw; }
+    .group12 .filmstill::before { background-image: url("img/story/pocket12.webp?v=2"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
+    .group13 .filmstill::before { background-image: url("img/story/pocket13.webp?v=2"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
+    .group14 .filmstill::before { background-image: url("img/topshrimpfive720.webp"); }
 }
 
 .storycopy {
@@ -1230,7 +1426,7 @@ footer > span {
     margin: 0;
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     border-top: 2px solid #52142b;
     background: #ffebce;
     font-size: 11px;
@@ -1937,9 +2133,8 @@ footer > span {
 }
 
 @keyframes grillburn {
-    from, to {
-        visibility: visible;
-    }
+    from { visibility: hidden; }
+    to { visibility: visible; }
 }
 
 .turnmark {
@@ -2223,7 +2418,7 @@ footer > span {
     visibility: hidden;
 }
 
-#waiting:checked ~ #noodle, #noodle:checked ~ #liftlock {
+.ticket:checked ~ #rawstage:checked ~ #liftlock {
     visibility: visible;
 }
 
@@ -2308,16 +2503,16 @@ footer > span {
     display: block;
 }
 
-#noodle:checked ~ .kitchen .noodlewords,
-#noodle:checked ~ .kitchen .noodlechoices,
-#noodle:checked ~ .kitchen .skimmercontrol,
-#noodle:checked ~ .kitchen .liftkeyboard,
-#noodle:checked ~ .kitchen .cookclock,
-#noodle:checked ~ .kitchen .potbubbles,
-#noodle:checked ~ .kitchen .panliquid,
-#noodle:checked ~ .kitchen .gasflame,
-#noodle:checked ~ .kitchen .foodsteam,
-#noodle:checked ~ .kitchen .noodleskimmer {
+.ticket:checked ~ #rawstage:checked ~ .kitchen .noodlewords,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .noodlechoices,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .skimmercontrol,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .liftkeyboard,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .cookclock,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .potbubbles,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .panliquid,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .gasflame,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .foodsteam,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .noodleskimmer {
     display: block;
 }
 
@@ -2368,7 +2563,7 @@ footer > span {
     display: none;
 }
 
-#noodle:checked ~ .ordersteps li:first-child,.doneness:checked ~ .ordersteps li:nth-child(2),#toss:checked ~ .ordersteps li:last-child {
+.ticket:checked ~ #rawstage:checked ~ .ordersteps li:first-child,.doneness:checked ~ .ordersteps li:nth-child(2),#toss:checked ~ .ordersteps li:last-child {
     background: #52142b;
     color: #fff4df;
 }
@@ -2378,15 +2573,15 @@ footer > span {
     color: #902442;
 }
 
-#noodle:checked ~ .kitchen .cookclock i {
+.ticket:checked ~ #rawstage:checked ~ .kitchen .cookclock i {
     animation: metertravel 5.4s linear both !important;
 }
 
-#noodle:checked ~ .kitchen .panpasta {
+.ticket:checked ~ #rawstage:checked ~ .kitchen .panpasta {
     animation: noodlecolor 5.4s linear both !important;
 }
 
-#noodle:checked ~ .kitchen .potbubbles {
+.ticket:checked ~ #rawstage:checked ~ .kitchen .potbubbles {
     animation: potfizz 1.4s ease-in-out infinite alternate;
 }
 
@@ -2398,29 +2593,29 @@ footer > span {
     pointer-events: initial;
 }
 
-#noodle:checked ~ #shrimp,
-#noodle:checked ~ .kitchen .noodlechoices .pickperfect,
-#noodle:checked ~ .kitchen .skimmercontrol .pickperfect {
+.ticket:checked ~ #rawstage:checked ~ #shrimp,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .noodlechoices .pickperfect,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .skimmercontrol .pickperfect {
     animation: perfectwindow 5.4s steps(1,end) both !important;
 }
 
-#noodle:checked ~ #soft,
-#noodle:checked ~ .kitchen .noodlechoices .pickgood,
-#noodle:checked ~ .kitchen .skimmercontrol .pickgood {
+.ticket:checked ~ #rawstage:checked ~ #soft,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .noodlechoices .pickgood,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .skimmercontrol .pickgood {
     animation: goodwindow 5.4s steps(1,end) both !important;
 }
 
-#noodle:checked ~ #firm,
-#noodle:checked ~ .kitchen .noodlechoices .pickmiss,
-#noodle:checked ~ .kitchen .skimmercontrol .pickmiss {
+.ticket:checked ~ #rawstage:checked ~ #firm,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .noodlechoices .pickmiss,
+.ticket:checked ~ #rawstage:checked ~ .kitchen .skimmercontrol .pickmiss {
     animation: misswindow 5.4s steps(1,end) both !important;
 }
 
-#noodle:checked ~ #liftlock:checked ~ .doneness,
-#noodle:checked ~ #liftlock:checked ~ .kitchen .cookclock i,
-#noodle:checked ~ #liftlock:checked ~ .kitchen .panpasta,
-#noodle:checked ~ #liftlock:checked ~ .kitchen .noodlechoices label,
-#noodle:checked ~ #liftlock:checked ~ .kitchen .skimmercontrol label {
+.ticket:checked ~ #rawstage:checked ~ #liftlock:checked ~ .doneness,
+.ticket:checked ~ #rawstage:checked ~ #liftlock:checked ~ .kitchen .cookclock i,
+.ticket:checked ~ #rawstage:checked ~ #liftlock:checked ~ .kitchen .panpasta,
+.ticket:checked ~ #rawstage:checked ~ #liftlock:checked ~ .kitchen .noodlechoices label,
+.ticket:checked ~ #rawstage:checked ~ #liftlock:checked ~ .kitchen .skimmercontrol label {
     animation-play-state: paused !important;
 }
 
@@ -2428,7 +2623,7 @@ footer > span {
     visibility: visible;
 }
 
-#noodle:focus ~ .kitchen label[for="noodle"] {
+.ticket:focus ~ .kitchen .acceptorder {
     outline: 2px dashed #85234b;
     outline-offset: 2px;
 }
@@ -2448,7 +2643,7 @@ footer > span {
     outline-offset: 2px;
 }
 
-#toss:focus ~ .kitchen label[for="toss"] {
+#combine:focus ~ .kitchen label[for="combine"] {
     outline: 2px dashed #85234b;
     outline-offset: 2px;
 }
@@ -2582,24 +2777,6 @@ footer > span {
     transform: rotate(-23deg);
 }
 
-.doneness:checked ~ #prawn1,
-.doneness:checked ~ .kitchen .foodprawn1 .grillgood {
-    animation: grillready 6s steps(1,end) 0.65s forwards !important;
-}
-
-.doneness:checked ~ #burnprawn1,
-.doneness:checked ~ .kitchen .foodprawn1 .grillbad {
-    animation: grillburn .001s steps(1,start) 6.65s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodprawn1 .turnmark {
-    animation: grillmark 6s linear 0.65s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodprawn1 .grillfood {
-    animation: cookprawns 6s linear 0.65s forwards !important;
-}
-
 #prawn1:focus,
 #prawn1:focus ~ #burnprawn1,
 #prawn1:focus ~ .kitchen .foodprawn1 label,
@@ -2637,24 +2814,6 @@ footer > span {
 
 .foodprawn2 .grillfood {
     transform: rotate(89deg);
-}
-
-.doneness:checked ~ #prawn2,
-.doneness:checked ~ .kitchen .foodprawn2 .grillgood {
-    animation: grillready 6s steps(1,end) 4.9s forwards !important;
-}
-
-.doneness:checked ~ #burnprawn2,
-.doneness:checked ~ .kitchen .foodprawn2 .grillbad {
-    animation: grillburn .001s steps(1,start) 10.9s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodprawn2 .turnmark {
-    animation: grillmark 6s linear 4.9s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodprawn2 .grillfood {
-    animation: cookprawns 6s linear 4.9s forwards !important;
 }
 
 #prawn2:focus,
@@ -2696,24 +2855,6 @@ footer > span {
     transform: rotate(32deg);
 }
 
-.doneness:checked ~ #prawn3,
-.doneness:checked ~ .kitchen .foodprawn3 .grillgood {
-    animation: grillready 6s steps(1,end) 3.1s forwards !important;
-}
-
-.doneness:checked ~ #burnprawn3,
-.doneness:checked ~ .kitchen .foodprawn3 .grillbad {
-    animation: grillburn .001s steps(1,start) 9.1s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodprawn3 .turnmark {
-    animation: grillmark 6s linear 3.1s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodprawn3 .grillfood {
-    animation: cookprawns 6s linear 3.1s forwards !important;
-}
-
 #prawn3:focus,
 #prawn3:focus ~ #burnprawn3,
 #prawn3:focus ~ .kitchen .foodprawn3 label,
@@ -2751,24 +2892,6 @@ footer > span {
 
 .foodprawn4 .grillfood {
     transform: rotate(146deg);
-}
-
-.doneness:checked ~ #prawn4,
-.doneness:checked ~ .kitchen .foodprawn4 .grillgood {
-    animation: grillready 6s steps(1,end) 1.65s forwards !important;
-}
-
-.doneness:checked ~ #burnprawn4,
-.doneness:checked ~ .kitchen .foodprawn4 .grillbad {
-    animation: grillburn .001s steps(1,start) 7.65s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodprawn4 .turnmark {
-    animation: grillmark 6s linear 1.65s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodprawn4 .grillfood {
-    animation: cookprawns 6s linear 1.65s forwards !important;
 }
 
 #prawn4:focus,
@@ -2810,24 +2933,6 @@ footer > span {
     transform: rotate(-58deg);
 }
 
-.doneness:checked ~ #prawn5,
-.doneness:checked ~ .kitchen .foodprawn5 .grillgood {
-    animation: grillready 6s steps(1,end) 6.6s forwards !important;
-}
-
-.doneness:checked ~ #burnprawn5,
-.doneness:checked ~ .kitchen .foodprawn5 .grillbad {
-    animation: grillburn .001s steps(1,start) 12.6s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodprawn5 .turnmark {
-    animation: grillmark 6s linear 6.6s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodprawn5 .grillfood {
-    animation: cookprawns 6s linear 6.6s forwards !important;
-}
-
 #prawn5:focus,
 #prawn5:focus ~ #burnprawn5,
 #prawn5:focus ~ .kitchen .foodprawn5 label,
@@ -2865,24 +2970,6 @@ footer > span {
 
 .foodgarlic1 .grillfood {
     transform: rotate(63deg);
-}
-
-.doneness:checked ~ #garlic1,
-.doneness:checked ~ .kitchen .foodgarlic1 .grillgood {
-    animation: grillready 5s steps(1,end) 2.3s forwards !important;
-}
-
-.doneness:checked ~ #burngarlic1,
-.doneness:checked ~ .kitchen .foodgarlic1 .grillbad {
-    animation: grillburn .001s steps(1,start) 7.3s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodgarlic1 .turnmark {
-    animation: grillmark 5s linear 2.3s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodgarlic1 .grillfood {
-    animation: cookgarlic 5s linear 2.3s forwards !important;
 }
 
 #garlic1:focus,
@@ -2924,24 +3011,6 @@ footer > span {
     transform: rotate(41deg);
 }
 
-.doneness:checked ~ #garlic2,
-.doneness:checked ~ .kitchen .foodgarlic2 .grillgood {
-    animation: grillready 5s steps(1,end) 5.85s forwards !important;
-}
-
-.doneness:checked ~ #burngarlic2,
-.doneness:checked ~ .kitchen .foodgarlic2 .grillbad {
-    animation: grillburn .001s steps(1,start) 10.85s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodgarlic2 .turnmark {
-    animation: grillmark 5s linear 5.85s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodgarlic2 .grillfood {
-    animation: cookgarlic 5s linear 5.85s forwards !important;
-}
-
 #garlic2:focus,
 #garlic2:focus ~ #burngarlic2,
 #garlic2:focus ~ .kitchen .foodgarlic2 label,
@@ -2979,24 +3048,6 @@ footer > span {
 
 .foodgarlic3 .grillfood {
     transform: rotate(-65deg);
-}
-
-.doneness:checked ~ #garlic3,
-.doneness:checked ~ .kitchen .foodgarlic3 .grillgood {
-    animation: grillready 5s steps(1,end) 7.3s forwards !important;
-}
-
-.doneness:checked ~ #burngarlic3,
-.doneness:checked ~ .kitchen .foodgarlic3 .grillbad {
-    animation: grillburn .001s steps(1,start) 12.3s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodgarlic3 .turnmark {
-    animation: grillmark 5s linear 7.3s forwards !important;
-}
-
-.doneness:checked ~ .kitchen .foodgarlic3 .grillfood {
-    animation: cookgarlic 5s linear 7.3s forwards !important;
 }
 
 #garlic3:focus,
@@ -3041,7 +3092,7 @@ footer > span {
     to { filter: sepia(.86) saturate(.95) brightness(.44) contrast(1.18); }
 }
 
-.ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ #toss {
+.ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ .ingredient:checked ~ #combine:not(:checked) {
     visibility: visible;
 }
 
@@ -3380,7 +3431,7 @@ footer > span {
         animation: toolshine 1.15s ease-in-out infinite;
     }
 
-    #noodle:checked ~ .kitchen .noodleskimmer { animation: liftskimmer 2.6s ease-in-out infinite alternate; }
+    .ticket:checked ~ #rawstage:checked ~ .kitchen .noodleskimmer { animation: liftskimmer 2.6s ease-in-out infinite alternate; }
     .heatgrip:active ~ .kitchen .wokmotion, #heatmobile:checked ~ .kitchen .wokmotion { animation: tosslines .6s ease-in-out infinite alternate; }
 
     #waiting:checked ~ .kitchen .bellfigure {
@@ -3416,7 +3467,13 @@ footer > span {
         width: 72vw; max-width: 76vh;
         transform: translate(-50%, -50%);
     }
-    .storyrest img { display: block; width: 100%; }
+    
+    .restphoto {
+        width: 100%;
+        padding-bottom: 100%;
+        background: url("img/topshrimpfive.webp") center / contain no-repeat;
+    }
+    
     .storyrest a {display: block; text-align: center; color: #a70b48; font-weight: bold;}
 
     .truckgame .utensil > img {
@@ -3424,4 +3481,433 @@ footer > span {
     }
 
     .result:checked ~ .kitchen .counterguest { animation: none; }
+}
+
+
+.truckgame .addnoodles {
+    left: 84%;
+    top: 56%;
+    width: 28%;
+    max-width: 300px;
+}
+.truckgame .servechoices {
+    left: 84%;
+    top: 49%;
+    width: 22.5%;
+    max-width: 237px;
+}
+.truckgame .addnoodles > img,
+.truckgame .servechoices > img {
+    width: 100%;
+}
+.truckgame .addnoodles .objectname,
+.truckgame .servechoices .objectname {
+    margin-top: 0;
+    font-size: 19px;
+}
+.ticket:checked ~ #rawstage:checked ~ .kitchen .panpasta {
+    transform-origin: 44.8% 45.4%;
+    transform: scale(1.10);
+}
+.truckgame > .heatgrip,
+.kitchen .heatmobile {
+    min-height: 44px;
+}
+.truckgame > .heatgrip::after,
+.kitchen label.heatmobile::after,
+#heatmobile:checked ~ .kitchen .heatmobile::after {
+    content: none;
+}
+.gripcue {
+    position: absolute;
+    left: 54%;
+    top: 50%;
+    width: 30px;
+    height: 30px;
+    transform: translate(-50%, -50%) rotate(-32deg);
+    color: #fff4d9;
+    text-align: center;
+}
+.gripcue b {
+    position: absolute;
+    right: 18px;
+    bottom: 14px;
+    padding: 4px 13px 5px;
+    border: 2px solid #ffedc8;
+    border-radius: 24px;
+    box-shadow: 0 2px 0 #6a3142;
+    color: #fff5dc;
+    background: #8a1949;
+    font: bold 25px/1.12 Arial, 'Apple SD Gothic Neo', sans-serif;
+    white-space: nowrap;
+}
+.gripcue i {
+    position: absolute;
+    left: 5px;
+    top: 11px;
+    width: 23px;
+    height: 15px;
+    background: #ffdf80;
+    transform: rotate(36deg);
+    clip-path: polygon(0 33%, 54% 33%, 54% 0, 100% 50%, 54% 100%, 54% 67%, 0 67%);
+}
+.heatstop,
+#heatmobile:checked ~ .kitchen .heatstart {
+    display: none;
+}
+#heatmobile:checked ~ .kitchen .heatstop {
+    display: block;
+}
+@media (max-width: 612px) {
+    .truckgame .addnoodles {
+        left: 79.5%;
+        top: 45%;
+        width: 38%;
+    }
+    .truckgame .servechoices {
+        left: 81.5%;
+        top: 49%;
+        width: 34%;
+    }
+    .truckgame .addnoodles .objectname,
+    .truckgame .servechoices .objectname {
+        position: relative;
+        margin-top: -.40em;
+        padding-right: 6%;
+        text-align: right;
+        font-size: 15px;
+        text-shadow: -1px -1px #fff1d5, 1px -1px #fff1d5, -1px 1px #fff1d5, 1px 1px #fff1d5;
+    }
+    .gripcue b {
+        font-size: 21px;
+        padding: 3px 10px 4px;
+    }
+}
+
+.seasonstation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+}
+.seasonstation > *, .sauceswirl, .chiliflakes, .saucedpasta { display: none; }
+.seasonstation label {
+    position: absolute;
+    pointer-events: auto;
+    cursor: pointer;
+    border-radius: 42%;
+}
+.seasonstation label img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    pointer-events: none;
+}
+.sauceaction, .poursauce, .chiliaction, .pepperpour {
+    position: absolute;
+    left: 26%;
+    top: 29%;
+    width: 14%;
+    height: 23%;
+    min-width: 44px;
+    min-height: 48px;
+    transform: translate(-50%, -50%) rotate(9deg);
+}
+.seasonarrow {
+    position: absolute;
+    right: -16px;
+    top: -12px;
+    padding: 0 5px 2px;
+    border: 2px solid #fff1c8;
+    border-radius: 50%;
+    background: #651d37;
+    color: white;
+    font: bold 24px/1 sans-serif;
+}
+.seasonstation .stirpoint { cursor: grab; }
+.stirpoint {
+    width: 18%;
+    height: 15%;
+    min-width: 46px;
+    min-height: 46px;
+    transform: translate(-50%, -50%);
+}
+.pointone { left: 64%; top: 26%; }
+.pointtwo { left: 59%; top: 68%; }
+.pointthree { left: 20%; top: 47%; }
+.pointtwo .seasonarrow { top: auto; bottom: -5px; }
+.pointthree .seasonarrow { right: auto; left: -8px; }
+.stirtool {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform-origin: 45% 44.64%;
+}
+.saucestream {
+    position: absolute;
+    top: 34%;
+    left: 35%;
+    width: 1.1%;
+    height: 10%;
+    border-radius: 50%;
+    background: #a73922;
+    transform-origin: top center;
+}
+.seasonstate:checked { visibility: hidden !important; }
+#combine:checked ~ #sauce:not(:checked),
+#sauce:checked ~ #stirone:not(:checked),
+#stirone:checked ~ #stirtwo:not(:checked),
+#stirtwo:checked ~ #stirthree:not(:checked),
+#stirthree:checked ~ #toss:not(:checked) { visibility: visible; }
+form:valid > #toss { visibility: hidden !important; }
+#combine:checked ~ .kitchen .panpasta { display: block; }
+#combine:checked ~ .kitchen .shrimpwords,
+#combine:checked ~ .kitchen .squeezebottle { display: none; }
+#combine:checked ~ #sauce:not(:checked) ~ .kitchen .saucewords,
+#combine:checked ~ #sauce:not(:checked) ~ .kitchen .sauceaction,
+#sauce:checked ~ #stirthree:not(:checked) ~ .kitchen .stirwords,
+#sauce:checked ~ #stirthree:not(:checked) ~ .kitchen .stirtool,
+#sauce:checked ~ #stirone:not(:checked) ~ .kitchen .pointone,
+#stirone:checked ~ #stirtwo:not(:checked) ~ .kitchen .pointtwo,
+#stirtwo:checked ~ #stirthree:not(:checked) ~ .kitchen .pointthree,
+#stirthree:checked ~ #toss:not(:checked) ~ .kitchen .chiliwords,
+#stirthree:checked ~ #toss:not(:checked) ~ .kitchen .chiliaction { display: block; }
+#great:checked ~ .kitchen .chiliwords, #okay:checked ~ .kitchen .chiliwords, #miss:checked ~ .kitchen .chiliwords,
+#great:checked ~ .kitchen .chiliaction, #okay:checked ~ .kitchen .chiliaction, #miss:checked ~ .kitchen .chiliaction { display: none !important; }
+#sauce:focus ~ .kitchen .sauceaction, #stirone:focus ~ .kitchen .pointone, #stirtwo:focus ~ .kitchen .pointtwo,
+#stirthree:focus ~ .kitchen .pointthree, #toss:focus ~ .kitchen .chiliaction { outline: 3px dashed #983747; }
+#stirone:checked ~ .kitchen .stirtool { transform: rotate(100deg); }
+#stirtwo:checked ~ .kitchen .stirtool { transform: rotate(215deg); }
+#sauce:checked ~ .kitchen .sauceswirl { display: block; opacity: .94; }
+#stirone:checked ~ .kitchen .sauceswirl { opacity: .67; }
+#stirtwo:checked ~ .kitchen .sauceswirl { opacity: .36; }
+#stirthree:checked ~ .kitchen .sauceswirl { opacity: 0; }
+.panpasta, .saucedpasta, .sauceswirl { transform-origin: 45% 47%; }
+#sauce:checked ~ .kitchen .saucedpasta { display: block; opacity: .07; }
+#stirone:checked ~ .kitchen .saucedpasta { opacity: .34; }
+#stirtwo:checked ~ .kitchen .saucedpasta { opacity: .71; }
+#stirthree:checked ~ .kitchen .saucedpasta { opacity: 1; }
+#stirone:checked ~ .kitchen .panpasta, #stirone:checked ~ .kitchen .saucedpasta, #stirone:checked ~ .kitchen .sauceswirl { transform: scaleY(.76) rotate(82deg) scaleY(1.32); }
+#stirtwo:checked ~ .kitchen .panpasta, #stirtwo:checked ~ .kitchen .saucedpasta, #stirtwo:checked ~ .kitchen .sauceswirl { transform: scaleY(.76) rotate(170deg) scaleY(1.32); }
+#stirthree:checked ~ .kitchen .panpasta, #stirthree:checked ~ .kitchen .saucedpasta, #stirthree:checked ~ .kitchen .sauceswirl { transform: scaleY(.76) rotate(250deg) scaleY(1.32); }
+#toss:checked ~ .kitchen .saucedpasta { animation: searcolor 2.4s linear both !important; animation-play-state: paused !important; }
+#toss:checked ~ .heatgrip:active ~ .kitchen .saucedpasta, #toss:checked ~ #heatmobile:checked ~ .kitchen .saucedpasta { animation-play-state: running !important; }
+#toss:checked ~ .kitchen .chiliflakes, .result:checked ~ .kitchen .chiliflakes { display: block; }
+#combine:checked ~ .ordersteps li:nth-child(2), #toss:checked ~ .ordersteps li:nth-child(3),
+#great:checked ~ .ordersteps li:nth-child(3), #okay:checked ~ .ordersteps li:nth-child(3), #miss:checked ~ .ordersteps li:nth-child(3) {
+    background: #fed0b6;
+    color: #902442;
+}
+#combine:checked ~ #stirthree:not(:checked) ~ .ordersteps li:nth-child(3),
+#stirthree:checked ~ #toss:not(:checked) ~ #great:not(:checked) ~ #okay:not(:checked) ~ #miss:not(:checked) ~ .ordersteps li:nth-child(3) {
+    background: #52142b;
+    color: #fff4df;
+}
+@keyframes sauceangle {
+    0% { opacity: 1; transform: translate(-50%, -50%) rotate(9deg); }
+    24%, 68% { opacity: 1; transform: translate(-13%, -50%) rotate(127deg); }
+    100% { opacity: 0; transform: translate(-50%, -53%) rotate(14deg); }
+}
+@keyframes saucejet {
+    0%, 20% { opacity: 0; transform: rotate(-20deg) scaleY(.05); }
+    35%, 61% { opacity: 1; transform: rotate(-20deg) scaleY(1); }
+    84%, 100% { opacity: 0; transform: rotate(-20deg) scaleY(.12); }
+}
+@keyframes pepperflick {
+    0% { opacity: 1; transform: translate(-50%, -50%) rotate(9deg); }
+    22%, 47%, 74% { opacity: 1; transform: translate(12%, -50%) rotate(121deg); }
+    34%, 60% { opacity: 1; transform: translate(-5%, -68%) rotate(98deg); }
+    100% { opacity: 0; transform: translate(-50%, -63%) rotate(27deg); }
+}
+@keyframes chiliarrival {
+    0%, 22% { opacity: 0; transform: translate(-6%, -12%) scale(.9); }
+    73% { opacity: 1; transform: translate(0, -1%); }
+    100% { opacity: 1; transform: translate(0, 0); }
+}
+@keyframes swirlarrival {
+    from { opacity: 0; }
+    to { opacity: .94; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    #sauce:checked ~ #stirone:not(:checked) ~ .kitchen .poursauce { display: block; animation: sauceangle .7s ease-in-out both; }
+    #sauce:checked ~ #stirone:not(:checked) ~ .kitchen .saucestream { display: block; animation: saucejet .7s ease-in-out both; }
+    #sauce:checked ~ #stirone:not(:checked) ~ .kitchen .sauceswirl { animation: swirlarrival .56s ease-out both; }
+    #toss:checked ~ .kitchen .pepperpour { display: block; animation: pepperflick .72s ease-out both; }
+    #toss:checked ~ .kitchen .chiliflakes { animation: chiliarrival .72s ease-out both; }
+    .stirtool, .panpasta, .saucedpasta, .sauceswirl { transition: transform .45s cubic-bezier(.23,.72,.35,1), opacity .4s ease-in-out; }
+    .seasonarrow { animation: stirguide .84s ease-in-out infinite alternate; }
+}
+@keyframes stirguide {
+    from { transform: translateY(-3px); }
+    to { transform: translateY(2px); }
+}
+.truckgame .acceptorder {
+    display: block;
+    visibility: hidden;
+}
+#waiting:checked ~ .kitchen .acceptorder {
+    visibility: visible;
+}
+.ticketpick {
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    cursor: pointer;
+}
+.ticket, .ticketpick {
+    animation: bellchoice 1.72s steps(1, end) infinite !important;
+}
+@keyframes bellchoice {
+    0% { visibility: visible; }
+    25%, 100% { visibility: hidden; }
+}
+.ticket.drawtwo, .ticketpick.drawtwo { animation-delay: -1.29s !important; }
+.ticket.drawthree, .ticketpick.drawthree { animation-delay: -.86s !important; }
+.ticket.drawfour, .ticketpick.drawfour { animation-delay: -.43s !important; }
+#waiting:not(:checked) ~ .ticket,
+#waiting:not(:checked) ~ .kitchen .ticketpick {
+    visibility: hidden !important;
+}
+#waiting:checked ~ .ticket:focus,
+#waiting:checked ~ .kitchen .ticketpick:active {
+    visibility: visible !important;
+}
+.ticketpick:active { z-index: 2; }
+
+.doneness:checked ~ .shrimpcount.grillgood,
+.doneness:checked ~ .kitchen .shrimpitem .grillgood {
+    animation: grillready 6s steps(1, end) forwards !important;
+}
+
+.doneness:checked ~ .shrimpcount.grillbad,
+.doneness:checked ~ .kitchen .shrimpitem .grillbad {
+    animation: grillburn 6s steps(1, end) forwards !important;
+}
+
+.doneness:checked ~ .kitchen .shrimpitem .grillfood {
+    animation: cookprawns 6s linear forwards !important;
+}
+.doneness:checked ~ .kitchen .shrimpitem .turnmark {
+    animation: grillmark 6s linear forwards !important;
+}
+
+.doneness:checked ~ .garliccount.grillgood,
+.doneness:checked ~ .kitchen .garlicitem .grillgood {
+    animation: grillready 5s steps(1, end) forwards !important;
+}
+
+.doneness:checked ~ .garliccount.grillbad,
+.doneness:checked ~ .kitchen .garlicitem .grillbad {
+    animation: grillburn 5s steps(1, end) forwards !important;
+}
+
+.doneness:checked ~ .kitchen .garlicitem .grillfood {
+    animation: cookgarlic 5s linear forwards !important;
+}
+.doneness:checked ~ .kitchen .garlicitem .turnmark {
+    animation: grillmark 5s linear forwards !important;
+}
+
+#noodle:checked ~ .batch1,
+#noodle:checked ~ .kitchen .batch1,
+#ticketb:checked ~ .batch7,
+#ticketb:checked ~ .kitchen .batch7,
+#ticketc:checked ~ .batch3,
+#ticketc:checked ~ .kitchen .batch3,
+#ticketd:checked ~ .batch6,
+#ticketd:checked ~ .kitchen .batch6 {
+    animation-delay: .65s !important;
+}
+
+#noodle:checked ~ .batch4,
+#noodle:checked ~ .kitchen .batch4,
+#ticketb:checked ~ .batch5,
+#ticketb:checked ~ .kitchen .batch5,
+#ticketc:checked ~ .batch8,
+#ticketc:checked ~ .kitchen .batch8,
+#ticketd:checked ~ .batch2,
+#ticketd:checked ~ .kitchen .batch2 {
+    animation-delay: 1.65s !important;
+}
+
+#noodle:checked ~ .batch6,
+#noodle:checked ~ .kitchen .batch6,
+#ticketb:checked ~ .batch2,
+#ticketb:checked ~ .kitchen .batch2,
+#ticketc:checked ~ .batch4,
+#ticketc:checked ~ .kitchen .batch4,
+#ticketd:checked ~ .batch7,
+#ticketd:checked ~ .kitchen .batch7 {
+    animation-delay: 2.3s !important;
+}
+
+#noodle:checked ~ .batch3,
+#noodle:checked ~ .kitchen .batch3,
+#ticketb:checked ~ .batch8,
+#ticketb:checked ~ .kitchen .batch8,
+#ticketc:checked ~ .batch7,
+#ticketc:checked ~ .kitchen .batch7,
+#ticketd:checked ~ .batch1,
+#ticketd:checked ~ .kitchen .batch1 {
+    animation-delay: 3.1s !important;
+}
+
+#noodle:checked ~ .batch2,
+#noodle:checked ~ .kitchen .batch2,
+#ticketb:checked ~ .batch4,
+#ticketb:checked ~ .kitchen .batch4,
+#ticketc:checked ~ .batch5,
+#ticketc:checked ~ .kitchen .batch5,
+#ticketd:checked ~ .batch3,
+#ticketd:checked ~ .kitchen .batch3 {
+    animation-delay: 4.9s !important;
+}
+
+#noodle:checked ~ .batch7,
+#noodle:checked ~ .kitchen .batch7,
+#ticketb:checked ~ .batch1,
+#ticketb:checked ~ .kitchen .batch1,
+#ticketc:checked ~ .batch6,
+#ticketc:checked ~ .kitchen .batch6,
+#ticketd:checked ~ .batch8,
+#ticketd:checked ~ .kitchen .batch8 {
+    animation-delay: 5.85s !important;
+}
+
+#noodle:checked ~ .batch5,
+#noodle:checked ~ .kitchen .batch5,
+#ticketb:checked ~ .batch6,
+#ticketb:checked ~ .kitchen .batch6,
+#ticketc:checked ~ .batch1,
+#ticketc:checked ~ .kitchen .batch1,
+#ticketd:checked ~ .batch4,
+#ticketd:checked ~ .kitchen .batch4 {
+    animation-delay: 6.6s !important;
+}
+
+#noodle:checked ~ .batch8,
+#noodle:checked ~ .kitchen .batch8,
+#ticketb:checked ~ .batch3,
+#ticketb:checked ~ .kitchen .batch3,
+#ticketc:checked ~ .batch2,
+#ticketc:checked ~ .kitchen .batch2,
+#ticketd:checked ~ .batch5,
+#ticketd:checked ~ .kitchen .batch5 {
+    animation-delay: 7.3s !important;
+}
+
+.doneness:checked ~ .kitchen .grillitem .grillgood,
+.doneness:checked ~ .kitchen .grillitem .grillbad,
+.doneness:checked ~ .kitchen .grillitem .turnmark,
+.doneness:checked ~ .kitchen .grillitem .grillfood {
+    animation-delay: inherit !important;
+}
+
+@media (max-width: 800px) and (prefers-reduced-motion: reduce) {
+    .restphoto { background-image: url("img/topshrimpfive720.webp"); }
 }
