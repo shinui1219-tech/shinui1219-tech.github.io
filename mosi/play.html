@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Wok Shift · MOSI 푸드트럭</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body class="truckpage">
 <header>
@@ -51,7 +51,9 @@
         <input id="stirone" type="checkbox" class="statecontrol seasonstate" aria-label="오른쪽 위 젓가락으로 면 젓기">
         <input id="stirtwo" type="checkbox" class="statecontrol seasonstate" aria-label="오른쪽 아래 젓가락으로 면 젓기">
         <input id="stirthree" type="checkbox" class="statecontrol seasonstate" aria-label="왼쪽 젓가락으로 면 젓기">
-        <input id="toss" type="radio" name="finish" required aria-label="고추통을 흔들어 고추 뿌리기" class="statecontrol finishstate">
+        <input id="cutone" type="checkbox" class="statecontrol seasonstate" aria-label="도마 위 홍고추 첫 번째 썰기">
+        <input id="cuttwo" type="checkbox" class="statecontrol seasonstate" aria-label="칼을 옮겨 홍고추 두 번째 썰기">
+        <input id="toss" type="radio" name="finish" required aria-label="도마 손잡이를 들어 썬 홍고추를 팬에 넣기" class="statecontrol finishstate">
         <button class="heatgrip" type="button" aria-label="팬 손잡이를 누르고 있다가 놓아서 불맛 조절하기"><span class="gripcue" aria-hidden="true"><b>꾹</b><i></i></span></button>
         <input id="heatmobile" type="checkbox" aria-label="팬 손잡이로 불 켜기 또는 끄기" class="statecontrol">
         <input id="great" type="radio" name="finish" aria-label="완성한 한 그릇 건네기" class="statecontrol finishstate result resultgreat niceseared">
@@ -82,7 +84,7 @@
                                 <img class="panpasta" src="img/game/pasta.svg" alt="">
                                 <img class="saucedpasta" src="img/game/saucedpasta.svg" alt="">
                                 <img class="sauceswirl" src="img/game/sauceswirl.svg" alt="">
-                                <img class="chiliflakes" src="img/game/chiliflakes.svg" alt="">
+                                <img class="chiliflakes" src="img/game/chiliflakes.svg?v=3" alt="">
                                 <img class="panfinish" src="img/game/garnish.svg" alt="">
                             </div>
                         </div>
@@ -98,8 +100,13 @@
                         <label class="stirpoint pointone" for="stirone"><span class="seasonarrow">↙</span></label>
                         <label class="stirpoint pointtwo" for="stirtwo"><span class="seasonarrow">↖</span></label>
                         <label class="stirpoint pointthree" for="stirthree"><span class="seasonarrow">↘</span></label>
-                        <label class="chiliaction" for="toss"><img src="img/game/chilijar.svg" alt=""><span class="seasonarrow">↓</span></label>
-                        <img class="pepperpour" src="img/game/chilijar.svg" alt="">
+                        <div class="chiliprep">
+                            <span class="cuttingboard" aria-hidden="true"></span>
+                            <img class="chiliknife" src="img/game/chiliknife.svg" alt="" draggable="false">
+                            <label class="knifetarget firstcut" for="cutone"><span class="seasonarrow" aria-hidden="true">↙</span></label>
+                            <label class="knifetarget nextcut" for="cuttwo"><span class="seasonarrow" aria-hidden="true">↙</span></label>
+                            <label class="boardtip" for="toss"><span class="seasonarrow" aria-hidden="true">↘</span></label>
+                        </div>
                     </div>
                     <div class="skimmercontrol" aria-hidden="true">
                         <label class="pickperfect" for="shrimp"></label>
@@ -172,7 +179,7 @@
                 </div>
                 <div class="saucewords"><h2>소스 붓기</h2></div>
                 <div class="stirwords"><h2>소스에 면 비비기</h2><p>젓가락을 따라 한 바퀴 ↻</p></div>
-                <div class="chiliwords"><h2>고추 뿌리기</h2></div>
+                <div class="chiliwords"><h2 class="chopcaption">홍고추 썰기</h2><h2 class="tipcaption">도마를 기울여 담기</h2></div>
                 <div class="tosswords">
                     <h2>불맛 내기</h2>
                 </div>
