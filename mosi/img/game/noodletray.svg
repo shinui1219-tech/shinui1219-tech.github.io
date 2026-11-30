@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 90" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+        <path id="strand" d="M23 43c-1-6 7-12 16-9s18-1 24-10 15-12 22-7-2 12-10 15-18 5-17 11 16 5 21-3 12-11 20-9 13 9 7 14M27 47c4-4 8-5 14-4s14-2 16-6S51 26 44 30s-11 4-10-1 8-12 18-9 16 3 20-1c12-10 22-4 19 3s-14 9-16 15 6 10 13 5 10-10 18-7M27 35c-4-4 8-13 18-14m16-5c11-10 24-9 27-4s1 9 8 10 11 4 12 9"/>
+    </defs>
+    <ellipse cx="67" cy="76" rx="45" ry="5" fill="#80515a" opacity=".2"/>
+    <path d="M12 47q4 19 31 26 26 8 54-2 15-6 23-24" fill="#f9d9ba" stroke="#775055" stroke-width="3"/>
+    <path d="M22 60q25 14 57 11t34-12" stroke="#d69e91" stroke-width="3"/>
+    <ellipse cx="66" cy="47" rx="54" ry="17" fill="#fff1cf" stroke="#815362" stroke-width="3"/>
+    <ellipse cx="66" cy="46" rx="45" ry="12" fill="#d3a891" stroke="#d2aa95" stroke-width="1.4"/>
+    <path d="M19 43q3-12 13-15c5-9 12-11 21-11q15-13 28-7 13 1 17 11 15 3 15 20 0 13-42 15-45 1-52-13Z" fill="#f1b569" stroke="#ae7447" stroke-width="2"/>
+    <use href="#strand" stroke="#bf814d" stroke-width="4.3"/>
+    <use href="#strand" stroke="#ffdc82" stroke-width="2.5"/>
+    <path d="M39 49q8 3 15-1m31 2q7-4 13-4" stroke="#ffd889" stroke-width="2.6"/>
+    <path d="M18 53q24 13 65 8" stroke="#fff7df" stroke-width="2"/>
+</svg>

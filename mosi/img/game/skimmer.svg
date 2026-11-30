@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 392" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+        <g id="lifted">
+            <path d="M223 129c-5 8 4 11 2 18s-10 9-9 17 2 13-6 17"/>
+            <path d="M227 128c4 9-2 15-1 22s8 8 5 16-8 8-7 15"/>
+            <path d="M229 130c9 7 1 15 3 22s9 9 6 16"/>
+            <path d="M220 130c-6 6-5 12-3 17s0 11-5 14"/>
+        </g>
+    </defs>
+    <g transform="rotate(-32 236 122)">
+        <path d="m230 119 29-10q7-2 13-2l73 5q8 0 13 6l-3 4q-4-4-11-5l-72-4q-6 0-12 2l-28 10z" fill="#a9b7b9" stroke="#563b4b" stroke-width="2.8"/>
+        <path d="m267 107 60 3q4 0 4 3t-5 3l-61-3q-4 0-3-3t5-3z" fill="#cd4f68" stroke="#65384a" stroke-width="2"/>
+        <path d="M235 116q-10-5-18-1l-5 3 3 2-4 3 4 1q3 5 13 3l10-5z" fill="#c3cdce" stroke="#563b4b" stroke-width="2.6"/>
+    </g>
+    <use href="#lifted" stroke="#97583c" stroke-width="5.6"/>
+    <use href="#lifted" stroke="#ffc879" stroke-width="3.8"/>
+    <use href="#lifted" stroke="#fff1a9" stroke-width="1.15" stroke-dasharray="10 7"/>
+    <g transform="rotate(-32 236 122)">
+        <path d="M234 125q17 6 27 7 6 1 13 0l72-9q8-1 9-5 2-5-5-5l-8-1 2-4 8 1q12 2 10 12-2 8-14 10l-73 8q-9 1-16-1l-27-7z" fill="#ebddd0" stroke="#523747" stroke-width="2.8"/>
+        <path d="m268 130 61-7q5 0 6 4 0 4-4 5l-62 6q-5 1-6-3 0-4 5-5z" fill="#e36579" stroke="#713d4d" stroke-width="2"/>
+        <path d="m277 131 43-5" stroke="#ffc3a7" stroke-width="1.7"/>
+        <path d="m303 129 1 3m4-4 1 3m4-4 1 3" stroke="#ab455c" stroke-width="1.1"/>
+        <path d="M238 124q-7-5-15-4l-9 2 3 2-5 2 4 2-3 2q8 7 17 4l10-4z" fill="#e7ded0" stroke="#533a49" stroke-width="2.7"/>
+        <path d="m222 126 10 1m-9 3 8 1" stroke="#a28e90" stroke-width="1.6"/>
+        <path d="M347 125q9-1 10-6" stroke="#ffefda" stroke-width="1.8"/>
+    </g>
+</svg>

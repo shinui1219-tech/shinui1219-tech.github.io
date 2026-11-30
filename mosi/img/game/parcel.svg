@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 110" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="60" cy="99" rx="38" ry="5" fill="#825063" opacity=".22"/>
+    <path d="m14 39 58 4 30-11-5 55-24 12-52-6z" fill="#fff0ce" stroke="#66384a" stroke-width="2.8"/>
+    <path d="m72 43 30-11-5 55-24 12z" fill="#ef7092" stroke="#903e59" stroke-width="2.2"/>
+    <path d="m14 39 17-14 54-1 17 8-30 12z" fill="#f54b80" stroke="#813d52" stroke-width="2.8"/>
+    <path d="m16 39 14-12 36 5-13 8z" fill="#ff99a8"/>
+    <path d="m66 32 17-7 16 7-26 9z" fill="#ef7194"/>
+    <path d="m27 42-2-18q-1-6 6-7l45-8q6-1 7 6l5 30" stroke="#6c4654" stroke-width="3.8"/>
+    <path d="m26 29-1-6q0-5 6-6l43-8" stroke="#edc8b1" stroke-width="1.2"/>
+    <path d="m23 83 49 6m1 0 24-10" stroke="#e34e74" stroke-width="3"/>
+    <g stroke="#fdd5b4" stroke-width="2.2">
+        <path d="M77 72c3-10 12-11 13-18s-7 1-7 7 9 6 12-1"/>
+        <path d="M76 77c4-8 8-9 13-9s6-4 7-8"/>
+    </g>
+    <text x="23" y="71" transform="rotate(5 23 71)" fill="#ce2a60" font-family="Arial Black,Arial,sans-serif" font-style="italic" font-weight="900" font-size="22" letter-spacing="-1.9">mosi</text>
+    <path d="m62 75 2-3 1 3 3 1-3 1-1 3-1-3-3-1z" fill="#de4975"/>
+</svg>

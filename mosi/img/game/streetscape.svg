@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 150" preserveAspectRatio="none">
+                        <defs>
+                            <pattern id="citywindows" width="18" height="16" patternUnits="userSpaceOnUse">
+                                <path fill="#f7c9aa" d="M4 3h7v6H4z"/>
+                            </pattern>
+                            <pattern id="awnstripes" width="94" height="52" patternUnits="userSpaceOnUse" patternTransform="skewX(-13)">
+                                <path fill="#d94360" d="M0 0h47v52H0z"/>
+                                <path fill="#ffe4b0" d="M47 0h47v52H47z"/>
+                            </pattern>
+                        </defs>
+                        <path fill="#ffd5a5" d="M0 0h800v150H0z"/>
+                        <circle cx="134" cy="42" r="23" fill="#fff0bf"/>
+                        <path fill="#edac9e" d="M0 83h48V61h32v21h33v-9h58V57h57v32h33v-8h36V52h15v-7h20v7h12v41h23V67h59v28h68V59h32v22h49v-9h31v20h49V61h49v27h48V70h24v11h34v69H0z"/>
+                        <path fill="url(#citywindows)" opacity=".72" d="M0 90h111v54H0zm172-26h54v76h-54zm126-7h44v80h-44zm70 16h56v68h-56zm290-7h45v74h-45z"/>
+                        <path d="M-20 53q108 39 218 0t216-2m72-6q110 44 205 1t144-13" stroke="#b16871" stroke-width="2" fill="none" opacity=".5"/>
+                        <path d="M62 120q18-29 34 0 7-19 22-14 11-21 27-7 17-10 27 13h19l6 38H54zM429 150q-2-31 16-31 11-23 29-10 6-20 25-11 18-5 23 18 13-6 22 16v18z" fill="#e6958b"/>
+                        <path d="M95 0h35L82 150H47zM151 0h8l-47 150h-8zm399 0h48l-48 150h-49z" fill="#fff4d5" opacity=".27"/>
+                        <path fill="url(#awnstripes)" d="M0 0h800v20q-19 15-40 1-22 16-46 1-23 14-47 0-24 16-47 0-23 15-47 0-24 15-47 0-24 14-47 0-24 16-47 0-23 15-47 0-24 16-47 0-23 15-47 0-24 16-47 0-23 15-47 0-24 16-47 0-23 15-47 0-24 16-47 0-24 15-49 0z"/>
+                    </svg>
