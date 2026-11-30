@@ -1,18 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 392" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 440 392" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <defs>
-    <g id="scallions" fill="#9eab68" stroke="#59614d" stroke-width="1">
-      <ellipse cx="159" cy="158" rx="4.8" ry="2.4" transform="rotate(-29 159 158)" />
-      <ellipse cx="223" cy="216" rx="5.6" ry="2.4" transform="rotate(28 223 216)" />
-      <path d="m125 189 6-3 1 4-5 2zm120-41 7 1-2 4-6-2zm25 59 7-4 1 4-7 4zm-102 21 3-5 4 3-4 5z" />
+    <g id="ring">
+      <path d="M-9 0c0-4 4-6 9-6s9 2 9 6-4 6-9 6-9-2-9-6zm4 0c0 1.6 2.3 2.5 5 2.5s5-1 5-2.5-2.4-2.5-5-2.5-5 1-5 2.5z" fill="#8cd37b" fill-rule="evenodd" stroke="#305642" stroke-width="1.6"/>
+      <path d="M-6-2q4-3 9-2" stroke="#c6eaa8" stroke-width="1.6"/>
+    </g>
+    <g id="baton">
+      <path d="M-10-3-1-4l11 1v6L0 5l-10-2Z" fill="#659c5d" stroke="#305642" stroke-width="1.7"/>
+      <path d="m-7-1 7-1 7 1" stroke="#a8d878" stroke-width="2"/>
     </g>
   </defs>
-  <g class="panfinish">
-    <use href="#scallions" transform="translate(24 -7)" />
-    <g fill="#f3d3a0">
-      <ellipse cx="178" cy="159" rx="2.6" ry="1.2" />
-      <ellipse cx="224" cy="182" rx="2.4" ry="1.4" />
-      <ellipse cx="182" cy="204" rx="1.6" ry="2.3" />
-      <ellipse cx="135" cy="175" rx="2.6" ry="1.4" />
-    </g>
-  </g>
+  <use xlink:href="#ring" transform="translate(150 143) rotate(-27)"/>
+  <use xlink:href="#ring" transform="translate(244 135) rotate(22) scale(.86)"/>
+  <use xlink:href="#ring" transform="translate(127 174) rotate(12) scale(.89)"/>
+  <use xlink:href="#ring" transform="translate(256 186) rotate(-21)"/>
+  <use xlink:href="#ring" transform="translate(206 222) rotate(18) scale(.84)"/>
+  <use xlink:href="#baton" transform="translate(185 143) rotate(-18)"/>
+  <use xlink:href="#baton" transform="translate(229 178) rotate(32) scale(.86)"/>
+  <use xlink:href="#baton" transform="translate(151 215) rotate(33) scale(.85)"/>
 </svg>

@@ -9,6 +9,9 @@
       <ellipse cx="220" cy="43" rx="6" ry="5" fill="#8f5d54" stroke="#70414a" stroke-width="2"/>
       <path d="m155 80 8-8m-2 12 12-12" stroke="#d59c70" stroke-width="1.3"/>
     </g>
+    <g id="scallion" stroke="#35664b" stroke-width="1.6">
+      <path d="M-8 0c0-3.5 3.6-6 8-6s8 2.5 8 6-3.6 6-8 6-8-2.5-8-6zm4 0c0 1.3 1.8 2 4 2s4-.7 4-2-1.8-2-4-2-4 .7-4 2z" fill="#8acb62" fill-rule="evenodd"/>
+    </g>
     <g id="stem" stroke="#3e5037" stroke-width="2.1">
       <path d="M152 53q7-8 18-7 7 1 9-6l4 1q-1 11-15 11l-10 5z" fill="#73804a"/>
       <path d="m147 48 10-1 4 6-6 7-5-2 2-4-6 1z" fill="#89904e"/>
@@ -55,6 +58,10 @@
     <use xlink:href="#ring" transform="translate(86 66) rotate(-19) scale(.91 .72)"/>
     <use xlink:href="#ring" transform="translate(100 79) rotate(15) scale(.92 .72)"/>
     <use xlink:href="#ring" transform="translate(110 59) rotate(-30) scale(.91 .74)"/>
+    <use xlink:href="#scallion" transform="translate(37 42) rotate(-22)"/>
+    <use xlink:href="#scallion" transform="translate(57 39) rotate(24) scale(.85)"/>
+    <use xlink:href="#scallion" transform="translate(47 53) rotate(13) scale(.88)"/>
+    <use xlink:href="#scallion" transform="translate(72 46) rotate(-32) scale(.7)"/>
     <path d="m67 95 3-1m34-5 3 1m15-13 2-1" stroke="#ffdf9a" stroke-width="2.5"/>
   </g>
   <g transform="translate(720)"><use xlink:href="#board"/><use xlink:href="#stub" transform="translate(6 -1)"/></g>
