@@ -2326,7 +2326,7 @@ footer > span {
 }
 
 .utensil::after, .turnmark::before,
-.skimmercontrol::after, .sauceaction::after, .mixcontrol::after,
+.skimmercontrol::after, .sauceaction::before, .sauceaction::after, .mixcontrol::after,
 .knifetarget::after, .boardtip::after, .gripcue::after {
     content: '';
     position: absolute;
@@ -3342,25 +3342,26 @@ footer > span {
 }
 .gripcue b {
     position: absolute;
-    left: 76%;
-    bottom: calc(100% + 8px);
-    padding: 4px 13px 5px;
-    border: 2px solid #ffedc8;
-    border-radius: 24px;
+    left: 100%;
+    bottom: 160%;
+    min-width: 108px;
+    padding: 9px 15px 11px;
+    border: 3px solid #ffedc8;
+    border-radius: 36px;
     box-shadow: 0 2px 0 #6a3142;
     color: #fff5dc;
     background: #8a1949;
-    font: bold 25px/1.12 Arial, 'Apple SD Gothic Neo', sans-serif;
+    font: bold 37px/1.12 Arial, 'Apple SD Gothic Neo', sans-serif;
     white-space: nowrap;
 }
 .gripcue i {
     position: absolute;
-    left: 23px;
-    top: -5px;
-    width: 23px;
-    height: 15px;
+    left: 15px;
+    top: -9px;
+    width: 54px;
+    height: 18px;
     background: #ffdf80;
-    transform: rotate(135deg);
+    transform: rotate(140deg);
     clip-path: polygon(0 33%, 54% 33%, 54% 0, 100% 50%, 54% 100%, 54% 67%, 0 67%);
 }
 .heatstop,
@@ -3391,11 +3392,23 @@ footer > span {
         text-shadow: -1px -1px #fff1d5, 1px -1px #fff1d5, -1px 1px #fff1d5, 1px 1px #fff1d5;
     }
     .gripcue b {
-        font-size: 21px;
-        padding: 3px 10px 4px;
-        left: 72%;
-        transform: translateX(-47%);
+        font-size: 27px;
+        min-width: 83px;
+        padding: 5px 11px 7px;
+        left: 74%;
+        bottom: 138%;
+        transform: translateX(-49%);
     }
+    .gripcue i {
+        left: 7px;
+        top: -8px;
+        width: 37px;
+        height: 14px;
+        transform: rotate(126deg);
+    }
+}
+@media (max-width: 360px) {
+    .gripcue b { left: 51%; min-width: 76px; font-size: 25px; }
 }
 
 .seasonstation {
@@ -3421,7 +3434,7 @@ footer > span {
     object-fit: contain;
     pointer-events: none;
 }
-.sauceaction, .poursauce {
+.sauceaction {
     position: absolute;
     left: 26%;
     top: 29%;
@@ -3483,15 +3496,43 @@ footer > span {
     height: 100%;
     transform-origin: 44.77% 44.64%;
 }
+.poursauce {
+    position: absolute;
+    left: 26%;
+    top: 29%;
+    width: 10.18%;
+    transform: translate(-50%, -50%) rotate(9deg);
+}
+.poursauce::before {
+    content: "";
+    display: block;
+    padding-top: 201.2987%;
+}
+.poursauce img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
 .saucestream {
     position: absolute;
-    top: 34%;
-    left: 35%;
-    width: 1.1%;
-    height: 10%;
-    border-radius: 50%;
-    background: #a73922;
-    transform-origin: top center;
+    left: 49%;
+    top: 4.05%;
+    width: 10%;
+    height: 58%;
+    opacity: 0;
+    transform-origin: 0 0;
+}
+.saucestream::before {
+    content: "";
+    position: absolute;
+    left: -50%;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 38% 38% 65% 70%;
+    background: linear-gradient(to right, #7e2426, #ce5230 54%, #963127);
 }
 .seasonstate:checked { visibility: hidden !important; }
 .mixresult:checked ~ #cutone:not(:checked),
@@ -3653,13 +3694,17 @@ footer > span {
 
 @keyframes sauceangle {
     0% { opacity: 1; transform: translate(-50%, -50%) rotate(9deg); }
-    24%, 68% { opacity: 1; transform: translate(-13%, -50%) rotate(127deg); }
-    100% { opacity: 0; transform: translate(-50%, -53%) rotate(14deg); }
+    27%, 72% { opacity: 1; transform: translate(7%, -44%) rotate(125deg); }
+    100% { opacity: 0; transform: translate(-50%, -53%) rotate(9deg); }
 }
 @keyframes saucejet {
-    0%, 20% { opacity: 0; transform: rotate(-20deg) scaleY(.05); }
-    35%, 61% { opacity: 1; transform: rotate(-20deg) scaleY(1); }
-    84%, 100% { opacity: 0; transform: rotate(-20deg) scaleY(.12); }
+    0%, 27% { opacity: 0; transform: rotate(-125deg) scaleY(.04); }
+    41%, 64% { opacity: 1; transform: rotate(-125deg) scaleY(1); }
+    72%, 100% { opacity: 0; transform: rotate(-125deg) scaleY(.24); }
+}
+@keyframes sauceglow {
+    0%, 100% { filter: brightness(1.08) drop-shadow(0 0 5px #fff7bc); }
+    48% { filter: brightness(1.22) drop-shadow(0 0 12px #fff2a4) drop-shadow(0 0 5px #ffe292); }
 }
 @keyframes chiliarrival {
     0%, 22% { opacity: 0; transform: translate(-6%, -12%) scale(.9); }
@@ -3671,9 +3716,9 @@ footer > span {
     to { opacity: .94; }
 }
 @media (prefers-reduced-motion: no-preference) {
-    .saucegrade:checked ~ #mix:not(:checked) ~ #mixoff:not(:checked) ~ .kitchen .poursauce { display: block; animation: sauceangle .7s ease-in-out both; }
-    .saucegrade:checked ~ #mix:not(:checked) ~ #mixoff:not(:checked) ~ .kitchen .saucestream { display: block; animation: saucejet .7s ease-in-out both; }
-    .saucegrade:checked ~ #mix:not(:checked) ~ #mixoff:not(:checked) ~ .kitchen .sauceswirl { animation: swirlarrival .56s ease-out both; }
+    .saucegrade:checked ~ #mix:not(:checked) ~ #mixoff:not(:checked) ~ .kitchen .poursauce { display: block; animation: sauceangle .88s ease-in-out both; }
+    .saucegrade:checked ~ #mix:not(:checked) ~ #mixoff:not(:checked) ~ .kitchen .saucestream { animation: saucejet .88s linear both; }
+    .saucegrade:checked ~ #mix:not(:checked) ~ #mixoff:not(:checked) ~ .kitchen .sauceswirl { animation: swirlarrival .40s .36s ease-out both; }
     #toss:checked ~ .kitchen .chiliflakes { animation: chiliarrival .72s ease-out both; }
     .mixgrip:active ~ .kitchen .stirtool,
     #mixmobile:checked ~ #mix:not(:checked) ~ #mixoff:not(:checked) ~ .kitchen .stirtool {
@@ -3906,6 +3951,7 @@ footer > span {
     height: 100%;
     object-fit: contain;
     pointer-events: none;
+    filter: brightness(1.07) drop-shadow(0 0 5px #fff2a4);
 }
 
 .saucemeter, .mixmeter {
@@ -4041,11 +4087,17 @@ footer > span {
 
 
 .skimmercontrol::after { top: -19%; right: 9%; }
-.sauceaction::after { top: 15%; right: 23%; }
+.sauceaction::before { top: 49%; left: 15%; width: .8em; height: .8em; }
+.sauceaction::after { top: 12%; right: 18%; width: 1.28em; height: 1.28em; }
+@media (prefers-reduced-motion: no-preference) {
+    .sauceaction > img { animation: sauceglow 1.38s ease-in-out infinite; }
+    .sauceaction::after { animation: toolshine 1.45s ease-in-out infinite; }
+    .sauceaction::before { animation: toolshine 1.45s -.43s ease-in-out infinite; }
+}
 .mixcontrol::after { top: 7%; right: 27%; }
 .knifetarget::after { right: 25%; bottom: 15%; }
 .boardtip::after { top: 12%; right: 10%; }
-.gripcue::after { top: -128%; right: -115%; }
+.gripcue::after { top: -154%; left: -3%; }
 
 @media (hover: hover) {
     .utensil:hover::after, .skimmercontrol:hover::after,
@@ -4057,10 +4109,14 @@ footer > span {
         opacity: 1;
         transform: scale(1.36);
     }
-    .truckgame .utensil:hover > img, .sauceaction:hover > img,
+    .truckgame .utensil:hover > img,
     .grillitem:hover .grillfood, .chiliprep:hover .cuttingboard,
     .mixgrip:hover ~ .kitchen .stirtool, .mixstart:hover ~ .seasonstation .stirtool {
         filter: brightness(1.13) drop-shadow(0 0 4px #ffe9a1);
+    }
+    .sauceaction:hover > img {
+        animation: none;
+        filter: brightness(1.22) drop-shadow(0 0 10px #fff2a4);
     }
     .skimmercontrol:hover, .mixcontrol:hover {
         box-shadow: inset 0 0 0 2px rgba(255, 234, 173, .42);
