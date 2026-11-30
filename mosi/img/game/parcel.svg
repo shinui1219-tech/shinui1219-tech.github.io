@@ -12,6 +12,6 @@
         <path d="M77 72c3-10 12-11 13-18s-7 1-7 7 9 6 12-1"/>
         <path d="M76 77c4-8 8-9 13-9s6-4 7-8"/>
     </g>
-    <text x="23" y="71" transform="rotate(5 23 71)" fill="#ce2a60" font-family="Arial Black,Arial,sans-serif" font-style="italic" font-weight="900" font-size="22" letter-spacing="-1.9">mosi</text>
-    <path d="m62 75 2-3 1 3 3 1-3 1-1 3-1-3-3-1z" fill="#de4975"/>
+    <text x="45" y="70" text-anchor="middle" textLength="40" lengthAdjust="spacingAndGlyphs" transform="rotate(5 45 70)" fill="#ce2a60" font-family="Arial Black,Arial,sans-serif" font-style="italic" font-weight="900" font-size="19" letter-spacing="-1.4">mosi</text>
+    <path d="m61 76 2-3 1 3 3 1-3 1-1 3-1-3-3-1z" fill="#de4975"/>
 </svg>
