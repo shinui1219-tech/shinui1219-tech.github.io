@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Wok Shift · MOSI 푸드트럭</title>
-    <link rel="stylesheet" href="style.css?v=14">
+    <link rel="stylesheet" href="style.css?v=15">
 </head>
 <body class="truckpage">
 <header>
@@ -26,29 +26,17 @@
         <input type="radio" id="ticketc" name="ticket" aria-label="벨을 눌러 주문 받기" class="statecontrol ticket drawthree">
         <input type="radio" id="ticketd" name="ticket" aria-label="벨을 눌러 주문 받기" class="statecontrol ticket drawfour">
         <input type="radio" id="rawstage" name="cook" checked hidden>
-        <input type="checkbox" id="liftlock" aria-label="스페이스로 면 익힘 고정, 탭으로 면 건지기" class="statecontrol">
-        <input id="shrimp" type="radio" name="cook" aria-label="집게로 면 건지기" class="statecontrol doneness perfectnoodle">
-        <input id="soft" type="radio" name="cook" aria-label="집게로 면 건지기" class="statecontrol doneness failednoodle">
-        <input id="firm" type="radio" name="cook" aria-label="집게로 면 건지기" class="statecontrol doneness failednoodle">
-        <input id="prawn1" type="radio" name="prawn1side" aria-label="첫 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount batch1">
-        <input id="burnprawn1" type="radio" name="prawn1side" aria-label="탄 새우 뒤집기 · 첫 번째 새우" class="statecontrol grillbad ingredient shrimpcount batch1">
-        <input id="prawn2" type="radio" name="prawn2side" aria-label="두 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount batch2">
-        <input id="burnprawn2" type="radio" name="prawn2side" aria-label="탄 새우 뒤집기 · 두 번째 새우" class="statecontrol grillbad ingredient shrimpcount batch2">
-        <input id="prawn3" type="radio" name="prawn3side" aria-label="세 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount batch3">
-        <input id="burnprawn3" type="radio" name="prawn3side" aria-label="탄 새우 뒤집기 · 세 번째 새우" class="statecontrol grillbad ingredient shrimpcount batch3">
-        <input id="prawn4" type="radio" name="prawn4side" aria-label="네 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount batch4">
-        <input id="burnprawn4" type="radio" name="prawn4side" aria-label="탄 새우 뒤집기 · 네 번째 새우" class="statecontrol grillbad ingredient shrimpcount batch4">
-        <input id="prawn5" type="radio" name="prawn5side" aria-label="다섯 번째 새우 뒤집기" class="statecontrol grillgood ingredient shrimpcount batch5">
-        <input id="burnprawn5" type="radio" name="prawn5side" aria-label="탄 새우 뒤집기 · 다섯 번째 새우" class="statecontrol grillbad ingredient shrimpcount batch5">
-        <input id="garlic1" type="radio" name="garlic1side" aria-label="첫 번째 마늘 뒤집기" class="statecontrol grillgood ingredient garliccount batch6">
-        <input id="burngarlic1" type="radio" name="garlic1side" aria-label="탄 마늘 뒤집기 · 첫 번째 마늘" class="statecontrol grillbad ingredient garliccount batch6">
-        <input id="garlic2" type="radio" name="garlic2side" aria-label="두 번째 마늘 뒤집기" class="statecontrol grillgood ingredient garliccount batch7">
-        <input id="burngarlic2" type="radio" name="garlic2side" aria-label="탄 마늘 뒤집기 · 두 번째 마늘" class="statecontrol grillbad ingredient garliccount batch7">
-        <input id="garlic3" type="radio" name="garlic3side" aria-label="세 번째 마늘 뒤집기" class="statecontrol grillgood ingredient garliccount batch8">
-        <input id="burngarlic3" type="radio" name="garlic3side" aria-label="탄 마늘 뒤집기 · 세 번째 마늘" class="statecontrol grillbad ingredient garliccount batch8">
+        <input id="shrimp" type="radio" name="cook" aria-label="집게로 면 건지기" class="statecontrol doneness">
+        <input id="prawn1" type="checkbox" aria-label="첫 번째 새우 뒤집기" class="statecontrol ingredient shrimpcount batch1">
+        <input id="prawn2" type="checkbox" aria-label="두 번째 새우 뒤집기" class="statecontrol ingredient shrimpcount batch2">
+        <input id="prawn3" type="checkbox" aria-label="세 번째 새우 뒤집기" class="statecontrol ingredient shrimpcount batch3">
+        <input id="prawn4" type="checkbox" aria-label="네 번째 새우 뒤집기" class="statecontrol ingredient shrimpcount batch4">
+        <input id="prawn5" type="checkbox" aria-label="다섯 번째 새우 뒤집기" class="statecontrol ingredient shrimpcount batch5">
+        <input id="garlic1" type="checkbox" aria-label="첫 번째 마늘 뒤집기" class="statecontrol ingredient garliccount batch6">
+        <input id="garlic2" type="checkbox" aria-label="두 번째 마늘 뒤집기" class="statecontrol ingredient garliccount batch7">
+        <input id="garlic3" type="checkbox" aria-label="세 번째 마늘 뒤집기" class="statecontrol ingredient garliccount batch8">
         <input id="combine" type="checkbox" class="statecontrol seasonstate finishstate" aria-label="건져 둔 면을 팬에 합치기">
-        <input id="sauce" type="radio" name="seasoning" class="statecontrol seasonstate saucegrade saucegold" aria-label="게이지 중앙에서 소스 붓기">
-        <input id="sauceoff" type="radio" name="seasoning" class="statecontrol seasonstate saucegrade sauceplain" aria-label="지금 소스 붓기">
+        <input id="sauce" type="checkbox" class="statecontrol seasonstate saucegrade" aria-label="타이밍에 맞춰 소스 붓기">
         <input id="mixbegin" type="checkbox" class="statecontrol seasonstate" aria-label="젓가락으로 면 비비기 시작">
         <input id="mix" type="checkbox" class="statecontrol seasonstate mixresult" aria-label="노란 구간에서 비비기 멈추기">
         <label class="mixgrip mixstart" for="mixbegin"><span class="mixcue" aria-hidden="true">비비기</span></label>
@@ -56,19 +44,27 @@
         <input id="cutone" type="checkbox" class="statecontrol seasonstate" aria-label="도마 위 홍고추 첫 번째 썰기">
         <input id="cuttwo" type="checkbox" class="statecontrol seasonstate" aria-label="칼을 옮겨 홍고추 두 번째 썰기">
         <input id="toss" type="radio" name="finish" aria-label="도마를 눌러 썬 홍고추와 파를 팬에 넣기" class="statecontrol finishstate">
-        <button class="heatgrip" type="button" aria-label="팬 손잡이를 누르고 있다가 놓아서 불맛 조절하기"><span class="gripcue" aria-hidden="true"><b>꾹</b><i></i></span></button>
-        <input id="heatmobile" type="checkbox" aria-label="팬 손잡이로 불 켜기 또는 끄기" class="statecontrol">
-        <input id="great" type="radio" name="finish" aria-label="완성한 한 그릇 건네기" class="statecontrol finishstate result resultgreat">
-        <input id="okay" type="radio" name="finish" aria-label="완성한 한 그릇 건네기" class="statecontrol finishstate result resultok failedheat">
-        <input id="miss" type="radio" name="finish" aria-label="완성한 한 그릇 건네기" class="statecontrol finishstate result resultmiss failedheat">
+        <input id="heatmobile" type="checkbox" class="statecontrol seasonstate" aria-label="팬 손잡이로 불 켜기">
+        <input id="heatdone" type="checkbox" class="statecontrol seasonstate" aria-label="좋은 타이밍에 팬 손잡이 놓기">
+        <label class="heatgrip heatbegin" for="heatmobile"><span class="gripcue" aria-hidden="true"><b>켜기</b><i></i></span></label>
+        <label class="heatgrip heatrelease" for="heatdone"><span class="gripcue" aria-hidden="true"><b class="mousecue">꾹</b><b class="touchcue">끄기</b><i></i></span></label>
+        <input id="serve" type="radio" name="finish" aria-label="완성한 한 그릇 건네기" class="statecontrol finishstate result">
         <div class="kitchen">
             <div class="kitchenart">
                 <div class="stallwindow" aria-hidden="true">
                     <img class="streetscape" src="img/game/streetscape.svg" alt="">
                     <div class="counterguest" aria-hidden="true">
                         <img class="guestwaitingart" src="img/game/guest.svg" alt="">
-                        <img class="guesthappyart happyreaction" src="img/game/guesthappy.svg" alt="">
-                        <img class="guestretryart retryreaction" src="img/game/guestretry.svg" alt="">
+                        <div class="scoretrack guesttrack" aria-hidden="true">
+                            <div class="scoretally">
+                            <div class="scoregroup"><span class="scoremark noodlescore"></span></div>
+                            <div class="scoregroup"><span class="batch1"><span class="scoremark grillscore prawnscore part1"></span></span><span class="batch2"><span class="scoremark grillscore prawnscore part2"></span></span><span class="batch3"><span class="scoremark grillscore prawnscore part3"></span></span><span class="batch4"><span class="scoremark grillscore prawnscore part4"></span></span><span class="batch5"><span class="scoremark grillscore prawnscore part5"></span></span></div>
+                            <div class="scoregroup"><span class="batch6"><span class="scoremark grillscore garlicscore part6"></span></span><span class="batch7"><span class="scoremark grillscore garlicscore part7"></span></span><span class="batch8"><span class="scoremark grillscore garlicscore part8"></span></span></div>
+                            <div class="scoregroup"><span class="scoremark saucescore"></span><span class="scoremark mixscore"></span></div>
+                            <div class="scoregroup"><span class="scoremark heatscore"></span></div>
+                            </div>
+                            <div class="scoreslots"><img class="scoreslot slotzero" src="img/game/guesthappy.svg" alt=""><img class="scoreslot slotone" src="img/game/guesthappy.svg" alt=""><img class="scoreslot slottwo" src="img/game/guestretry.svg" alt=""></div>
+                        </div>
                     </div>
                 </div>
                 <div class="workcounter" aria-hidden="true"></div>
@@ -76,9 +72,7 @@
                 <img class="squeezebottle" src="img/game/squeezebottle.svg" alt="">
                 <div class="chefstation">
                     <div class="skimmercontrol" aria-hidden="true">
-                        <label class="pickperfect" for="shrimp"></label>
-                        <label class="pickgood" for="soft"></label>
-                        <label class="pickmiss" for="firm"></label>
+                        <label for="shrimp"></label>
                     </div>
                     <div class="stationdrawing" aria-hidden="true">
                         <img src="img/game/hob.svg" alt="">
@@ -103,8 +97,7 @@
                         <div class="sauceaction">
                             <img src="img/game/squeezebottle.svg" alt="">
                             <span class="seasonarrow" aria-hidden="true">↓</span>
-                            <label class="saucepick saucegold" for="sauce"></label>
-                            <label class="saucepick sauceplain" for="sauceoff"></label>
+                            <label class="saucepick" for="sauce"></label>
                         </div>
                         <div class="poursauce" aria-hidden="true">
                             <img src="img/game/squeezebottle.svg" alt="">
@@ -123,50 +116,42 @@
                         <div class="grillitem batch1 foodprawn1 shrimpitem">
                             <img class="grillfood" src="img/game/prawn.svg?v=4" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
-                            <label class="grillgood" for="prawn1"></label>
-                            <label class="grillbad" for="burnprawn1"></label>
+                            <label class="fliptarget" for="prawn1"></label>
                         </div>
                         <div class="grillitem batch2 foodprawn2 shrimpitem">
                             <img class="grillfood" src="img/game/prawn.svg?v=4" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
-                            <label class="grillgood" for="prawn2"></label>
-                            <label class="grillbad" for="burnprawn2"></label>
+                            <label class="fliptarget" for="prawn2"></label>
                         </div>
                         <div class="grillitem batch3 foodprawn3 shrimpitem">
                             <img class="grillfood" src="img/game/prawn.svg?v=4" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
-                            <label class="grillgood" for="prawn3"></label>
-                            <label class="grillbad" for="burnprawn3"></label>
+                            <label class="fliptarget" for="prawn3"></label>
                         </div>
                         <div class="grillitem batch4 foodprawn4 shrimpitem">
                             <img class="grillfood" src="img/game/prawn.svg?v=4" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
-                            <label class="grillgood" for="prawn4"></label>
-                            <label class="grillbad" for="burnprawn4"></label>
+                            <label class="fliptarget" for="prawn4"></label>
                         </div>
                         <div class="grillitem batch5 foodprawn5 shrimpitem">
                             <img class="grillfood" src="img/game/prawn.svg?v=4" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
-                            <label class="grillgood" for="prawn5"></label>
-                            <label class="grillbad" for="burnprawn5"></label>
+                            <label class="fliptarget" for="prawn5"></label>
                         </div>
                         <div class="grillitem batch6 foodgarlic1 garlicitem">
                             <img class="grillfood" src="img/game/garlic.svg" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
-                            <label class="grillgood" for="garlic1"></label>
-                            <label class="grillbad" for="burngarlic1"></label>
+                            <label class="fliptarget" for="garlic1"></label>
                         </div>
                         <div class="grillitem batch7 foodgarlic2 garlicitem">
                             <img class="grillfood" src="img/game/garlic.svg" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
-                            <label class="grillgood" for="garlic2"></label>
-                            <label class="grillbad" for="burngarlic2"></label>
+                            <label class="fliptarget" for="garlic2"></label>
                         </div>
                         <div class="grillitem batch8 foodgarlic3 garlicitem">
                             <img class="grillfood" src="img/game/garlic.svg" alt="" aria-hidden="true" draggable="false">
                             <span class="turnmark" aria-hidden="true"></span>
-                            <label class="grillgood" for="garlic3"></label>
-                            <label class="grillbad" for="burngarlic3"></label>
+                            <label class="fliptarget" for="garlic3"></label>
                         </div>
                     </div>
                 </div>
@@ -177,6 +162,8 @@
                 </div>
                 <div class="noodlewords">
                     <h2>면 건지기</h2>
+                    <p class="mousecue">표시가 가운데에 오면 집게에서 손을 떼</p>
+                    <p class="touchcue">표시가 가운데에 오면 집게를 눌러</p>
                 </div>
                 <div class="shrimpwords">
                     <h2 class="flipinstruction">새우·마늘 뒤집기</h2>
@@ -185,7 +172,8 @@
                 </div>
                 <div class="saucewords">
                     <h2>소스 붓기</h2>
-                    <p>표시가 노란 구간에 오면 소스병을 눌러</p>
+                    <p class="mousecue">노란 구간에서 소스병을 놓아</p>
+                    <p class="touchcue">노란 구간에서 소스병을 눌러</p>
                 </div>
                 <div class="stirwords">
                     <h2>젓가락으로 비비기</h2>
@@ -195,11 +183,23 @@
                 <div class="chiliwords"><h2 class="chopcaption">홍고추 썰기</h2><h2 class="tipcaption">도마 눌러 고추·파 넣기</h2></div>
                 <div class="tosswords">
                     <h2>불맛 내기</h2>
+                    <p class="mousecue">팬 손잡이를 꾹 누르고 가운데에서 놓아</p>
+                    <p class="touchcue">손잡이로 불을 켜고 가운데에서 다시 눌러</p>
                 </div>
                 <div class="resultwords">
                     <h2>한 그릇 나왔어요!</h2>
-                    <p class="guestverdict happyreaction">“맛있어요! 잘 먹을게요.”</p>
-                    <p class="guestverdict retryreaction">“음… 오늘은 조금 아쉬워요.”</p>
+                    <div class="verdictline">
+                        <div class="scoretrack verdicttrack" aria-hidden="true">
+                            <div class="scoretally">
+                            <div class="scoregroup"><span class="scoremark noodlescore"></span></div>
+                            <div class="scoregroup"><span class="batch1"><span class="scoremark grillscore prawnscore part1"></span></span><span class="batch2"><span class="scoremark grillscore prawnscore part2"></span></span><span class="batch3"><span class="scoremark grillscore prawnscore part3"></span></span><span class="batch4"><span class="scoremark grillscore prawnscore part4"></span></span><span class="batch5"><span class="scoremark grillscore prawnscore part5"></span></span></div>
+                            <div class="scoregroup"><span class="batch6"><span class="scoremark grillscore garlicscore part6"></span></span><span class="batch7"><span class="scoremark grillscore garlicscore part7"></span></span><span class="batch8"><span class="scoremark grillscore garlicscore part8"></span></span></div>
+                            <div class="scoregroup"><span class="scoremark saucescore"></span><span class="scoremark mixscore"></span></div>
+                            <div class="scoregroup"><span class="scoremark heatscore"></span></div>
+                            </div>
+                            <div class="scoreslots"><span class="scoreslot slotzero">“맛있어요! 잘 먹을게요.”</span><span class="scoreslot slotone">“맛있어요! 잘 먹을게요.”</span><span class="scoreslot slottwo">“음… 오늘은 조금 아쉬워요.”</span></div>
+                        </div>
+                    </div>
                 </div>
             </div>
             <div class="acceptorder utensil">
@@ -211,40 +211,80 @@
                 <label for="ticketd" class="ticketpick drawfour"></label>
             </div>
             <div class="mixmeter" aria-hidden="true"><i></i></div>
+            <div class="stagegrade noodlegrade" aria-hidden="true">
+                <div class="scoretrack">
+                    <div class="scoregroup"><span class="scoremark noodlescore"></span></div>
+                    <div class="scoreslots"><span class="scoreslot slotzero">탱글하게 익었어</span><span class="scoreslot slotone">면 익힘이 아쉬워</span></div>
+                </div>
+            </div>
+            <div class="stagegrade saucegrade" aria-hidden="true">
+                <div class="scoretrack">
+                    <div class="scoregroup"><span class="scoremark saucescore"></span></div>
+                    <div class="scoreslots"><span class="scoreslot slotzero">소스가 딱 좋아</span><span class="scoreslot slotone">소스 타이밍이 아쉬워</span></div>
+                </div>
+            </div>
+            <div class="stagegrade heatgrade" aria-hidden="true">
+                <div class="scoretrack">
+                    <div class="scoregroup"><span class="scoremark heatscore"></span></div>
+                    <div class="scoreslots"><span class="scoreslot slotzero">불향이 딱 좋아</span><span class="scoreslot slotone">불 조절이 아쉬워</span></div>
+                </div>
+            </div>
             <div class="mixfeedback" role="status"><span class="mixwin">좋은 타이밍!</span><span class="mixloss">타이밍이 아쉬워</span></div>
             <div class="saucemeter" aria-hidden="true"><i></i></div>
             <div class="cookclock" aria-hidden="true"><span class="metertrack"><i></i></span></div>
-            <label class="liftkeyboard" for="liftlock">
-
-                <span>Space 타이밍 고정 · Tab 건지기</span></label>
-            <div class="noodlechoices">
-                <label class="pickperfect" for="shrimp"></label>
-                <label class="pickgood" for="soft"></label>
-                <label class="pickmiss" for="firm"></label>
-            </div>
             <label class="addnoodles utensil" for="combine">
 
                 <img class="noodlebowl" src="img/game/noodletray.svg" alt="">
                 <span class="objectname">면 합치기</span></label>
 
-            <label class="heatmobile" for="heatmobile"><span class="gripcue" aria-hidden="true"><b class="heatstart">켜기</b><b class="heatstop">끄기</b><i></i></span></label>
-            <div class="servechoices utensil">
+            <label class="servechoices utensil" for="serve">
                 <img class="parcel" src="img/game/parcel.svg?v=9" alt=""><span class="objectname">건네기</span>
-                <label class="pickperfect" for="great"></label>
-                <label class="pickgood" for="okay"></label>
-                <label class="pickmiss" for="miss"></label>
-            </div>
+            </label>
             <div class="orderreceipt" role="status">
                 <div class="receiptname"><b>MOSI</b><span>주문 영수증</span></div>
                 <h3>새우 칠리 갈릭 볶음면</h3>
                 <dl>
-                    <div><dt>면 익힘</dt><dd class="noodlereport"></dd></div>
-                    <div><dt>새우 굽기</dt><dd class="prawnreport"></dd></div>
-                    <div><dt>마늘 굽기</dt><dd class="garlicreport"></dd></div>
-                    <div><dt>양념</dt><dd class="saucereport"><span class="mixwin"></span><span class="mixloss">비비는 시간이 아쉬워</span></dd></div>
-                    <div><dt>마지막 불맛</dt><dd class="heatreport"></dd></div>
+                    <div><dt>면 익힘</dt><dd class="scorerow">
+                            <div class="scoretrack" aria-hidden="true">
+                                <div class="scoregroup"><span class="scoremark noodlescore"></span></div>
+                                <div class="scoreslots"><span class="scoreslot slotzero"><b>★</b> 탱글한 면발</span><span class="scoreslot slotone"><b>☆</b> 익힘이 아쉬워</span></div>
+                            </div>
+                        </dd></div>
+                    <div><dt>새우 굽기</dt><dd class="scorerow">
+                            <div class="scoretrack" aria-hidden="true">
+                                <div class="scoregroup"><span class="batch1"><span class="scoremark grillscore prawnscore part1"></span></span><span class="batch2"><span class="scoremark grillscore prawnscore part2"></span></span><span class="batch3"><span class="scoremark grillscore prawnscore part3"></span></span><span class="batch4"><span class="scoremark grillscore prawnscore part4"></span></span><span class="batch5"><span class="scoremark grillscore prawnscore part5"></span></span></div>
+                                <div class="scoreslots"><span class="scoreslot slotzero"><b>★</b> 노릇하게 익었어</span><span class="scoreslot slotone"><b>☆</b> 탄 새우가 있어</span></div>
+                            </div>
+                        </dd></div>
+                    <div><dt>마늘 굽기</dt><dd class="scorerow">
+                            <div class="scoretrack" aria-hidden="true">
+                                <div class="scoregroup"><span class="batch6"><span class="scoremark grillscore garlicscore part6"></span></span><span class="batch7"><span class="scoremark grillscore garlicscore part7"></span></span><span class="batch8"><span class="scoremark grillscore garlicscore part8"></span></span></div>
+                                <div class="scoreslots"><span class="scoreslot slotzero"><b>★</b> 노릇하게 익었어</span><span class="scoreslot slotone"><b>☆</b> 탄 마늘이 있어</span></div>
+                            </div>
+                        </dd></div>
+                    <div><dt>양념</dt><dd class="scorerow">
+                            <div class="scoretrack" aria-hidden="true">
+                                <div class="scoregroup"><span class="scoremark saucescore"></span><span class="scoremark mixscore"></span></div>
+                                <div class="scoreslots"><span class="scoreslot slotzero"><b>★</b> 양념이 딱 좋아</span><span class="scoreslot slotone"><b>☆</b> 양념 타이밍이 아쉬워</span></div>
+                            </div>
+                        </dd></div>
+                    <div><dt>마지막 불맛</dt><dd class="scorerow">
+                            <div class="scoretrack" aria-hidden="true">
+                                <div class="scoregroup"><span class="scoremark heatscore"></span></div>
+                                <div class="scoreslots"><span class="scoreslot slotzero"><b>★</b> 불향이 딱 좋아</span><span class="scoreslot slotone"><b>☆</b> 불 조절이 아쉬워</span></div>
+                            </div>
+                        </dd></div>
                 </dl>
-                <div class="ordertotal"><span>손님 평점</span><span class="srating"></span></div>
+                <div class="ordertotal"><span>손님 평점</span><div class="srating">
+                    <div class="scoretrack" aria-hidden="true">
+                        <div class="scoregroup"><span class="scoremark noodlescore"></span></div>
+                        <div class="scoregroup"><span class="batch1"><span class="scoremark grillscore prawnscore part1"></span></span><span class="batch2"><span class="scoremark grillscore prawnscore part2"></span></span><span class="batch3"><span class="scoremark grillscore prawnscore part3"></span></span><span class="batch4"><span class="scoremark grillscore prawnscore part4"></span></span><span class="batch5"><span class="scoremark grillscore prawnscore part5"></span></span></div>
+                        <div class="scoregroup"><span class="batch6"><span class="scoremark grillscore garlicscore part6"></span></span><span class="batch7"><span class="scoremark grillscore garlicscore part7"></span></span><span class="batch8"><span class="scoremark grillscore garlicscore part8"></span></span></div>
+                        <div class="scoregroup"><span class="scoremark saucescore"></span><span class="scoremark mixscore"></span></div>
+                        <div class="scoregroup"><span class="scoremark heatscore"></span></div>
+                        <div class="scoreslots"><span class="scoreslot slotzero">5 / 5</span><span class="scoreslot slotone">4 / 5</span><span class="scoreslot slottwo">3 / 5</span><span class="scoreslot slotthree">2 / 5</span><span class="scoreslot slotfour">1 / 5</span><span class="scoreslot slotfive">0 / 5</span></div>
+                    </div>
+                </div></div>
                 <button class="nextorder" type="reset">한 번 더 만들기 ↻</button>
             </div>
         </div>

@@ -1086,7 +1086,7 @@ footer > span {
     text-shadow: 0 1px 1px #ffdda7;
 }
 
-.windowwords > div, .acceptorder, .addnoodles, .heatgrip, .servechoices, .cookclock, .noodlechoices, .combineinstruction {
+.windowwords > div, .acceptorder, .addnoodles, .heatgrip, .servechoices, .cookclock, .combineinstruction {
     display: none;
 }
 
@@ -1274,68 +1274,9 @@ footer > span {
     }
 }
 
-.noodlechoices {
-    position: absolute;
-    left: 50%;
-    top: 67%;
-    width: 32.76%;
-    border-radius: 50%;
-    transform: translate(-50%, -50%) rotate(-5deg) scaleY(.74);
-}
 
-.noodlechoices::before {
-    content: "";
-    display: block;
-    padding-top: 100%;
-}
 
-.noodlechoices label, .servechoices label {
-    position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    border-radius: inherit;
-    cursor: pointer;
-}
-
-.noodlechoices label {
-    border-radius: 50%;
-    overflow: hidden;
-}
-
-@keyframes misswindow {
-    0%, 88%, 100% {
-        visibility: visible;
-    }
-    38% {
-        visibility: hidden;
-    }
-}
-
-@keyframes goodwindow {
-    0%, 53%, 88%, 100% {
-        visibility: hidden;
-    }
-    38%, 76% {
-        visibility: visible;
-    }
-}
-
-@keyframes perfectwindow {
-    0%, 76%, 100% {
-        visibility: hidden;
-    }
-    53% {
-        visibility: visible;
-    }
-}
-
-.heatmobile {
-    display: none;
-}
-
-.heatgrip, .heatmobile {
+.heatgrip {
     position: absolute;
     left: 71.3%;
     top: 86.775%;
@@ -1355,7 +1296,7 @@ footer > span {
     cursor: grabbing;
 }
 
-.heatgrip::after, .heatmobile::after {
+.heatgrip::after {
     content: '꾹';
     position: absolute;
     top: 50%;
@@ -1370,34 +1311,14 @@ footer > span {
 }
 
 @media (min-width: 988px) {
-    .heatgrip::after, .heatmobile::after {
+    .heatgrip::after {
         font: 800 1.215vw Arial, sans-serif;
     }
 }
 
 @media (min-width: 1400px) {
-    .heatgrip::after, .heatmobile::after {
+    .heatgrip::after {
         font: 800 17px Arial, sans-serif;
-    }
-}
-
-@keyframes servewindow {
-    0%, 38% {
-        visibility: hidden;
-    }
-    8%, 88%, 100% {
-        visibility: visible;
-    }
-}
-
-@keyframes parcelready {
-    0% {
-        opacity: 0;
-        pointer-events: none;
-    }
-    8%, 100% {
-        opacity: 1;
-        pointer-events: initial;
     }
 }
 
@@ -1507,7 +1428,7 @@ footer > span {
     }
 }
 
-.receiptname, .ordertotal, .orderreceipt dl div {
+.receiptname, .ordertotal, .orderreceipt dl > div {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
@@ -1559,7 +1480,7 @@ footer > span {
     border-bottom: 1px dashed #946b64;
 }
 
-.orderreceipt dl div + div {
+.orderreceipt dl > div + div {
     margin-top: .23em;
 }
 
@@ -1706,7 +1627,7 @@ footer > span {
 }
 
 @media (max-width: 612px) {
-    .heatgrip, .heatmobile {
+    .heatgrip {
         left: 83.5%;
         height: 5.86%;
         top: 83.74%;
@@ -1715,7 +1636,7 @@ footer > span {
 }
 
 @media (max-width: 612px) and (max-width: 360px) {
-    .heatgrip, .heatmobile {
+    .heatgrip {
         top: 82.624%;
         height: 5.47%;
     }
@@ -1920,9 +1841,7 @@ footer > span {
     object-fit: contain;
 }
 
-.guesthappyart, .guestretryart {
-    display: none;
-}
+
 
 .stationdrawing {
     left: 0;
@@ -1983,25 +1902,6 @@ footer > span {
 
 .foodsteam {
     animation: curlsteam 2s ease-out infinite;
-}
-
-.liftkeyboard {
-    display: none;
-    position: absolute;
-    left: 50%;
-    top: 67%;
-    pointer-events: none;
-    z-index: 2;
-    text-align: center;
-    transform: translate(-50%, -50%);
-}
-
-.liftkeyboard span {
-    visibility: hidden;
-    color: #fff5e3;
-    background: #56223a;
-    padding: .35em;
-    font-weight: bold;
 }
 
 .skimmercontrol {
@@ -2097,19 +1997,9 @@ footer > span {
     height: 78%;
 }
 
-@keyframes grillready {
-    from {
-        visibility: visible;
-    }
-    to {
-        visibility: hidden;
-    }
-}
 
-@keyframes grillburn {
-    from { visibility: hidden; }
-    to { visibility: visible; }
-}
+
+
 
 .turnmark {
     position: absolute;
@@ -2362,12 +2252,6 @@ footer > span {
     }
 }
 
-@media (max-width: 612px) {
-    .noodlechoices {
-        width: 51.24%;
-    }
-}
-
 .truckgame {
     position: relative;
 }
@@ -2436,9 +2320,7 @@ footer > span {
 }
 
 .ticket:checked ~ #rawstage:checked ~ .kitchen .noodlewords,
-.ticket:checked ~ #rawstage:checked ~ .kitchen .noodlechoices,
 .ticket:checked ~ #rawstage:checked ~ .kitchen .skimmercontrol,
-.ticket:checked ~ #rawstage:checked ~ .kitchen .liftkeyboard,
 .ticket:checked ~ #rawstage:checked ~ .kitchen .cookclock,
 .ticket:checked ~ #rawstage:checked ~ .kitchen .potbubbles,
 .ticket:checked ~ #rawstage:checked ~ .kitchen .panliquid,
@@ -2457,7 +2339,6 @@ footer > span {
 
 #toss:checked ~ .kitchen .tosswords,
 #toss:checked ~ .kitchen .cookclock,
-#toss:checked ~ .kitchen .servechoices,
 #toss:checked ~ .kitchen .panfinish,
 #toss:checked ~ .kitchen .panpasta,
 #toss:checked ~ .kitchen .foodsteam {
@@ -2521,41 +2402,7 @@ footer > span {
     animation: potfizz 1.4s ease-in-out infinite alternate;
 }
 
-.noodlechoices {
-    pointer-events: none;
-}
-
-.noodlechoices label {
-    pointer-events: initial;
-}
-
-.ticket:checked ~ #rawstage:checked ~ #shrimp,
-.ticket:checked ~ #rawstage:checked ~ .kitchen .noodlechoices .pickperfect,
-.ticket:checked ~ #rawstage:checked ~ .kitchen .skimmercontrol .pickperfect {
-    animation: perfectwindow 5.4s steps(1,end) both !important;
-}
-
-.ticket:checked ~ #rawstage:checked ~ #soft,
-.ticket:checked ~ #rawstage:checked ~ .kitchen .noodlechoices .pickgood,
-.ticket:checked ~ #rawstage:checked ~ .kitchen .skimmercontrol .pickgood {
-    animation: goodwindow 5.4s steps(1,end) both !important;
-}
-
-.ticket:checked ~ #rawstage:checked ~ #firm,
-.ticket:checked ~ #rawstage:checked ~ .kitchen .noodlechoices .pickmiss,
-.ticket:checked ~ #rawstage:checked ~ .kitchen .skimmercontrol .pickmiss {
-    animation: misswindow 5.4s steps(1,end) both !important;
-}
-
-.ticket:checked ~ #rawstage:checked ~ #liftlock:checked ~ .doneness,
-.ticket:checked ~ #rawstage:checked ~ #liftlock:checked ~ .kitchen .cookclock i,
-.ticket:checked ~ #rawstage:checked ~ #liftlock:checked ~ .kitchen .panpasta,
-.ticket:checked ~ #rawstage:checked ~ #liftlock:checked ~ .kitchen .noodlechoices label,
-.ticket:checked ~ #rawstage:checked ~ #liftlock:checked ~ .kitchen .skimmercontrol label {
-    animation-play-state: paused !important;
-}
-
-#liftlock:focus ~ .kitchen .liftkeyboard span {
+.ticket:checked ~ #rawstage:checked ~ #shrimp {
     visibility: visible;
 }
 
@@ -2569,37 +2416,14 @@ footer > span {
     outline-offset: 2px;
 }
 
-#soft:focus ~ .kitchen label[for="soft"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
-#firm:focus ~ .kitchen label[for="firm"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
 #combine:focus ~ .kitchen label[for="combine"] {
     outline: 2px dashed #85234b;
     outline-offset: 2px;
 }
 
-#heatmobile:focus ~ .kitchen label[for="heatmobile"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
-#great:focus ~ .kitchen label[for="great"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
-#okay:focus ~ .kitchen label[for="okay"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
-#miss:focus ~ .kitchen label[for="miss"] {
+#heatdone:focus ~ .heatrelease .gripcue b,
+#heatmobile:focus ~ .heatbegin .gripcue b,
+#serve:focus ~ .kitchen .servechoices {
     outline: 2px dashed #85234b;
     outline-offset: 2px;
 }
@@ -2609,17 +2433,7 @@ footer > span {
     outline-offset: 2px;
 }
 
-#burnprawn1:focus ~ .kitchen label[for="burnprawn1"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
 #prawn2:focus ~ .kitchen label[for="prawn2"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
-#burnprawn2:focus ~ .kitchen label[for="burnprawn2"] {
     outline: 2px dashed #85234b;
     outline-offset: 2px;
 }
@@ -2629,17 +2443,7 @@ footer > span {
     outline-offset: 2px;
 }
 
-#burnprawn3:focus ~ .kitchen label[for="burnprawn3"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
 #prawn4:focus ~ .kitchen label[for="prawn4"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
-#burnprawn4:focus ~ .kitchen label[for="burnprawn4"] {
     outline: 2px dashed #85234b;
     outline-offset: 2px;
 }
@@ -2649,17 +2453,7 @@ footer > span {
     outline-offset: 2px;
 }
 
-#burnprawn5:focus ~ .kitchen label[for="burnprawn5"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
 #garlic1:focus ~ .kitchen label[for="garlic1"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
-#burngarlic1:focus ~ .kitchen label[for="burngarlic1"] {
     outline: 2px dashed #85234b;
     outline-offset: 2px;
 }
@@ -2669,17 +2463,7 @@ footer > span {
     outline-offset: 2px;
 }
 
-#burngarlic2:focus ~ .kitchen label[for="burngarlic2"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
 #garlic3:focus ~ .kitchen label[for="garlic3"] {
-    outline: 2px dashed #85234b;
-    outline-offset: 2px;
-}
-
-#burngarlic3:focus ~ .kitchen label[for="burngarlic3"] {
     outline: 2px dashed #85234b;
     outline-offset: 2px;
 }
@@ -2713,33 +2497,14 @@ footer > span {
     transform: rotate(-23deg);
 }
 
-#prawn1:focus,
-#prawn1:focus ~ #burnprawn1,
-#prawn1:focus ~ .kitchen .foodprawn1 label,
-#prawn1:focus ~ .kitchen .foodprawn1 .turnmark,
-#prawn1:focus ~ .kitchen .foodprawn1 .grillfood {
-    animation-play-state: paused !important;
-}
-
 #prawn1:checked,
-#burnprawn1:checked,
-#prawn1:checked ~ #burnprawn1,
-#prawn1:checked ~ .kitchen .foodprawn1 label,
-#burnprawn1:checked ~ .kitchen .foodprawn1 label,
-#prawn1:checked ~ .kitchen .foodprawn1 .turnmark,
-#burnprawn1:checked ~ .kitchen .foodprawn1 .turnmark {
+#prawn1:checked ~ .kitchen .foodprawn1 .fliptarget,
+#prawn1:checked ~ .kitchen .foodprawn1 .turnmark {
     visibility: hidden !important;
 }
 
 #prawn1:checked ~ .kitchen .foodprawn1 .grillfood {
-    animation: none !important;
-    filter: saturate(1.24) contrast(1.06);
-    transform: rotate(-11deg) scaleX(-1);
-}
-
-#burnprawn1:checked ~ .kitchen .foodprawn1 .grillfood {
-    animation: none !important;
-    filter: sepia(.86) saturate(.95) brightness(.44) contrast(1.18);
+    animation-play-state: paused !important;
     transform: rotate(-11deg) scaleX(-1);
 }
 
@@ -2752,33 +2517,14 @@ footer > span {
     transform: rotate(89deg);
 }
 
-#prawn2:focus,
-#prawn2:focus ~ #burnprawn2,
-#prawn2:focus ~ .kitchen .foodprawn2 label,
-#prawn2:focus ~ .kitchen .foodprawn2 .turnmark,
-#prawn2:focus ~ .kitchen .foodprawn2 .grillfood {
-    animation-play-state: paused !important;
-}
-
 #prawn2:checked,
-#burnprawn2:checked,
-#prawn2:checked ~ #burnprawn2,
-#prawn2:checked ~ .kitchen .foodprawn2 label,
-#burnprawn2:checked ~ .kitchen .foodprawn2 label,
-#prawn2:checked ~ .kitchen .foodprawn2 .turnmark,
-#burnprawn2:checked ~ .kitchen .foodprawn2 .turnmark {
+#prawn2:checked ~ .kitchen .foodprawn2 .fliptarget,
+#prawn2:checked ~ .kitchen .foodprawn2 .turnmark {
     visibility: hidden !important;
 }
 
 #prawn2:checked ~ .kitchen .foodprawn2 .grillfood {
-    animation: none !important;
-    filter: saturate(1.24) contrast(1.06);
-    transform: rotate(101deg) scaleX(-1);
-}
-
-#burnprawn2:checked ~ .kitchen .foodprawn2 .grillfood {
-    animation: none !important;
-    filter: sepia(.86) saturate(.95) brightness(.44) contrast(1.18);
+    animation-play-state: paused !important;
     transform: rotate(101deg) scaleX(-1);
 }
 
@@ -2791,33 +2537,14 @@ footer > span {
     transform: rotate(32deg);
 }
 
-#prawn3:focus,
-#prawn3:focus ~ #burnprawn3,
-#prawn3:focus ~ .kitchen .foodprawn3 label,
-#prawn3:focus ~ .kitchen .foodprawn3 .turnmark,
-#prawn3:focus ~ .kitchen .foodprawn3 .grillfood {
-    animation-play-state: paused !important;
-}
-
 #prawn3:checked,
-#burnprawn3:checked,
-#prawn3:checked ~ #burnprawn3,
-#prawn3:checked ~ .kitchen .foodprawn3 label,
-#burnprawn3:checked ~ .kitchen .foodprawn3 label,
-#prawn3:checked ~ .kitchen .foodprawn3 .turnmark,
-#burnprawn3:checked ~ .kitchen .foodprawn3 .turnmark {
+#prawn3:checked ~ .kitchen .foodprawn3 .fliptarget,
+#prawn3:checked ~ .kitchen .foodprawn3 .turnmark {
     visibility: hidden !important;
 }
 
 #prawn3:checked ~ .kitchen .foodprawn3 .grillfood {
-    animation: none !important;
-    filter: saturate(1.24) contrast(1.06);
-    transform: rotate(44deg) scaleX(-1);
-}
-
-#burnprawn3:checked ~ .kitchen .foodprawn3 .grillfood {
-    animation: none !important;
-    filter: sepia(.86) saturate(.95) brightness(.44) contrast(1.18);
+    animation-play-state: paused !important;
     transform: rotate(44deg) scaleX(-1);
 }
 
@@ -2830,33 +2557,14 @@ footer > span {
     transform: rotate(146deg);
 }
 
-#prawn4:focus,
-#prawn4:focus ~ #burnprawn4,
-#prawn4:focus ~ .kitchen .foodprawn4 label,
-#prawn4:focus ~ .kitchen .foodprawn4 .turnmark,
-#prawn4:focus ~ .kitchen .foodprawn4 .grillfood {
-    animation-play-state: paused !important;
-}
-
 #prawn4:checked,
-#burnprawn4:checked,
-#prawn4:checked ~ #burnprawn4,
-#prawn4:checked ~ .kitchen .foodprawn4 label,
-#burnprawn4:checked ~ .kitchen .foodprawn4 label,
-#prawn4:checked ~ .kitchen .foodprawn4 .turnmark,
-#burnprawn4:checked ~ .kitchen .foodprawn4 .turnmark {
+#prawn4:checked ~ .kitchen .foodprawn4 .fliptarget,
+#prawn4:checked ~ .kitchen .foodprawn4 .turnmark {
     visibility: hidden !important;
 }
 
 #prawn4:checked ~ .kitchen .foodprawn4 .grillfood {
-    animation: none !important;
-    filter: saturate(1.24) contrast(1.06);
-    transform: rotate(158deg) scaleX(-1);
-}
-
-#burnprawn4:checked ~ .kitchen .foodprawn4 .grillfood {
-    animation: none !important;
-    filter: sepia(.86) saturate(.95) brightness(.44) contrast(1.18);
+    animation-play-state: paused !important;
     transform: rotate(158deg) scaleX(-1);
 }
 
@@ -2869,33 +2577,14 @@ footer > span {
     transform: rotate(-58deg);
 }
 
-#prawn5:focus,
-#prawn5:focus ~ #burnprawn5,
-#prawn5:focus ~ .kitchen .foodprawn5 label,
-#prawn5:focus ~ .kitchen .foodprawn5 .turnmark,
-#prawn5:focus ~ .kitchen .foodprawn5 .grillfood {
-    animation-play-state: paused !important;
-}
-
 #prawn5:checked,
-#burnprawn5:checked,
-#prawn5:checked ~ #burnprawn5,
-#prawn5:checked ~ .kitchen .foodprawn5 label,
-#burnprawn5:checked ~ .kitchen .foodprawn5 label,
-#prawn5:checked ~ .kitchen .foodprawn5 .turnmark,
-#burnprawn5:checked ~ .kitchen .foodprawn5 .turnmark {
+#prawn5:checked ~ .kitchen .foodprawn5 .fliptarget,
+#prawn5:checked ~ .kitchen .foodprawn5 .turnmark {
     visibility: hidden !important;
 }
 
 #prawn5:checked ~ .kitchen .foodprawn5 .grillfood {
-    animation: none !important;
-    filter: saturate(1.24) contrast(1.06);
-    transform: rotate(-46deg) scaleX(-1);
-}
-
-#burnprawn5:checked ~ .kitchen .foodprawn5 .grillfood {
-    animation: none !important;
-    filter: sepia(.86) saturate(.95) brightness(.44) contrast(1.18);
+    animation-play-state: paused !important;
     transform: rotate(-46deg) scaleX(-1);
 }
 
@@ -2908,33 +2597,14 @@ footer > span {
     transform: rotate(63deg);
 }
 
-#garlic1:focus,
-#garlic1:focus ~ #burngarlic1,
-#garlic1:focus ~ .kitchen .foodgarlic1 label,
-#garlic1:focus ~ .kitchen .foodgarlic1 .turnmark,
-#garlic1:focus ~ .kitchen .foodgarlic1 .grillfood {
-    animation-play-state: paused !important;
-}
-
 #garlic1:checked,
-#burngarlic1:checked,
-#garlic1:checked ~ #burngarlic1,
-#garlic1:checked ~ .kitchen .foodgarlic1 label,
-#burngarlic1:checked ~ .kitchen .foodgarlic1 label,
-#garlic1:checked ~ .kitchen .foodgarlic1 .turnmark,
-#burngarlic1:checked ~ .kitchen .foodgarlic1 .turnmark {
+#garlic1:checked ~ .kitchen .foodgarlic1 .fliptarget,
+#garlic1:checked ~ .kitchen .foodgarlic1 .turnmark {
     visibility: hidden !important;
 }
 
 #garlic1:checked ~ .kitchen .foodgarlic1 .grillfood {
-    animation: none !important;
-    filter: sepia(.15) saturate(1.35) brightness(.97);
-    transform: rotate(75deg) scaleX(-1);
-}
-
-#burngarlic1:checked ~ .kitchen .foodgarlic1 .grillfood {
-    animation: none !important;
-    filter: sepia(.86) saturate(.95) brightness(.44) contrast(1.18);
+    animation-play-state: paused !important;
     transform: rotate(75deg) scaleX(-1);
 }
 
@@ -2947,33 +2617,14 @@ footer > span {
     transform: rotate(41deg);
 }
 
-#garlic2:focus,
-#garlic2:focus ~ #burngarlic2,
-#garlic2:focus ~ .kitchen .foodgarlic2 label,
-#garlic2:focus ~ .kitchen .foodgarlic2 .turnmark,
-#garlic2:focus ~ .kitchen .foodgarlic2 .grillfood {
-    animation-play-state: paused !important;
-}
-
 #garlic2:checked,
-#burngarlic2:checked,
-#garlic2:checked ~ #burngarlic2,
-#garlic2:checked ~ .kitchen .foodgarlic2 label,
-#burngarlic2:checked ~ .kitchen .foodgarlic2 label,
-#garlic2:checked ~ .kitchen .foodgarlic2 .turnmark,
-#burngarlic2:checked ~ .kitchen .foodgarlic2 .turnmark {
+#garlic2:checked ~ .kitchen .foodgarlic2 .fliptarget,
+#garlic2:checked ~ .kitchen .foodgarlic2 .turnmark {
     visibility: hidden !important;
 }
 
 #garlic2:checked ~ .kitchen .foodgarlic2 .grillfood {
-    animation: none !important;
-    filter: sepia(.15) saturate(1.35) brightness(.97);
-    transform: rotate(53deg) scaleX(-1);
-}
-
-#burngarlic2:checked ~ .kitchen .foodgarlic2 .grillfood {
-    animation: none !important;
-    filter: sepia(.86) saturate(.95) brightness(.44) contrast(1.18);
+    animation-play-state: paused !important;
     transform: rotate(53deg) scaleX(-1);
 }
 
@@ -2986,33 +2637,14 @@ footer > span {
     transform: rotate(-65deg);
 }
 
-#garlic3:focus,
-#garlic3:focus ~ #burngarlic3,
-#garlic3:focus ~ .kitchen .foodgarlic3 label,
-#garlic3:focus ~ .kitchen .foodgarlic3 .turnmark,
-#garlic3:focus ~ .kitchen .foodgarlic3 .grillfood {
-    animation-play-state: paused !important;
-}
-
 #garlic3:checked,
-#burngarlic3:checked,
-#garlic3:checked ~ #burngarlic3,
-#garlic3:checked ~ .kitchen .foodgarlic3 label,
-#burngarlic3:checked ~ .kitchen .foodgarlic3 label,
-#garlic3:checked ~ .kitchen .foodgarlic3 .turnmark,
-#burngarlic3:checked ~ .kitchen .foodgarlic3 .turnmark {
+#garlic3:checked ~ .kitchen .foodgarlic3 .fliptarget,
+#garlic3:checked ~ .kitchen .foodgarlic3 .turnmark {
     visibility: hidden !important;
 }
 
 #garlic3:checked ~ .kitchen .foodgarlic3 .grillfood {
-    animation: none !important;
-    filter: sepia(.15) saturate(1.35) brightness(.97);
-    transform: rotate(-53deg) scaleX(-1);
-}
-
-#burngarlic3:checked ~ .kitchen .foodgarlic3 .grillfood {
-    animation: none !important;
-    filter: sepia(.86) saturate(.95) brightness(.44) contrast(1.18);
+    animation-play-state: paused !important;
     transform: rotate(-53deg) scaleX(-1);
 }
 
@@ -3061,39 +2693,12 @@ footer > span {
     transform: translate(-50%,-50%) rotate(32deg);
 }
 
-#toss:checked ~ .heatgrip {
-    display: block;
-}
-
-.heatmobile:after {
-    pointer-events: none;
-}
+#toss:checked ~ #heatdone:not(:checked) { visibility: visible; }
+#toss:checked ~ #heatdone:not(:checked) ~ .heatrelease { display: block; }
+#heatdone:checked ~ #serve:not(:checked) { visibility: visible; }
 
 #toss:checked ~ .kitchen .cookclock i {
     animation: metertravel 2.4s linear both !important;
-    animation-play-state: paused !important;
-}
-
-#toss:checked ~ .kitchen .servechoices {
-    animation: parcelready 2.4s steps(1,end) both !important;
-    animation-play-state: paused !important;
-}
-
-#toss:checked ~ .resultgreat,
-#toss:checked ~ .kitchen .servechoices .pickperfect {
-    animation: perfectwindow 2.4s steps(1,end) both !important;
-    animation-play-state: paused !important;
-}
-
-#toss:checked ~ .resultok,
-#toss:checked ~ .kitchen .servechoices .pickgood {
-    animation: goodwindow 2.4s steps(1,end) both !important;
-    animation-play-state: paused !important;
-}
-
-#toss:checked ~ .resultmiss,
-#toss:checked ~ .kitchen .servechoices .pickmiss {
-    animation: servewindow 2.4s steps(1,end) both !important;
     animation-play-state: paused !important;
 }
 
@@ -3108,74 +2713,13 @@ footer > span {
     animation-play-state: paused !important;
 }
 
-#toss:checked ~ .heatgrip:active ~ .result,
-#toss:checked ~ .heatgrip:active ~ .kitchen .cookclock i,
-#toss:checked ~ .heatgrip:active ~ .kitchen .servechoices,
-#toss:checked ~ .heatgrip:active ~ .kitchen .servechoices label,
-#toss:checked ~ .heatgrip:active ~ .kitchen .panpasta,
-#toss:checked ~ .heatgrip:active ~ .kitchen .panfinish,
-#toss:checked ~ .heatgrip:active ~ .kitchen .gasflame {
+#toss:checked ~ #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .cookclock i,
+#toss:checked ~ #heatdone:active:not(:checked) ~ .kitchen .cookclock i,
+#toss:checked ~ #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .cookclock i,
+#toss:checked ~ #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .gasflame,
+#toss:checked ~ #heatdone:active:not(:checked) ~ .kitchen .gasflame,
+#toss:checked ~ #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .gasflame {
     animation-play-state: running !important;
-}
-
-#toss:checked ~ .heatgrip:active ~ .kitchen .servechoices {
-    opacity: 0 !important;
-    pointer-events: none !important;
-}
-
-#toss:checked ~ .heatgrip:active ~ .kitchen .servechoices label {
-    visibility: hidden !important;
-}
-
-#toss:checked ~ .heatgrip:active ~ .kitchen .wokmotion {
-    display: block;
-}
-
-#toss:checked ~ .heatgrip:active ~ .kitchen .panbody {
-    animation: gripsizzle .35s ease-in-out infinite alternate;
-}
-
-#toss:checked ~ .heatgrip:active ~ .kitchen .panfood,
-#toss:checked ~ .heatgrip:active ~ .kitchen .prawnfield {
-    transform-origin: 45% 50%;
-    animation: saucetoss .6s ease-in-out infinite alternate;
-}
-
-#toss:checked ~ #heatmobile:checked ~ .result,
-#toss:checked ~ #heatmobile:checked ~ .kitchen .cookclock i,
-#toss:checked ~ #heatmobile:checked ~ .kitchen .servechoices,
-#toss:checked ~ #heatmobile:checked ~ .kitchen .servechoices label,
-#toss:checked ~ #heatmobile:checked ~ .kitchen .panpasta,
-#toss:checked ~ #heatmobile:checked ~ .kitchen .panfinish,
-#toss:checked ~ #heatmobile:checked ~ .kitchen .gasflame {
-    animation-play-state: running !important;
-}
-
-#toss:checked ~ #heatmobile:checked ~ .kitchen .servechoices {
-    opacity: 0 !important;
-    pointer-events: none !important;
-}
-
-#toss:checked ~ #heatmobile:checked ~ .kitchen .servechoices label {
-    visibility: hidden !important;
-}
-
-#toss:checked ~ #heatmobile:checked ~ .kitchen .wokmotion {
-    display: block;
-}
-
-#toss:checked ~ #heatmobile:checked ~ .kitchen .panbody {
-    animation: gripsizzle .35s ease-in-out infinite alternate;
-}
-
-#toss:checked ~ #heatmobile:checked ~ .kitchen .panfood,
-#toss:checked ~ #heatmobile:checked ~ .kitchen .prawnfield {
-    transform-origin: 45% 50%;
-    animation: saucetoss .6s ease-in-out infinite alternate;
-}
-
-#heatmobile:checked ~ .kitchen .heatmobile:after {
-    content: "끄기";
 }
 
 @media (max-width: 612px) {
@@ -3186,52 +2730,12 @@ footer > span {
     .truckgame > .heatgrip { margin-top: 98.362%; }
 }
 
-#shrimp:checked ~ .kitchen .noodlereport:after {
-    content: "탱글한 면발";
-}
-
-#soft:checked ~ .kitchen .noodlereport:after {
-    content: "무난한 익힘";
-}
-
-#firm:checked ~ .kitchen .noodlereport:after {
-    content: "타이밍이 아쉬워";
-}
-
-#great:checked ~ .kitchen .heatreport:after {
-    content: "불향이 딱 좋아";
-}
-
-#okay:checked ~ .kitchen .heatreport:after {
-    content: "은은한 불향";
-}
-
-#miss:checked ~ .kitchen .heatreport:after {
-    content: "불 조절이 아쉬워";
-}
-
 .result:checked ~ .kitchen .guestwaitingart {
-    display: none;
+    visibility: hidden;
 }
 
 .result:checked ~ .kitchen .counterguest {
     animation: guestleaves 5.4s ease-in-out both;
-}
-
-@media (pointer: coarse) {
-    .heatmobile {
-        cursor: pointer;
-    }
-
-    .heatmobile::after {
-        content: '켜기';
-        pointer-events: none;
-    }
-
-    #toss:checked ~ .heatgrip { display: none; }
-    #toss:checked ~ #heatmobile { visibility: visible; }
-    #toss:checked ~ .kitchen .heatmobile { display: block; }
-    .heatmobile:after { content: "켜기"; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -3249,7 +2753,7 @@ footer > span {
     }
 
     .ticket:checked ~ #rawstage:checked ~ .kitchen .noodleskimmer { animation: liftskimmer 2.6s ease-in-out infinite alternate; }
-    .heatgrip:active ~ .kitchen .wokmotion, #heatmobile:checked ~ .kitchen .wokmotion { animation: tosslines .6s ease-in-out infinite alternate; }
+    #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .wokmotion, #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .wokmotion { animation: tosslines .6s ease-in-out infinite alternate; }
 
     #waiting:checked ~ .kitchen .bellfigure {
         animation: glintutensil 2.8s ease-in-out 2;
@@ -3262,8 +2766,8 @@ footer > span {
         animation: searcolor 2.4s linear both, noodleland .45s cubic-bezier(.22, .71, .25, 1) both !important;
         animation-play-state: paused, running !important;
     }
-    #toss:checked ~ .heatgrip:active ~ .kitchen .panpasta,
-    #toss:checked ~ #heatmobile:checked ~ .kitchen .panpasta {
+    #toss:checked ~ #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .panpasta,
+    #toss:checked ~ #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .panpasta {
         animation-play-state: running, running !important;
     }
 }
@@ -3335,13 +2839,10 @@ footer > span {
     transform-origin: 44.8% 45.4%;
     transform: scale(1.10);
 }
-.truckgame > .heatgrip,
-.kitchen .heatmobile {
+.truckgame > .heatgrip {
     min-height: 44px;
 }
-.truckgame > .heatgrip::after,
-.kitchen label.heatmobile::after,
-#heatmobile:checked ~ .kitchen .heatmobile::after {
+.truckgame > .heatgrip::after {
     content: none;
 }
 .gripcue {
@@ -3377,13 +2878,6 @@ footer > span {
     background: #ffdf80;
     transform: rotate(140deg);
     clip-path: polygon(0 33%, 54% 33%, 54% 0, 100% 50%, 54% 100%, 54% 67%, 0 67%);
-}
-.heatstop,
-#heatmobile:checked ~ .kitchen .heatstart {
-    display: none;
-}
-#heatmobile:checked ~ .kitchen .heatstop {
-    display: block;
 }
 @media (max-width: 612px) {
     .truckgame .addnoodles {
@@ -3540,16 +3034,16 @@ footer > span {
 #combine:checked ~ .kitchen .panpasta { display: block; }
 #combine:checked ~ .kitchen .shrimpwords,
 #combine:checked ~ .kitchen .squeezebottle { display: none; }
-#combine:checked ~ #sauce:not(:checked) ~ #sauceoff:not(:checked) ~ .kitchen .saucewords,
-#combine:checked ~ #sauce:not(:checked) ~ #sauceoff:not(:checked) ~ .kitchen .sauceaction,
-#combine:checked ~ #sauce:not(:checked) ~ #sauceoff:not(:checked) ~ .kitchen .saucemeter,
+#combine:checked ~ #sauce:not(:checked) ~ .kitchen .saucewords,
+#combine:checked ~ #sauce:not(:checked) ~ .kitchen .sauceaction,
+#combine:checked ~ #sauce:not(:checked) ~ .kitchen .saucemeter,
 .saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .stirwords,
 .saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .stirtool,
 .saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .mixmeter,
 .mixresult:checked ~ #toss:not(:checked) ~ .kitchen .chiliwords,
 .mixresult:checked ~ #toss:not(:checked) ~ .kitchen .chiliprep { display: block; }
-#great:checked ~ .kitchen .chiliwords, #okay:checked ~ .kitchen .chiliwords, #miss:checked ~ .kitchen .chiliwords,
-#great:checked ~ .kitchen .chiliprep, #okay:checked ~ .kitchen .chiliprep, #miss:checked ~ .kitchen .chiliprep { display: none !important; }
+#serve:checked ~ .kitchen .chiliwords,
+#serve:checked ~ .kitchen .chiliprep { display: none !important; }
 .saucegrade:focus ~ .kitchen .sauceaction,
 #cutone:focus ~ .kitchen .firstcut,
 #cuttwo:focus ~ .kitchen .nextcut,
@@ -3561,15 +3055,15 @@ footer > span {
 .mixresult:checked ~ .kitchen .saucedpasta { opacity: 1; }
 .panpasta, .saucedpasta, .sauceswirl { transform-origin: 44.77% 44.64%; }
 #toss:checked ~ .kitchen .saucedpasta { animation: searcolor 2.4s linear both !important; animation-play-state: paused !important; }
-#toss:checked ~ .heatgrip:active ~ .kitchen .saucedpasta, #toss:checked ~ #heatmobile:checked ~ .kitchen .saucedpasta { animation-play-state: running !important; }
+#toss:checked ~ #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .saucedpasta, #toss:checked ~ #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .saucedpasta { animation-play-state: running !important; }
 #toss:checked ~ .kitchen .chiliflakes, .result:checked ~ .kitchen .chiliflakes { display: block; }
 #combine:checked ~ .ordersteps li:nth-child(2), #toss:checked ~ .ordersteps li:nth-child(3),
-#great:checked ~ .ordersteps li:nth-child(3), #okay:checked ~ .ordersteps li:nth-child(3), #miss:checked ~ .ordersteps li:nth-child(3) {
+#serve:checked ~ .ordersteps li:nth-child(3) {
     background: #fed0b6;
     color: #902442;
 }
 #combine:checked ~ #mix:not(:checked) ~ .ordersteps li:nth-child(3),
-.mixresult:checked ~ #toss:not(:checked) ~ #great:not(:checked) ~ #okay:not(:checked) ~ #miss:not(:checked) ~ .ordersteps li:nth-child(3) {
+.mixresult:checked ~ #toss:not(:checked) ~ #serve:not(:checked) ~ .ordersteps li:nth-child(3) {
     background: #52142b;
     color: #fff4df;
 }
@@ -3747,8 +3241,8 @@ footer > span {
         animation: searcolor 2.4s linear both, chiliarrival .72s ease-out both !important;
         animation-play-state: paused, running !important;
     }
-    #toss:checked ~ .heatgrip:active ~ .kitchen .panfinish,
-    #toss:checked ~ #heatmobile:checked ~ .kitchen .panfinish {
+    #toss:checked ~ #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .panfinish,
+    #toss:checked ~ #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .panfinish {
         animation-play-state: running, running !important;
     }
     .mixresult:checked ~ #cutone:not(:checked),
@@ -3814,38 +3308,18 @@ footer > span {
 }
 .ticketpick:active { z-index: 2; }
 
-.doneness:checked ~ .shrimpcount.grillgood,
-.doneness:checked ~ .kitchen .shrimpitem .grillgood {
-    animation: grillready 6s steps(1, end) forwards !important;
-}
-
-.doneness:checked ~ .shrimpcount.grillbad,
-.doneness:checked ~ .kitchen .shrimpitem .grillbad {
-    animation: grillburn 6s steps(1, end) forwards !important;
+.doneness:checked ~ .ingredient,
+.doneness:checked ~ .kitchen .grillitem .fliptarget,
+.doneness:checked ~ .kitchen .grillitem .turnmark {
+    animation: grillmark 1s linear forwards !important;
 }
 
 .doneness:checked ~ .kitchen .shrimpitem .grillfood {
     animation: cookprawns 6s linear forwards !important;
 }
-.doneness:checked ~ .kitchen .shrimpitem .turnmark {
-    animation: grillmark 6s linear forwards !important;
-}
-
-.doneness:checked ~ .garliccount.grillgood,
-.doneness:checked ~ .kitchen .garlicitem .grillgood {
-    animation: grillready 5s steps(1, end) forwards !important;
-}
-
-.doneness:checked ~ .garliccount.grillbad,
-.doneness:checked ~ .kitchen .garlicitem .grillbad {
-    animation: grillburn 5s steps(1, end) forwards !important;
-}
 
 .doneness:checked ~ .kitchen .garlicitem .grillfood {
     animation: cookgarlic 5s linear forwards !important;
-}
-.doneness:checked ~ .kitchen .garlicitem .turnmark {
-    animation: grillmark 5s linear forwards !important;
 }
 
 #noodle:checked ~ .batch1,
@@ -3936,8 +3410,7 @@ footer > span {
     animation-delay: 7.3s !important;
 }
 
-.doneness:checked ~ .kitchen .grillitem .grillgood,
-.doneness:checked ~ .kitchen .grillitem .grillbad,
+.doneness:checked ~ .kitchen .grillitem .fliptarget,
 .doneness:checked ~ .kitchen .grillitem .turnmark,
 .doneness:checked ~ .kitchen .grillitem .grillfood {
     animation-delay: inherit !important;
@@ -3980,7 +3453,10 @@ footer > span {
     border-radius: 3px;
     background: #85234c;
 }
-.saucemeter i { animation: saucelevel 2.8s linear infinite !important; }
+.saucemeter i {
+    transform: translateX(-50%);
+    animation: metertravel 2.8s linear infinite !important;
+}
 
 .saucepick {
     top: 0;
@@ -3989,145 +3465,18 @@ footer > span {
     left: 0;
 }
 
-#combine:checked ~ #sauce:not(:checked) ~ #sauceoff:not(:checked) ~ .kitchen .sauceplain,
-#combine:checked ~ #sauceoff:indeterminate {
-    animation: sauceother 2.8s steps(1,end) infinite !important;
-}
-
-#combine:checked ~ #sauce:not(:checked) ~ #sauceoff:not(:checked) ~ .kitchen .saucegold,
-#combine:checked ~ #sauce:indeterminate {
-    animation: saucewindow 2.8s steps(1,end) infinite !important;
-}
-
-.saucegrade:focus:indeterminate, .saucepick:active { visibility: visible !important; }
-.saucepick:active { z-index: 2; }
-.saucegrade:focus ~ .kitchen .saucemeter i,
-.saucegrade:focus ~ .kitchen .saucepick { animation-play-state: paused !important; }
-
-@keyframes saucelevel {
-    from { left: 0; }
-    to { left: 100%; }
-}
-@keyframes saucewindow {
-    0%, 64%, 100% { visibility: hidden; }
-    35% { visibility: visible; }
-}
-@keyframes sauceother {
-    0%, 64%, 100% { visibility: visible; }
-    35% { visibility: hidden; }
-}
-
-.orderreceipt { counter-reset: rating; }
-.orderreceipt dd::before {
-    content: "☆";
-    display: inline-block;
-    min-width: 1.4em;
-    color: #74554f;
-}
-
-.perfectnoodle:checked ~ .kitchen .noodlereport::before,
-.kitchen .prawnreport::before,
-.kitchen .garlicreport::before,
-#great:checked ~ .kitchen .heatreport::before {
-    content: "★";
-    color: #b51c4f;
-    counter-increment: rating;
-}
-
-.grillbad.shrimpcount:checked ~ .kitchen .prawnreport::before,
-.grillbad.garliccount:checked ~ .kitchen .garlicreport::before {
-    content: "☆";
-    color: #74554f;
-    counter-increment: none;
-}
-
-.prawnreport::after, .garlicreport::after { content: "노릇하게 익었어"; }
-.grillbad.shrimpcount:checked ~ .kitchen .prawnreport::after,
-.grillbad.garliccount:checked ~ .kitchen .garlicreport::after { content: "탄 재료가 있어"; }
-.saucereport {
-    display: grid;
-    grid-template-columns: auto auto;
-}
-.saucereport span {
-    grid-column: 2;
-    grid-row: 1;
-}
-#sauce:checked ~ .kitchen .saucereport .mixwin::after { content: "양념이 딱 좋아"; }
-#sauceoff:checked ~ .kitchen .saucereport .mixwin::after { content: "소스 양이 아쉬워"; }
-.srating::after { content: counter(rating) " / 5"; }
+#combine:checked ~ #sauce:not(:checked) { visibility: visible; }
 
 .windowwords .resultwords {
     display: block;
+    visibility: hidden;
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
-    visibility: hidden;
 }
+
 .result:checked ~ .kitchen .resultwords { visibility: visible; }
-.windowwords .guestverdict {
-    position: absolute;
-    left: 0;
-    right: 0;
-}
-
-.happyreaction, .retryreaction {
-    display: block;
-    visibility: hidden;
-}
-.saucegrade:checked ~ .kitchen .happyreaction,
-.saucegrade:checked ~ .kitchen .retryreaction {
-    animation-duration: 1.6s, .01s;
-    animation-timing-function: steps(1, end);
-    animation-iteration-count: infinite, 1;
-    animation-fill-mode: both;
-    animation-play-state: paused;
-}
-.saucegrade:checked ~ .kitchen .happyreaction { animation-name: mixgoldwindow, reactionvisible; }
-.saucegrade:checked ~ .kitchen .retryreaction { animation-name: mixplainwindow, reactionhidden; }
-
-#great:not(:checked) ~ #okay:not(:checked) ~ #miss:not(:checked) ~ .kitchen .happyreaction,
-#great:not(:checked) ~ #okay:not(:checked) ~ #miss:not(:checked) ~ .kitchen .retryreaction {
-    visibility: hidden !important;
-}
-
-.failednoodle:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .happyreaction,
-.grillbad.shrimpcount:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .happyreaction,
-.grillbad.garliccount:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .happyreaction,
-#sauce:checked ~ .result.failedheat:checked ~ .kitchen .happyreaction {
-    animation-name: mixgoldwindow;
-}
-.failednoodle:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .retryreaction,
-.grillbad.shrimpcount:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .retryreaction,
-.grillbad.garliccount:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .retryreaction,
-#sauce:checked ~ .result.failedheat:checked ~ .kitchen .retryreaction {
-    animation-name: mixplainwindow;
-}
-
-.failednoodle:checked ~ .grillbad.shrimpcount:checked ~ .result:checked ~ .kitchen .happyreaction,
-.failednoodle:checked ~ .grillbad.garliccount:checked ~ .result:checked ~ .kitchen .happyreaction,
-.failednoodle:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .happyreaction,
-.failednoodle:checked ~ .failedheat:checked ~ .kitchen .happyreaction,
-.grillbad.shrimpcount:checked ~ .grillbad.garliccount:checked ~ .result:checked ~ .kitchen .happyreaction,
-.grillbad.shrimpcount:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .happyreaction,
-.grillbad.shrimpcount:checked ~ .failedheat:checked ~ .kitchen .happyreaction,
-.grillbad.garliccount:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .happyreaction,
-.grillbad.garliccount:checked ~ .failedheat:checked ~ .kitchen .happyreaction,
-#sauceoff:checked ~ .failedheat:checked ~ .kitchen .happyreaction {
-    visibility: hidden !important;
-}
-.failednoodle:checked ~ .grillbad.shrimpcount:checked ~ .result:checked ~ .kitchen .retryreaction,
-.failednoodle:checked ~ .grillbad.garliccount:checked ~ .result:checked ~ .kitchen .retryreaction,
-.failednoodle:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .retryreaction,
-.failednoodle:checked ~ .failedheat:checked ~ .kitchen .retryreaction,
-.grillbad.shrimpcount:checked ~ .grillbad.garliccount:checked ~ .result:checked ~ .kitchen .retryreaction,
-.grillbad.shrimpcount:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .retryreaction,
-.grillbad.shrimpcount:checked ~ .failedheat:checked ~ .kitchen .retryreaction,
-.grillbad.garliccount:checked ~ #sauceoff:checked ~ .result:checked ~ .kitchen .retryreaction,
-.grillbad.garliccount:checked ~ .failedheat:checked ~ .kitchen .retryreaction,
-#sauceoff:checked ~ .failedheat:checked ~ .kitchen .retryreaction {
-    visibility: visible !important;
-}
 
 .skimmercontrol::after { top: -19%; right: 9%; }
 .sauceaction::before { top: 49%; left: 15%; width: .8em; height: .8em; }
@@ -4157,7 +3506,7 @@ footer > span {
     .utensil:hover::after, .skimmercontrol:hover::after,
     .sauceaction:hover::after,
     .knifetarget:hover::after, .boardtip:hover::after,
-    .heatgrip:hover .gripcue::after, .heatmobile:hover .gripcue::after,
+    .heatgrip:hover .gripcue::after,
     .grillitem:hover .turnmark::before {
         animation: none;
         opacity: 1;
@@ -4201,7 +3550,7 @@ footer > span {
 .mixgrip .mixcue { pointer-events: none; }
 .saucegrade:checked ~ #mix:not(:checked) { visibility: visible; }
 .saucegrade:checked ~ #mix:not(:checked) ~ .mixrelease { display: block; }
-.mixgrip .touchcue, .windowwords .touchcue { display: none; }
+.mixgrip .touchcue, .heatgrip .touchcue, .windowwords .touchcue { display: none; }
 
 #mix:focus ~ .mixrelease .mixcue,
 #mixbegin:focus ~ .mixstart .mixcue {
@@ -4227,31 +3576,18 @@ footer > span {
     animation: mixplainwindow 1.6s steps(1, end) infinite;
     animation-play-state: paused;
 }
-#sauce:checked ~ .kitchen .saucereport::before {
-    animation: mixstar 1.6s steps(1, end) infinite;
-    animation-play-state: paused;
-}
-#sauce:checked ~ #mix:not(:checked) ~ .mixrelease:active ~ .kitchen .saucereport::before,
-#sauce:checked ~ #mixbegin:checked ~ #mix:not(:checked) ~ .kitchen .saucereport::before,
-#sauce:checked ~ #mix:active:not(:checked) ~ .kitchen .saucereport::before {
-    animation-play-state: running;
-}
-
 #mix:not(:checked) ~ .mixrelease:active ~ .kitchen .mixmeter i,
 #mix:not(:checked) ~ .mixrelease:active ~ .kitchen .mixwin,
 #mix:not(:checked) ~ .mixrelease:active ~ .kitchen .mixloss,
-#mix:not(:checked) ~ .mixrelease:active ~ .kitchen .happyreaction,
-#mix:not(:checked) ~ .mixrelease:active ~ .kitchen .retryreaction,
+#mix:not(:checked) ~ .mixrelease:active ~ .kitchen .mixscore,
 #mixbegin:checked ~ #mix:not(:checked) ~ .kitchen .mixmeter i,
 #mixbegin:checked ~ #mix:not(:checked) ~ .kitchen .mixwin,
 #mixbegin:checked ~ #mix:not(:checked) ~ .kitchen .mixloss,
-#mixbegin:checked ~ #mix:not(:checked) ~ .kitchen .happyreaction,
-#mixbegin:checked ~ #mix:not(:checked) ~ .kitchen .retryreaction,
+#mixbegin:checked ~ #mix:not(:checked) ~ .kitchen .mixscore,
 #mix:active:not(:checked) ~ .kitchen .mixmeter i,
 #mix:active:not(:checked) ~ .kitchen .mixwin,
 #mix:active:not(:checked) ~ .kitchen .mixloss,
-#mix:active:not(:checked) ~ .kitchen .happyreaction,
-#mix:active:not(:checked) ~ .kitchen .retryreaction {
+#mix:active:not(:checked) ~ .kitchen .mixscore {
     animation-play-state: running;
 }
 
@@ -4281,8 +3617,7 @@ footer > span {
 }
 #mix:not(:checked) ~ .kitchen .mixfeedback span,
 #cutone:checked ~ .kitchen .mixfeedback span,
-.result:checked ~ .kitchen .mixfeedback span,
-#great:not(:checked) ~ #okay:not(:checked) ~ #miss:not(:checked) ~ .kitchen .saucereport span {
+.result:checked ~ .kitchen .mixfeedback span {
     visibility: hidden !important;
 }
 
@@ -4298,19 +3633,6 @@ footer > span {
     0%, 30%, 80%, 100% { visibility: visible; }
     20%, 70% { visibility: hidden; }
 }
-@keyframes mixstar {
-    0%, 30%, 80%, 100% { content: "☆"; color: #74554f; counter-increment: none; }
-    20%, 70% { content: "★"; color: #b51c4f; counter-increment: rating; }
-}
-@keyframes reactionvisible {
-    from { visibility: visible; }
-    to { visibility: visible; }
-}
-@keyframes reactionhidden {
-    from { visibility: hidden; }
-    to { visibility: hidden; }
-}
-
 @media (max-width: 612px) {
     .mixgrip {
         left: 60%;
@@ -4325,6 +3647,213 @@ footer > span {
     .saucegrade:checked ~ #mixbegin:not(:checked) ~ #mix { visibility: hidden; }
     .saucegrade:checked ~ #mixbegin:not(:checked) ~ #mix:not(:checked) ~ .mixstart { display: block; }
     .saucegrade:checked ~ #mixbegin:not(:checked) ~ #mix:not(:checked) ~ .mixrelease { display: none; }
-    .mixgrip .mousecue, .windowwords .mousecue { display: none; }
-    .mixgrip .touchcue, .windowwords .touchcue { display: block; }
+    .mixgrip .mousecue, .heatgrip .mousecue, .windowwords .mousecue { display: none; }
+    .mixgrip .touchcue, .heatgrip .touchcue, .windowwords .touchcue { display: block; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    #toss:checked ~ #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .panbody,
+    #toss:checked ~ #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .panbody,
+    #toss:checked ~ #heatdone:active:not(:checked) ~ .kitchen .panbody {
+        animation: gripsizzle .35s ease-in-out infinite alternate;
+    }
+
+    #toss:checked ~ #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .panfood,
+    #toss:checked ~ #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .panfood,
+    #toss:checked ~ #heatdone:active:not(:checked) ~ .kitchen .panfood {
+        transform-origin: 45% 50%;
+        animation: saucetoss .6s ease-in-out infinite alternate;
+    }
+
+    #toss:checked ~ #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .prawnfield,
+    #toss:checked ~ #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .prawnfield,
+    #toss:checked ~ #heatdone:active:not(:checked) ~ .kitchen .prawnfield {
+        transform-origin: 45% 50%;
+        animation: saucetoss .6s ease-in-out infinite alternate;
+    }
+
+    #toss:checked ~ #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .wokmotion,
+    #toss:checked ~ #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .wokmotion,
+    #toss:checked ~ #heatdone:active:not(:checked) ~ .kitchen .wokmotion { display: block; }
+}
+
+.skimmercontrol label, .grillitem .fliptarget, .saucepick, .heatgrip {
+    touch-action: none;
+    user-select: none;
+}
+.skimmercontrol label, .saucepick, .grillitem .fliptarget { cursor: grab; }
+.skimmercontrol label:active, .saucepick:active, .grillitem .fliptarget:active { cursor: grabbing; }
+
+#heatdone:checked ~ .kitchen .cookclock,
+#heatdone:checked ~ .kitchen .tosswords { display: none; }
+#heatdone:checked ~ #serve:not(:checked) ~ .kitchen .servechoices { display: block; cursor: pointer; }
+.heatbegin { display: none; }
+.heatgrip .gripcue { pointer-events: none; }
+
+@media (pointer: coarse) {
+    #toss:checked ~ #heatmobile:not(:checked) { visibility: visible; }
+    #toss:checked ~ #heatmobile:not(:checked) ~ #heatdone:not(:checked) { visibility: hidden; }
+    #toss:checked ~ #heatmobile:not(:checked) ~ #heatdone:not(:checked) ~ .heatrelease { display: none; }
+    #toss:checked ~ #heatmobile:not(:checked) ~ #heatdone:not(:checked) ~ .heatbegin { display: block; }
+}
+
+.scoretrack {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+}
+.scoregroup {
+    max-height: 2em;
+    overflow: hidden;
+}
+.scoregroup > span, .scoremark { display: block; }
+.scoremark { height: 2em; }
+.scoreslots {
+    position: relative;
+    height: 100%;
+}
+.scoreslot {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.scoretrack .slotone { top: -2em; }
+.scoretrack .slottwo { top: -4em; }
+.scoretrack .slotthree { top: -6em; }
+.scoretrack .slotfour { top: -8em; }
+.scoretrack .slotfive { top: -10em; }
+
+.guesttrack {
+    font-size: 270px;
+    visibility: hidden;
+}
+.result:checked ~ .kitchen .guesttrack { visibility: visible; }
+.scoretally { max-height: 4em; overflow: hidden; }
+
+.scorerow, .srating, .verdictline {
+    position: relative;
+    height: 1.36em;
+    line-height: 1.36;
+    white-space: nowrap;
+}
+.scorerow { width: 54%; min-width: 116px; }
+.scorerow .slotzero b { color: #b51c4f; }
+.scorerow .slotone b { color: #74554f; }
+.srating { width: 4em; }
+.verdictline {
+    margin: .36em 0 0;
+    width: 100%;
+    font-size: 12px;
+    font-weight: 700;
+}
+.verdicttrack .scoreslot { right: auto; left: 0; }
+
+.ticket:checked ~ .kitchen .noodlescore {
+    animation: stovepoint 5.4s steps(1, end) both !important;
+}
+#shrimp:checked ~ .kitchen .noodlescore {
+    animation-play-state: paused !important;
+}
+
+.doneness:checked ~ .kitchen .prawnscore {
+    animation: grillpoint 6s steps(1, end) forwards !important;
+    animation-delay: inherit !important;
+}
+.doneness:checked ~ .kitchen .garlicscore {
+    animation: grillpoint 5s steps(1, end) forwards !important;
+    animation-delay: inherit !important;
+}
+#prawn1:checked ~ .kitchen .part1,
+#prawn2:checked ~ .kitchen .part2,
+#prawn3:checked ~ .kitchen .part3,
+#prawn4:checked ~ .kitchen .part4,
+#prawn5:checked ~ .kitchen .part5,
+#garlic1:checked ~ .kitchen .part6,
+#garlic2:checked ~ .kitchen .part7,
+#garlic3:checked ~ .kitchen .part8 {
+    animation-play-state: paused !important;
+}
+
+#combine:checked ~ .kitchen .saucescore {
+    animation: saucepoint 2.8s steps(1, end) infinite !important;
+}
+#sauce:checked ~ .kitchen .saucescore { animation-play-state: paused !important; }
+
+.saucegrade:checked ~ .kitchen .mixscore {
+    animation: mixingpoint 1.6s steps(1, end) infinite;
+    animation-play-state: paused;
+}
+
+
+#cuttwo:checked ~ .kitchen .heatscore {
+    animation: stovepoint 2.4s steps(1, end) both !important;
+    animation-play-state: paused !important;
+}
+#toss:checked ~ #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .heatscore,
+#toss:checked ~ #heatdone:active:not(:checked) ~ .kitchen .heatscore,
+#toss:checked ~ #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .heatscore,
+#toss:checked ~ #heatdone:not(:checked) ~ .heatrelease:active ~ .kitchen .panfinish,
+#toss:checked ~ #heatdone:active:not(:checked) ~ .kitchen .panfinish,
+#toss:checked ~ #heatmobile:checked ~ #heatdone:not(:checked) ~ .kitchen .panfinish {
+    animation-play-state: running, running !important;
+}
+#toss:checked ~ #heatdone:active:not(:checked) ~ .kitchen .saucedpasta {
+    animation-play-state: running !important;
+}
+
+@keyframes stovepoint {
+    0%, 76%, 100% { height: 2em; }
+    53% { height: 0; }
+}
+@keyframes grillpoint {
+    from { height: 0; }
+    to { height: 2em; }
+}
+@keyframes saucepoint {
+    0%, 64%, 100% { height: 2em; }
+    35% { height: 0; }
+}
+@keyframes mixingpoint {
+    0%, 30%, 80%, 100% { height: 2em; }
+    20%, 70% { height: 0; }
+}
+
+.stagegrade {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    z-index: 3;
+    width: 160px;
+    height: 1.4em;
+    font-size: 13px;
+    font-weight: 700;
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+}
+.stagegrade .scoreslot {
+    left: 0;
+    line-height: 1.4;
+    text-align: center;
+    border-radius: 12px;
+    background: #ffce68;
+    color: #5a1932;
+}
+.stagegrade .slotone {
+    background: #85234c;
+    color: #fff4df;
+}
+.saucegrade.stagegrade { top: 41%; }
+#shrimp:checked ~ #combine:not(:checked) ~ .kitchen .noodlegrade,
+#sauce:checked ~ #mix:not(:checked) ~ .kitchen .saucegrade.stagegrade,
+#heatdone:checked ~ #serve:not(:checked) ~ .kitchen .heatgrade {
+    animation: gradeflash 1s ease-out both;
+}
+@keyframes gradeflash {
+    0%, 72% { opacity: 1; }
+    to { opacity: 0; }
 }
