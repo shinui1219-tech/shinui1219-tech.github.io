@@ -4094,13 +4094,13 @@ footer > span {
 .failednoodle:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .happyreaction,
 .grillbad.shrimpcount:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .happyreaction,
 .grillbad.garliccount:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .happyreaction,
-#sauce:checked ~ .failedheat:checked ~ .result:checked ~ .kitchen .happyreaction {
+#sauce:checked ~ .result.failedheat:checked ~ .kitchen .happyreaction {
     animation-name: mixgoldwindow;
 }
 .failednoodle:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .retryreaction,
 .grillbad.shrimpcount:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .retryreaction,
 .grillbad.garliccount:checked ~ #sauce:checked ~ .result:checked ~ .kitchen .retryreaction,
-#sauce:checked ~ .failedheat:checked ~ .result:checked ~ .kitchen .retryreaction {
+#sauce:checked ~ .result.failedheat:checked ~ .kitchen .retryreaction {
     animation-name: mixplainwindow;
 }
 
