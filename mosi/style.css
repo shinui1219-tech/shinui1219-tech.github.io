@@ -3565,8 +3565,6 @@ footer > span {
 #great:checked ~ .kitchen .chiliwords, #okay:checked ~ .kitchen .chiliwords, #miss:checked ~ .kitchen .chiliwords,
 #great:checked ~ .kitchen .chiliprep, #okay:checked ~ .kitchen .chiliprep, #miss:checked ~ .kitchen .chiliprep { display: none !important; }
 .saucegrade:focus ~ .kitchen .sauceaction,
-.mixresult:focus ~ .kitchen .mixfinish,
-#mixmobile:focus ~ .kitchen .mixstart,
 #cutone:focus ~ .kitchen .firstcut,
 #cuttwo:focus ~ .kitchen .nextcut,
 #toss:focus ~ .kitchen .boardtip { outline: 3px dashed #983747; }
@@ -4146,9 +4144,6 @@ footer > span {
         animation: none;
         filter: brightness(1.22) drop-shadow(0 0 3px #fff2ae) drop-shadow(0 0 12px #ffcb58);
     }
-    .mixcontrol:hover {
-        box-shadow: inset 0 0 0 2px rgba(255, 234, 173, .42);
-    }
 }
 
 
@@ -4173,7 +4168,17 @@ footer > span {
 
 .saucegrade:checked ~ .mixgrip { display: block; }
 .truckgame:valid > .mixgrip { display: none; }
-.mixgrip:focus { outline: 3px dashed #983747; }
+.mixgrip:focus { outline: none; }
+.mixgrip:focus .mixcue,
+.mixresult:focus ~ .kitchen .mixfinish .mixcue,
+#mixmobile:focus ~ .kitchen .mixstart .mixcue {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.mixmeter {
+    background: linear-gradient(to right, #fff4db 37%, #ffc64f 37%, #ffc64f 62%, #fff4db 62%);
+}
 
 .mixmeter i {
     animation: saucelevel 2.8s linear both !important;
@@ -4244,12 +4249,12 @@ footer > span {
     8%, 100% { visibility: visible; }
 }
 @keyframes mixgoldwindow {
-    0%, 64%, 100% { visibility: hidden; }
-    35% { visibility: visible; }
+    0%, 62%, 100% { visibility: hidden; }
+    37% { visibility: visible; }
 }
 @keyframes mixplainwindow {
-    0%, 35% { visibility: hidden; }
-    8%, 64%, 100% { visibility: visible; }
+    0%, 37% { visibility: hidden; }
+    8%, 62%, 100% { visibility: visible; }
 }
 
 @media (max-width: 612px) {
