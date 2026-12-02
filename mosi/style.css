@@ -3733,7 +3733,7 @@ footer > span {
     #toss:checked ~ .kitchen .chiliflakes { animation: chiliarrival .72s ease-out both; }
     .mixgrip:active ~ .kitchen .stirtool,
     #mixmobile:checked ~ #mix:not(:checked) ~ #mixoff:not(:checked) ~ .kitchen .stirtool {
-        animation: chopstickstrokes .56s ease-in-out infinite alternate;
+        animation: chopstickstrokes .32s ease-in-out infinite alternate;
     }
     .mixgrip:active ~ .kitchen .panpasta,
     .mixgrip:active ~ .kitchen .saucedpasta,
@@ -3741,7 +3741,7 @@ footer > span {
     #mixmobile:checked ~ #mix:not(:checked) ~ #mixoff:not(:checked) ~ .kitchen .panpasta,
     #mixmobile:checked ~ #mix:not(:checked) ~ #mixoff:not(:checked) ~ .kitchen .saucedpasta,
     #mixmobile:checked ~ #mix:not(:checked) ~ #mixoff:not(:checked) ~ .kitchen .sauceswirl {
-        animation: noodlestrokes .56s ease-in-out infinite alternate;
+        animation: noodlestrokes .32s ease-in-out infinite alternate;
     }
     .mixresult:checked ~ #cutone:not(:checked) ~ .kitchen .stirtool {
         display: block;
@@ -4177,11 +4177,12 @@ footer > span {
 }
 
 .mixmeter {
-    background: linear-gradient(to right, #fff4db 37%, #ffc64f 37%, #ffc64f 62%, #fff4db 62%);
+    background: linear-gradient(to right, #fff4db 40%, #ffc64f 40%, #ffc64f 60%, #fff4db 60%);
 }
 
 .mixmeter i {
-    animation: saucelevel 2.8s linear both !important;
+    transform: translateX(-50%);
+    animation: mixtravel 1.6s linear infinite !important;
     animation-play-state: paused !important;
 }
 
@@ -4195,7 +4196,7 @@ footer > span {
     min-width: 48px;
     min-height: 48px;
     cursor: pointer;
-    animation: mixready 2.8s steps(1, end) both !important;
+    animation: mixready .12s steps(1, end) both !important;
     animation-play-state: paused !important;
 }
 
@@ -4219,13 +4220,13 @@ footer > span {
 
 .saucegrade:checked ~ .mixresult.mixgold:indeterminate,
 .mixfinish .mixgold {
-    animation: mixgoldwindow 2.8s steps(1, end) both !important;
+    animation: mixgoldwindow 1.6s steps(1, end) infinite !important;
     animation-play-state: paused !important;
 }
 
 .saucegrade:checked ~ .mixresult.mixplain:indeterminate,
 .mixfinish .mixplain {
-    animation: mixplainwindow 2.8s steps(1, end) both !important;
+    animation: mixplainwindow 1.6s steps(1, end) infinite !important;
     animation-play-state: paused !important;
 }
 
@@ -4244,17 +4245,21 @@ footer > span {
 .mixresult:focus ~ .kitchen .mixmeter i,
 .mixresult:focus ~ .kitchen .mixpick { animation-play-state: paused !important; }
 
+@keyframes mixtravel {
+    0%, 100% { left: 0; }
+    50% { left: 100%; }
+}
 @keyframes mixready {
-    0% { visibility: hidden; }
-    8%, 100% { visibility: visible; }
+    from { visibility: hidden; pointer-events: none; }
+    to { visibility: visible; pointer-events: auto; }
 }
 @keyframes mixgoldwindow {
-    0%, 62%, 100% { visibility: hidden; }
-    37% { visibility: visible; }
+    0%, 30%, 80%, 100% { visibility: hidden; }
+    20%, 70% { visibility: visible; }
 }
 @keyframes mixplainwindow {
-    0%, 37% { visibility: hidden; }
-    8%, 62%, 100% { visibility: visible; }
+    0%, 30%, 80%, 100% { visibility: visible; }
+    20%, 70% { visibility: hidden; }
 }
 
 @media (max-width: 612px) {
