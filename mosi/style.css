@@ -3312,10 +3312,19 @@ footer > span {
 .truckgame .servechoices > img {
     width: 100%;
 }
-.truckgame .addnoodles .objectname,
-.truckgame .servechoices .objectname {
+.truckgame .addnoodles .objectname {
     margin-top: 0;
     font-size: 19px;
+}
+.truckgame .servechoices .objectname {
+    margin: 2px 0 0;
+    font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: center;
+    white-space: nowrap;
+    text-shadow: none;
 }
 .ticket:checked ~ #rawstage:checked ~ .kitchen .panpasta {
     transform-origin: 44.8% 45.4%;
@@ -3382,14 +3391,16 @@ footer > span {
         top: 49%;
         width: 34%;
     }
-    .truckgame .addnoodles .objectname,
-    .truckgame .servechoices .objectname {
+    .truckgame .addnoodles .objectname {
         position: relative;
         margin-top: -.40em;
         padding-right: 6%;
         text-align: right;
         font-size: 15px;
         text-shadow: -1px -1px #fff1d5, 1px -1px #fff1d5, -1px 1px #fff1d5, 1px 1px #fff1d5;
+    }
+    .truckgame .servechoices .objectname {
+        font-size: 16px;
     }
     .gripcue b {
         font-size: 27px;
