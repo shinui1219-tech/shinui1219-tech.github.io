@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Wok Shift · MOSI 푸드트럭</title>
-    <link rel="stylesheet" href="style.css?v=12">
+    <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body class="truckpage">
 <header>
@@ -49,10 +49,10 @@
         <input id="combine" type="checkbox" class="statecontrol seasonstate finishstate" aria-label="건져 둔 면을 팬에 합치기">
         <input id="sauce" type="radio" name="seasoning" class="statecontrol seasonstate saucegrade saucegold" aria-label="게이지 중앙에서 소스 붓기">
         <input id="sauceoff" type="radio" name="seasoning" class="statecontrol seasonstate saucegrade sauceplain" aria-label="지금 소스 붓기">
-        <input id="mixmobile" type="checkbox" class="statecontrol seasonstate" aria-label="젓가락으로 비비기 시작">
-        <button class="mixgrip" type="button" aria-label="젓가락을 누르고 있으면 면이 비벼집니다"><span class="mixcue" aria-hidden="true">꾹</span></button>
-        <input id="mix" type="radio" name="mixing" required class="statecontrol seasonstate mixresult mixgold" aria-label="적정 시간에 면 비비기 완료">
-        <input id="mixoff" type="radio" name="mixing" class="statecontrol seasonstate mixresult mixplain" aria-label="지금 면 비비기 완료">
+        <input id="mixbegin" type="checkbox" class="statecontrol seasonstate" aria-label="젓가락으로 면 비비기 시작">
+        <input id="mix" type="checkbox" class="statecontrol seasonstate mixresult" aria-label="노란 구간에서 비비기 멈추기">
+        <label class="mixgrip mixstart" for="mixbegin"><span class="mixcue" aria-hidden="true">비비기</span></label>
+        <label class="mixgrip mixrelease" for="mix"><span class="mixcue mousecue" aria-hidden="true">꾹</span><span class="mixcue touchcue" aria-hidden="true">멈추기</span></label>
         <input id="cutone" type="checkbox" class="statecontrol seasonstate" aria-label="도마 위 홍고추 첫 번째 썰기">
         <input id="cuttwo" type="checkbox" class="statecontrol seasonstate" aria-label="칼을 옮겨 홍고추 두 번째 썰기">
         <input id="toss" type="radio" name="finish" aria-label="도마를 눌러 썬 홍고추와 파를 팬에 넣기" class="statecontrol finishstate">
@@ -75,12 +75,6 @@
                 <img class="prepplate" src="img/game/prepplate.svg" alt="">
                 <img class="squeezebottle" src="img/game/squeezebottle.svg" alt="">
                 <div class="chefstation">
-                    <label class="mixcontrol mixstart" for="mixmobile"><span class="mixcue" aria-hidden="true">비비기</span></label>
-                    <div class="mixcontrol mixfinish">
-                        <span class="mixcue" aria-hidden="true">완료</span>
-                        <label class="mixpick mixgold" for="mix"></label>
-                        <label class="mixpick mixplain" for="mixoff"></label>
-                    </div>
                     <div class="skimmercontrol" aria-hidden="true">
                         <label class="pickperfect" for="shrimp"></label>
                         <label class="pickgood" for="soft"></label>
@@ -195,8 +189,8 @@
                 </div>
                 <div class="stirwords">
                     <h2>젓가락으로 비비기</h2>
-                    <p class="mixguide">노란 구간에서 손을 떼고 완료</p>
-                    <p class="mixphoneguide">노란 구간에서 완료</p>
+                    <p class="mousecue">젓가락을 꾹 누르고 노란 구간에서 손을 떼</p>
+                    <p class="touchcue">젓가락을 눌러 시작하고 노란 구간에서 한 번 더 눌러</p>
                 </div>
                 <div class="chiliwords"><h2 class="chopcaption">홍고추 썰기</h2><h2 class="tipcaption">도마 눌러 고추·파 넣기</h2></div>
                 <div class="tosswords">
@@ -217,6 +211,7 @@
                 <label for="ticketd" class="ticketpick drawfour"></label>
             </div>
             <div class="mixmeter" aria-hidden="true"><i></i></div>
+            <div class="mixfeedback" role="status"><span class="mixwin">좋은 타이밍!</span><span class="mixloss">타이밍이 아쉬워</span></div>
             <div class="saucemeter" aria-hidden="true"><i></i></div>
             <div class="cookclock" aria-hidden="true"><span class="metertrack"><i></i></span></div>
             <label class="liftkeyboard" for="liftlock">
@@ -246,7 +241,7 @@
                     <div><dt>면 익힘</dt><dd class="noodlereport"></dd></div>
                     <div><dt>새우 굽기</dt><dd class="prawnreport"></dd></div>
                     <div><dt>마늘 굽기</dt><dd class="garlicreport"></dd></div>
-                    <div><dt>양념</dt><dd class="saucereport"></dd></div>
+                    <div><dt>양념</dt><dd class="saucereport"><span class="mixwin"></span><span class="mixloss">비비는 시간이 아쉬워</span></dd></div>
                     <div><dt>마지막 불맛</dt><dd class="heatreport"></dd></div>
                 </dl>
                 <div class="ordertotal"><span>손님 평점</span><span class="srating"></span></div>
