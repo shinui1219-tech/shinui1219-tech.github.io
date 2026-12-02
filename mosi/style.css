@@ -2007,6 +2007,7 @@ footer > span {
 .skimmercontrol {
     display: none;
     position: absolute;
+    z-index: 3;
     left: 66%;
     top: 25%;
     width: 27%;
@@ -3610,6 +3611,7 @@ footer > span {
 }
 .chiliknife {
     position: absolute;
+    pointer-events: none;
     left: 35%;
     top: 53%;
     width: 48%;
@@ -4110,6 +4112,18 @@ footer > span {
 .boardtip::after { top: 12%; right: 10%; }
 .gripcue::after { top: -154%; left: -3%; }
 
+.noodleskimmer, .chiliknife, .stirtool, .cuttingboard {
+    transition: filter .16s ease-out;
+}
+
+.skimmercontrol:hover ~ .stationdrawing .noodleskimmer,
+.knifetarget:hover ~ .chiliknife,
+.doneness:focus ~ .kitchen .noodleskimmer,
+#cutone:focus ~ .kitchen .chiliknife,
+#cuttwo:focus ~ .kitchen .chiliknife {
+    filter: brightness(1.16) drop-shadow(0 0 2px #fff2ae) drop-shadow(0 0 8px #ffcb58);
+}
+
 @media (hover: hover) {
     .utensil:hover::after, .skimmercontrol:hover::after,
     .sauceaction:hover::after, .mixcontrol:hover::after,
@@ -4120,16 +4134,19 @@ footer > span {
         opacity: 1;
         transform: scale(1.36);
     }
-    .truckgame .utensil:hover > img,
-    .grillitem:hover .grillfood, .chiliprep:hover .cuttingboard,
-    .mixgrip:hover ~ .kitchen .stirtool, .mixstart:hover ~ .seasonstation .stirtool {
+    .truckgame .utensil:hover > img, .grillitem:hover .grillfood {
         filter: brightness(1.13) drop-shadow(0 0 4px #ffe9a1);
+    }
+    #cuttwo:checked ~ #toss:not(:checked) ~ .kitchen .chiliprep:hover .cuttingboard,
+    .truckgame .addnoodles:hover > img,
+    .mixgrip:hover ~ .kitchen .stirtool, .mixstart:hover ~ .seasonstation .stirtool {
+        filter: brightness(1.14) drop-shadow(0 0 2px #fff2ae) drop-shadow(0 0 8px #ffcb58);
     }
     .sauceaction:hover > img {
         animation: none;
-        filter: brightness(1.22) drop-shadow(0 0 10px #fff2a4);
+        filter: brightness(1.22) drop-shadow(0 0 3px #fff2ae) drop-shadow(0 0 12px #ffcb58);
     }
-    .skimmercontrol:hover, .mixcontrol:hover {
+    .mixcontrol:hover {
         box-shadow: inset 0 0 0 2px rgba(255, 234, 173, .42);
     }
 }
