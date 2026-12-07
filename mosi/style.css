@@ -81,7 +81,7 @@ header nav a:hover, header nav a:focus, header nav [aria-current="page"] {
     color: #6c1237;
 }
 
-header a:focus, .trucklink:focus, .nextlinks a:focus,
+header a:focus, footer a:focus, .trucklink:focus, .nextlinks a:focus,
 .processnav a:focus {
     outline: 2px solid #96204d;
     outline-offset: 3px;
@@ -238,13 +238,14 @@ header a:focus, .trucklink:focus, .nextlinks a:focus,
     font-size: 30px;
     line-height: 1.3;
     font-weight: 800;
-    transition: background .2s;
+    transition: background-color .18s ease-out, transform .18s ease-out;
 }
 
 .nextlinks a + a { background: #f9b2cf; }
 .nextlinks a:hover, .nextlinks a:focus { background: #fff0a1; }
 .nextlinks a + a:hover, .nextlinks a + a:focus { background: #ffd4e7; }
 .nextlinks a:focus { outline-color: #ffc4d6; }
+.nextlinks a:active { transform: translateY(2px); }
 
 .nextlinks small {
     display: block;
@@ -259,7 +260,9 @@ header a:focus, .trucklink:focus, .nextlinks a:focus,
     right: 24px;
     bottom: 27px;
     font-size: 24px;
+    transition: transform .18s ease-out;
 }
+.nextlinks a:hover b, .nextlinks a:focus b { transform: translate(4px, -4px); }
 
 footer {
     padding: 44px 6%;
@@ -3645,7 +3648,11 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     background: #fff0da;
     color: #52142b;
 }
-.processnav a:hover span, .processnav a:focus span { color: #8e1644; }
+.processnav a:hover span, .processnav a:focus span {
+    background: #52142b;
+    color: #fff4df;
+    transform: translateY(-2px);
+}
 .cookstory {
     position: relative;
     max-width: calc(106vh + 460px);
@@ -3967,7 +3974,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .cookframe55 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-8.59408112,0, 0,0,1,0, 0,0,0,1); }
 
 .flavortaste {
-    background: #fff4df;
+    background: #fff5e3;
 }
 .tastecontent {
     display: grid;
@@ -3986,7 +3993,6 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     display: block;
     width: 100%;
     height: auto;
-    mix-blend-mode: multiply;
 }
 .tasteart {
     display: none;
@@ -4052,7 +4058,33 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     transition: transform .18s ease-out;
 }
 .trucklink:hover, .trucklink:focus { background: #52142b; color: #fff4df; }
-.trucklink:hover .trucklinkarrow, .trucklink:focus .trucklinkarrow { transform: translate(2px, -2px); }
+.trucklink:hover .trucklinkarrow, .trucklink:focus .trucklinkarrow { transform: translate(3px, -3px); }
+.trucklink:active { transform: translateY(2px); }
+
+header nav a, .processnav a, .processnav a span, .nextorder {
+    transition: background-color .16s ease-out, color .16s ease-out, transform .16s ease-out;
+}
+header nav a:active, .processnav a:active, .nextorder:active { transform: translateY(2px); }
+.nextorder:hover, .nextorder:focus { background: #8a1b50; }
+
+a.logo, .productfigure img, .trucklinkicon img {
+    transition: transform .22s ease-out;
+}
+a.logo:hover, a.logo:focus { transform: rotate(-3deg) translateY(-2px); }
+.trucklink:hover .trucklinkicon img, .trucklink:focus .trucklinkicon img {
+    transform: rotate(-8deg) scale(1.08);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .productfigure:hover img { transform: translateY(-5px) rotate(-1deg); }
+    .flavorcards li {
+        transition: border-color .18s ease-out, transform .18s ease-out;
+    }
+    .flavorcards li:hover {
+        border-color: #96204d;
+        transform: translateY(-3px);
+    }
+}
 
 .flavornotes h2 { margin-bottom: 38px; }
 .flavorcards {
