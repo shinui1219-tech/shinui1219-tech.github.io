@@ -25,54 +25,73 @@ button {
 }
 
 header {
-    height: 100px;
-    padding: 22px 4%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
     position: absolute;
     top: 0;
     right: 0;
     left: 0;
     z-index: 10;
+    height: 76px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #fff8ee;
+    border-bottom: 1px solid #ecd4d0;
 }
 
 .logo {
     font-family: 'Arial Black', Arial, sans-serif;
     font-weight: 900;
-    font-size: 58px;
-    letter-spacing: -6px;
+    font-size: 46px;
+    letter-spacing: -.105em;
     line-height: 1;
+    white-space: nowrap;
 }
 
 .logo span {
     display: inline-block;
-    font-size: 15px;
+    font-size: 14px;
     letter-spacing: 0;
-    margin-left: 14px;
+    margin-left: 12px;
     vertical-align: middle;
 }
 
-nav {
+header nav {
     display: flex;
-    gap: 38px;
-    font-size: 13px;
-    font-weight: 800;
+    gap: 4px;
+    font-size: 14px;
+    font-weight: 700;
 }
 
-nav a:hover {
-    text-decoration: underline;
+header nav a, .stamp {
+    display: inline-flex;
+    min-height: 48px;
+    padding: 0 18px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+header nav a:hover, header nav a:focus, header nav [aria-current="page"] {
+    background: #f9dae5;
+    color: #6c1237;
 }
 
 .stamp {
-    align-self: flex-start;
-    background: #52142b;
-    color: #fff4df;
-    padding: 12px 17px 25px;
-    font-weight: 900;
-    font-size: 11px;
-    line-height: 1.2;
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 89%, 0 100%);
+    min-height: 44px;
+    border: 1px solid #b3758a;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.stamp:hover, .stamp:focus { background: #f9dae5; }
+
+header a:focus, .roundlink:focus, .nextlinks a:focus, .scroll:focus,
+.processnav a:focus, .flavornotes summary:focus {
+    outline: 2px solid #96204d;
+    outline-offset: 3px;
 }
 
 .hero {
@@ -80,7 +99,7 @@ nav a:hover {
     min-height: 820px;
     height: 100vh;
     max-height: 1120px;
-    padding: 130px 4% 40px;
+    padding: 112px 6% 48px;
     overflow: hidden;
 }
 
@@ -97,10 +116,10 @@ nav a:hover {
 .hero h1 {
     font-family: Impact, 'Arial Black', sans-serif;
     font-stretch: condensed;
-    font-size: 18.2vw;
-    line-height: .84;
+    font-size: 16.8vw;
+    line-height: .88;
     letter-spacing: -.04em;
-    margin: 40px 0 0;
+    margin: 48px 0 0;
     position: relative;
     z-index: 1;
     transform: rotate(-3deg);
@@ -131,19 +150,20 @@ nav a:hover {
 .herocopy {
     position: relative;
     z-index: 3;
-    margin-top: 42px;
-    width: 300px;
+    margin-top: 36px;
+    width: 320px;
 }
 
 .herocopy p {
     font-weight: 900;
-    font-size: 21px;
+    font-size: 24px;
+    line-height: 1.3;
     margin-bottom: 12px;
 }
 
 .herocopy > span {
-    font-size: 14px;
-    line-height: 1.8;
+    font-size: 16px;
+    line-height: 1.55;
 }
 
 .roundlink {
@@ -180,12 +200,20 @@ nav a:hover {
 
 .scroll {
     position: absolute;
-    bottom: 28px;
-    left: 4%;
-    font-size: 10px;
-    letter-spacing: 2px;
-    font-weight: bold;
+    bottom: 32px;
+    left: 6%;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 18px;
+    border: 1px solid #b3758a;
+    border-radius: 999px;
+    font-size: 12px;
+    letter-spacing: .1em;
+    font-weight: 800;
 }
+
+.scroll:hover, .scroll:focus { background: #f9dae5; }
 
 .ticker {
     background: #f41470;
@@ -220,65 +248,79 @@ nav a:hover {
 .next {
     background: #52142b;
     color: #fff4df;
-    padding: 90px 6% 100px;
+    padding: 80px 6% 88px;
 }
 
 .next > span {
-    font-size: 10px;
-    letter-spacing: 2px;
+    color: #ffc4d6;
+    font-size: 12px;
+    letter-spacing: .12em;
+    font-weight: 800;
 }
 
 .next h2 {
-    font-size: 7vw;
-    line-height: 1.05;
-    letter-spacing: -4px;
-    margin: 30px 0 55px;
+    font-size: 64px;
+    line-height: 1.1;
+    letter-spacing: -.055em;
+    margin: 20px 0 36px;
 }
 
 .nextlinks {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 6%;
+    gap: 20px;
 }
 
 .nextlinks a {
-    border-top: 1px solid rgba(255, 244, 223, 0.376);
-    padding: 22px 0;
-    font-size: 30px;
-    transition: color .2s;
+    display: block;
+    position: relative;
+    min-height: 132px;
+    padding: 24px 54px 24px 24px;
+    border: 1px solid #a85c76;
+    border-radius: 24px;
+    background: #68213c;
+    font-size: 24px;
+    line-height: 1.3;
+    font-weight: 800;
+    transition: background .2s;
 }
 
-.nextlinks a:hover {
-    color: #ff7daf;
-}
+.nextlinks a:hover, .nextlinks a:focus { background: #83304e; }
+.nextlinks a:focus { outline-color: #ffc4d6; }
 
 .nextlinks small {
     display: block;
-    font-size: 10px;
-    letter-spacing: 2px;
-    margin-bottom: 25px;
+    color: #ffd0dd;
+    font-size: 12px;
+    letter-spacing: .09em;
+    margin-bottom: 14px;
 }
 
 .nextlinks b {
-    float: right;
+    position: absolute;
+    right: 24px;
+    bottom: 27px;
+    font-size: 24px;
 }
 
 footer {
-    padding: 40px 5%;
+    padding: 36px 6%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    color: #f41470;
+    gap: 24px;
+    background: #fff8ee;
+    border-top: 1px solid #ecd4d0;
+    color: #741740;
 }
 
 footer p {
-    font-size: 12px;
-    line-height: 1.8;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.55;
 }
 
-footer > span {
-    font-size: 10px;
-}
+footer > span { font-size: 12px; }
 
 @keyframes bob {
     0%, 100% {
@@ -295,112 +337,78 @@ footer > span {
     }
 }
 
-@media (min-width: 1594px) {
-    .hero h1 { font-size: 290px; }
-}
-
-@media (min-width: 1372px) {
-    .next h2 { font-size: 96px; }
-}
-
-@media (max-width: 685px) {
-    .next h2 { font-size: 48px; }
-}
-
-@media (min-width: 1600px) {
-    .herocopy {
-        margin-top: 70px;
-    }
+@media (min-width: 1530px) {
+    .hero h1 { font-size: 257px; }
 }
 
 @media (max-width: 800px) {
     header {
-        height: 80px;
+        height: 64px;
+        gap: 8px;
+        padding: 0 6%;
     }
-    .logo {
-        font-size: 45px;
-    }
-    .logo span {
-        font-size: 12px;
-    }
-    nav {
-        gap: 15px;
-        font-size: 11px;
-    }
-    .stamp {
-        display: none;
-    }
+    .logo { font-size: 39px; }
+    .logo span { margin-left: 7px; font-size: 12px; }
+    header nav { gap: 2px; font-size: 13px; }
+    header nav a { padding: 0 9px; }
+    .stamp { display: none; }
     .hero {
         height: auto;
-        min-height: 1050px;
-        padding-top: 110px;
+        min-height: 0;
+        max-height: none;
+        padding: 92px 6% 32px;
     }
-    .eyebrow {
-        font-size: 8px;
-    }
-    .eyebrow span:last-child {
-        display: none;
-    }
+    .eyebrow { font-size: 9px; }
+    .eyebrow span:last-child { display: none; }
     .hero h1 {
-        font-size: 23vw;
-        margin-top: 30px;
+        font-size: 22vw;
+        margin-top: 28px;
+    }
+    .hero .heroarrive {
+        position: relative;
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+        margin: -15vw auto 0;
+        padding: 0 7%;
     }
     .heroart {
-        width: 78%;
-        top: 280px;
-        right: 7%;
+        position: relative;
+        width: 100%;
+        max-width: 518px;
+        top: auto;
+        right: auto;
+        margin: 0 auto;
     }
-    .herocopy {
-        margin-top: 450px;
-        width: auto;
-    }
-    .herocopy p {
-        font-size: 19px;
-    }
-    .herocopy > span {
-        font-size: 13px;
-    }
+    .herocopy { margin: 16px 0 0; width: auto; }
+    .herocopy p { font-size: 20px; }
+    .herocopy > span { font-size: 15px; }
     .roundlink {
         position: absolute;
         right: 0;
         bottom: 0;
         width: 160px;
         padding: 12px 16px;
-        font-size: 11px;
+        font-size: 13px;
     }
-    .scroll {
-        font-size: 9px;
-    }
-    .ticker {
-        font-size: 21px;
-    }
-    .sectiontop {
-        font-size: 8px;
-    }
-    .next {
-        padding: 65px 6%;
-    }
-    .next h2 {
-        letter-spacing: -2px;
-    }
-    .nextlinks {
-        gap: 20px;
-    }
-    .nextlinks a {
-        font-size: 20px;
-    }
-    .nextlinks small {
-        font-size: 8px;
-        letter-spacing: 1px;
-    }
-    footer {
-        flex-wrap: wrap;
-        gap: 20px;
-    }
-    footer > span {
-        width: 100%;
-        font-size: 9px;
-    }
+    .sidetype { display: none; }
+    .scroll { position: static; margin-top: 24px; }
+    .ticker { font-size: 21px; }
+    .sectiontop { font-size: 10px; }
+    .next { padding: 56px 6%; }
+    .next h2 { font-size: 42px; margin-bottom: 28px; }
+    .nextlinks { gap: 12px; }
+    .nextlinks a { min-height: 112px; font-size: 19px; padding: 16px 32px 16px 16px; border-radius: 18px; }
+    .nextlinks small { font-size: 10px; margin-bottom: 10px; }
+    .nextlinks b { right: 14px; bottom: 18px; font-size: 18px; }
+    footer { flex-wrap: wrap; gap: 16px; }
+    footer > span { width: 100%; }
+}
+@media (max-width: 380px) {
+    header { padding: 0 4%; }
+    header nav a { padding: 0 7px; }
+    .nextlinks { grid-template-columns: 1fr; }
 }
 
 .story { position: relative; background: #fff4df; }
@@ -936,11 +944,11 @@ footer > span {
 .storycopy small { font-size: 10px; letter-spacing: 2px; }
 
 .storycopy h2 {
-    font-size: 4.5vw; letter-spacing: -3px; line-height: 1.1;
+    font-size: 56px; letter-spacing: -.055em; line-height: 1.12;
     margin: 12px 0 16px;
 }
 
-.storycopy p { margin: 0; font-size: 13px; line-height: 1.7; }
+.storycopy p { margin: 0; font-size: 16px; line-height: 1.55; }
 
 .storyprogress {
     position: absolute; bottom: 30px; left: 5%; right: 5%;
@@ -949,13 +957,10 @@ footer > span {
     font-size: 10px; letter-spacing: 1px; font-weight: 900; color: #f41470;
 }
 
-@media (min-width: 1556px) {
-    .storycopy h2 { font-size: 70px; }
-}
-
 @media (max-width: 800px) {
     .storycopy { padding: 32px 6% 20px; }
-    .storycopy h2 { font-size: 37px; letter-spacing: -2px; }
+    .storycopy h2 { font-size: 36px; }
+    .storycopy p { font-size: 15px; }
     .storyprogress { font-size: 8px; letter-spacing: 0; }
 }
 
@@ -966,21 +971,7 @@ footer > span {
     color: #52142b;
 }
 
-.truckpage header {
-    position: relative;
-    height: 64px;
-    padding: 0 5%;
-    border-bottom: 1px solid rgba(82, 20, 43, 0.208);
-}
-
-.truckpage header .logo {
-    font-size: 43px;
-    letter-spacing: -4px;
-}
-
-.truckpage header [aria-current] {
-    color: #ad0945;
-}
+.truckpage header { position: relative; }
 
 .truck {
     width: 90%;
@@ -1005,57 +996,40 @@ footer > span {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    margin-bottom: 14px;
+    gap: 12px;
+    margin-bottom: 20px;
 }
 
 .gametitle h1 {
     margin: 0;
-    font: 900 50px/.87 Impact, 'Arial Black', sans-serif;
+    font: 900 65px/.94 Impact, 'Arial Black', sans-serif;
     letter-spacing: -.034em;
-}
-
-@media (min-width: 782px) {
-    .gametitle h1 {
-        font: 900 6.4vw/.87 Impact, 'Arial Black', sans-serif;
-    }
-}
-
-@media (min-width: 1360px) {
-    .gametitle h1 {
-        font: 900 87px/.87 Impact, 'Arial Black', sans-serif;
-    }
 }
 
 .gametitle h1 em {
     font-style: normal;
-    color: #f41470;
+    color: #cf1559;
 }
 
 .gametitle p {
-    margin: 0 0 1px;
+    margin: 0;
     text-align: right;
-    font: 600 11px/1.55 Arial, 'Apple SD Gothic Neo', sans-serif;
+    font: 600 14px/1.45 Arial, 'Apple SD Gothic Neo', sans-serif;
 }
 
-@media (min-width: 917px) {
-    .gametitle p {
-        font: 600 1.2vw/1.55 Arial, 'Apple SD Gothic Neo', sans-serif;
-    }
-}
-
-@media (min-width: 1250px) {
-    .gametitle p {
-        font: 600 15px/1.55 Arial, 'Apple SD Gothic Neo', sans-serif;
-    }
+@media (max-width: 800px) {
+    .gametitle { margin-bottom: 16px; }
+    .gametitle h1 { font-size: 10vw; }
+    .gametitle p { font-size: 13px; }
 }
 
 .truckgame {
     position: relative;
     margin: 0;
     border: 2px solid #52142b;
-    border-radius: 10px;
+    border-radius: 20px;
     overflow: hidden;
-    box-shadow: 4px 5px 0 #52142b;
+    box-shadow: 0 6px 20px rgba(82, 20, 43, .12);
 }
 
 .kitchen {
@@ -1512,42 +1486,6 @@ footer > span {
 @media (min-width: 1270px) {
     .nextorder {
         font-size: 16px;
-    }
-}
-
-@media (max-width: 650px) {
-    .truckpage header {
-        height: 59px;
-    }
-
-    .truckpage header nav a + a {
-        margin-left: 14px;
-    }
-
-    .gametitle {
-        margin-bottom: 13px;
-    }
-
-    .gametitle h1 {
-        font-size: 42px;
-    }
-}
-
-@media (max-width: 650px) and (min-width: 408px) {
-    .gametitle h1 {
-        font-size: 10.3vw;
-    }
-}
-
-@media (max-width: 650px) and (min-width: 602px) {
-    .gametitle h1 {
-        font-size: 62px;
-    }
-}
-
-@media (max-width: 650px) {
-    .gametitle p {
-        font-size: 10px;
     }
 }
 
@@ -3807,13 +3745,13 @@ footer > span {
 
 .heroarrive {
     position: absolute;
+    z-index: 2;
     top: 0;
     right: 0;
     bottom: 0;
     left: 0;
     pointer-events: none;
 }
-.heroart .heropackage { transform: rotate(11deg); }
 @media (prefers-reduced-motion: no-preference) {
     .heroarrive { animation: productenters 1.12s cubic-bezier(.2, .7, .23, 1) both; }
     .hero h1 { animation: titleenters .72s .08s ease-out both; }
@@ -3840,53 +3778,55 @@ footer > span {
 }
 .flavorlead {
     display: grid;
-    grid-template-columns: 42% 58%;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
     align-items: center;
-    padding: 124px 5% 6%;
-    max-width: 1780px;
+    gap: 40px;
+    padding: 124px 6% 72px;
+    max-width: 1600px;
     margin: auto;
 }
+
 .productcopy { position: relative; z-index: 1; }
 .productname {
-    padding-top: 13px;
-    border-top: 1px solid currentColor;
-    width: 92%;
-    font-size: 11px;
+    margin: 0 0 20px;
+    font-size: 12px;
     font-weight: 800;
-    letter-spacing: .13em;
+    letter-spacing: .12em;
 }
+
 .productcopy h1 {
-    margin: 27px 0 23px;
+    margin: 0 0 24px;
     font-family: Impact, 'Arial Black', sans-serif;
-    font-size: 10.3vw;
-    line-height: .82;
+    font-size: 9.2vw;
+    line-height: .89;
     letter-spacing: -.045em;
 }
-.productcopy h1 span { color: #cf1559; }
-.productcopy p:not(.productname) { line-height: 1.65; max-width: 28em; }
-.productcopy .productsubtitle { font-size: 23px; font-weight: 800; margin-bottom: 7px; }
+
+.productcopy h1 span { color: #b81952; }
+.productcopy p:not(.productname) { line-height: 1.55; max-width: 32em; font-size: 16px; margin: 0 0 12px; }
+.productcopy p.productsubtitle { font-size: 24px; font-weight: 800; }
 .productcopy .roundlink, .processcopy .roundlink {
     position: static;
     width: auto;
+    min-height: 48px;
     display: inline-flex;
-    margin-top: 18px;
-    padding: 14px 19px;
-    font-size: 13px;
+    margin-top: 12px;
+    padding: 0 22px;
+    font-size: 14px;
+    font-weight: 700;
 }
 .productfigure {
-    position: relative;
     margin: 0;
-    background: radial-gradient(ellipse at 50% 47%, #f45f91 0%, #e31e64 55%, #c6074c 100%);
-    border-radius: 48% 48% 12px 12px;
+    background: #f6cbda;
+    border-radius: 32px;
 }
 .productfigure img, .tastefigure img {
     display: block;
     width: 100%;
     height: auto;
-    filter: drop-shadow(8px 14px 17px rgba(82, 20, 43, .22));
 }
-@media (min-width: 1560px) {
-    .productcopy h1 { font-size: 160px; }
+@media (min-width: 1410px) {
+    .productcopy h1 { font-size: 130px; }
 }
 
 .process {
@@ -3895,16 +3835,16 @@ footer > span {
 }
 .processhead {
     max-width: 1540px;
-    padding: 8% 6% 28px;
+    padding: 72px 6% 32px;
     margin: auto;
 }
 .processhead h2, .flavornotes h2 {
     margin: 0;
-    font-size: 46px;
-    line-height: 1.1;
+    font-size: 42px;
+    line-height: 1.14;
     letter-spacing: -.055em;
 }
-.processhead p { margin: 18px 0 0; line-height: 1.55; }
+.processhead p { margin: 12px 0 0; font-size: 16px; line-height: 1.55; }
 .processnav {
     position: sticky;
     top: 0;
@@ -3916,7 +3856,8 @@ footer > span {
     padding: 10px 6%;
     background: #eeafc8;
     font-size: 14px;
-    letter-spacing: -.025em;
+    font-weight: 700;
+    letter-spacing: -.02em;
 }
 .processnav a {
     display: flex;
@@ -3925,7 +3866,7 @@ footer > span {
     gap: 7px;
     min-height: 44px;
     padding: 7px 10px;
-    border-radius: 5px;
+    border-radius: 999px;
 }
 .processnav a span {
     min-width: 2.05em;
@@ -3968,8 +3909,8 @@ footer > span {
 }
 .processcopy h3 {
     margin: 11px 0;
-    font-size: 3.2vw;
-    letter-spacing: -.055em;
+    font-size: 36px;
+    letter-spacing: -.05em;
     line-height: 1.08;
     word-break: keep-all;
 }
@@ -4233,46 +4174,58 @@ footer > span {
 .cookstrip5 .cookstill::before { background-position: 71.428571% center; }
 .cookstrip6 .cookstill::before { background-position: 85.714286% center; }
 .cookstrip7 .cookstill::before { background-position: 100.000000% center; }
-.cookreel0 .cookstill::before { background-image: url("img/process/cook0.webp?v=21"); }
-.cookreel1 .cookstill::before { background-image: url("img/process/cook1.webp?v=21"); }
-.cookreel2 .cookstill::before { background-image: url("img/process/cook2.webp?v=21"); }
-.cookreel3 .cookstill::before { background-image: url("img/process/cook3.webp?v=21"); }
-.cookreel4 .cookstill::before { background-image: url("img/process/cook4.webp?v=21"); }
-.cookreel5 .cookstill::before { background-image: url("img/process/cook5.webp?v=21"); }
-.cookreel6 .cookstill::before { background-image: url("img/process/cook6.webp?v=21"); }
+.cookreel0 .cookstill::before { background-image: url("img/process/cook0.webp?v=23"); }
+.cookreel1 .cookstill::before { background-image: url("img/process/cook1.webp?v=23"); }
+.cookreel2 .cookstill::before { background-image: url("img/process/cook2.webp?v=23"); }
+.cookreel3 .cookstill::before { background-image: url("img/process/cook3.webp?v=23"); }
+.cookreel4 .cookstill::before { background-image: url("img/process/cook4.webp?v=23"); }
+.cookreel5 .cookstill::before { background-image: url("img/process/cook5.webp?v=23"); }
+.cookreel6 .cookstill::before { background-image: url("img/process/cook6.webp?v=23"); }
 
 .flavortaste {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 8%;
+    gap: 40px;
     max-width: 1540px;
-    padding: 8% 6%;
+    padding: 72px 6%;
     margin: auto;
 }
 .tastefigure {
     margin: 0;
-    background: #ffcad3;
-    border-radius: 50% 50% 9px 9px;
+    background: #f8d6df;
+    border-radius: 32px;
 }
 .tastefigure img { max-height: 72vh; object-fit: contain; }
-.flavornotes h2 { margin-bottom: 32px; }
-.flavornotes details { border-top: 1px solid #b27382; padding: 16px 0; }
-.flavornotes details:last-child { border-bottom: 1px solid #b27382; }
-.flavornotes summary { cursor: pointer; font-weight: 800; }
-.flavornotes p { margin-bottom: 0; line-height: 1.6; }
+.flavornotes h2 { margin-bottom: 24px; }
+.flavornotes details {
+    margin: 10px 0 0;
+    border: 1px solid #dfc2c5;
+    border-radius: 16px;
+    background: #fff8ee;
+}
+.flavornotes details[open] { background: #fae3e9; }
+.flavornotes summary {
+    cursor: pointer;
+    padding: 15px 16px;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.5;
+    border-radius: 16px;
+}
+.flavornotes p { margin: 0; padding: 0 16px 16px; font-size: 15px; line-height: 1.55; }
 
 @media (max-width: 800px) {
-    .flavorlead { grid-template-columns: 1fr; padding: 103px 6% 45px; }
-    .productcopy h1 { font-size: 19vw; margin: 22px 0 14px; }
-    .productcopy .productsubtitle { font-size: 20px; }
-    .productfigure { margin-top: 25px; }
-    .processhead { padding-top: 55px; }
-    .processhead h2, .flavornotes h2 { font-size: 33px; }
+    .flavorlead { grid-template-columns: 1fr; gap: 24px; padding: 96px 6% 48px; }
+    .productcopy h1 { font-size: 19vw; margin-bottom: 16px; }
+    .productcopy p.productsubtitle { font-size: 21px; }
+    .productfigure, .tastefigure { border-radius: 24px; }
+    .processhead { padding-top: 48px; }
+    .processhead h2, .flavornotes h2 { font-size: 34px; }
     .processnav { padding: 6px 4%; gap: 3px; font-size: 12px; }
-    .processnav a { padding: 4px 2px; gap: 4px; justify-content: center; white-space: nowrap; }
+    .processnav a { padding: 4px 2px; gap: 4px; white-space: nowrap; }
     .processnav a span { min-width: 1.7em; padding: 2px; }
-    .flavortaste { grid-template-columns: 1fr; gap: 26px; padding: 42px 6% 54px; }
+    .flavortaste { grid-template-columns: 1fr; gap: 24px; padding: 48px 6%; }
 }
 
 .mixfeedback .mixwin::before, .stagegrade .slotzero::before { content: "✓ "; }
