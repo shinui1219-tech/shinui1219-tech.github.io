@@ -64,7 +64,7 @@ header nav {
     font-weight: 700;
 }
 
-header nav a, .stamp {
+header nav a {
     display: inline-flex;
     min-height: 48px;
     padding: 0 18px;
@@ -79,17 +79,8 @@ header nav a:hover, header nav a:focus, header nav [aria-current="page"] {
     color: #6c1237;
 }
 
-.stamp {
-    min-height: 44px;
-    border: 1px solid #b3758a;
-    font-size: 14px;
-    font-weight: 700;
-}
-
-.stamp:hover, .stamp:focus { background: #f9dae5; }
-
 header a:focus, .roundlink:focus, .nextlinks a:focus, .scroll:focus,
-.processnav a:focus, .flavornotes summary:focus {
+.processnav a:focus {
     outline: 2px solid #96204d;
     outline-offset: 3px;
 }
@@ -138,7 +129,6 @@ header a:focus, .roundlink:focus, .nextlinks a:focus, .scroll:focus,
     top: 16%;
     right: 7%;
     filter: drop-shadow(20px 35px 18px rgba(102, 18, 43, 0.145));
-    animation: bob 5s ease-in-out infinite;
 }
 
 .heroart img {
@@ -351,7 +341,6 @@ footer > span { font-size: 12px; }
     .logo span { margin-left: 7px; font-size: 12px; }
     header nav { gap: 2px; font-size: 13px; }
     header nav a { padding: 0 9px; }
-    .stamp { display: none; }
     .hero {
         height: auto;
         min-height: 0;
@@ -889,21 +878,21 @@ footer > span { font-size: 12px; }
 .cell6 .filmstill::before { background-position: 85.714286% center; }
 .cell7 .filmstill::before { background-position: 100% center; }
 
-.group0 .filmstill::before { background-image: url("img/story/roll0.webp?v=2"); border-width: 0 10.526316vh 0 0; }
+.group0 .filmstill::before { background-image: url("img/story/roll0.webp?v=24"); border-width: 0 10.526316vh 0 0; }
 .pose0 .filmstill::before { clip-path: polygon(0 1.8%, 45% 0, 100% 0, 100% 100%, 0 100%); }
-.group1 .filmstill::before { background-image: url("img/story/roll1.webp?v=2"); border-width: 0 10.263158vh 0 27.368421vh; }
-.group2 .filmstill::before { background-image: url("img/story/roll2.webp?v=2"); border-width: 0 10.263158vh 0 26.842105vh; }
-.group3 .filmstill::before { background-image: url("img/story/roll3.webp?v=2"); border-width: 0 10.789474vh 0 27.368421vh; }
-.group4 .filmstill::before { background-image: url("img/story/roll4.webp?v=2"); border-width: 0 10.526316vh 0 27.368421vh; }
-.group5 .filmstill::before { background-image: url("img/story/roll5.webp?v=4"); border-width: 0 10.263158vh 0 23.684211vh; }
-.group6 .filmstill::before { background-image: url("img/story/roll6.webp?v=4"); border-width: 0 17.368421vh 20.789474vh 24.736842vh; }
-.group7 .filmstill::before { background-image: url("img/story/roll7.webp?v=4"); border-width: 4.210526vh 21.578947vh 18.947368vh 25.789474vh; }
-.group8 .filmstill::before { background-image: url("img/story/roll8.webp?v=4"); border-width: 4.736842vh 20.526316vh 8.684211vh 25.789474vh; }
-.group9 .filmstill::before { background-image: url("img/story/roll9.webp?v=4"); border-width: 12.105263vh 14.736842vh 7.631579vh 6.842105vh; }
-.group10 .filmstill::before { background-image: url("img/story/roll10.webp?v=4"); border-width: 15.263158vh 17.105263vh 7.894737vh 6.315789vh; }
-.group11 .filmstill::before { background-image: url("img/story/roll11.webp?v=4"); border-width: 15.263158vh 19.473684vh 10.526316vh 5.789474vh; }
-.group12 .filmstill::before { background-image: url("img/story/roll12.webp?v=4"); border-width: 15.263158vh 20.263158vh 11.052632vh 6.052632vh; }
-.group13 .filmstill::before { background-image: url("img/story/roll13.webp?v=4"); border-width: 15.263158vh 20.263158vh 11.052632vh 5.789474vh; }
+.group1 .filmstill::before { background-image: url("img/story/roll1.webp?v=24"); border-width: 0 10.263158vh 0 27.368421vh; }
+.group2 .filmstill::before { background-image: url("img/story/roll2.webp?v=24"); border-width: 0 10.263158vh 0 26.842105vh; }
+.group3 .filmstill::before { background-image: url("img/story/roll3.webp?v=24"); border-width: 0 10.789474vh 0 27.368421vh; }
+.group4 .filmstill::before { background-image: url("img/story/roll4.webp?v=24"); border-width: 0 10.526316vh 0 27.368421vh; }
+.group5 .filmstill::before { background-image: url("img/story/roll5.webp?v=24"); border-width: 0 10.263158vh 0 23.684211vh; }
+.group6 .filmstill::before { background-image: url("img/story/roll6.webp?v=24"); border-width: 0 17.368421vh 20.789474vh 24.736842vh; }
+.group7 .filmstill::before { background-image: url("img/story/roll7.webp?v=24"); border-width: 4.210526vh 21.578947vh 18.947368vh 25.789474vh; }
+.group8 .filmstill::before { background-image: url("img/story/roll8.webp?v=24"); border-width: 4.736842vh 20.526316vh 8.684211vh 25.789474vh; }
+.group9 .filmstill::before { background-image: url("img/story/roll9.webp?v=24"); border-width: 12.105263vh 14.736842vh 7.631579vh 6.842105vh; }
+.group10 .filmstill::before { background-image: url("img/story/roll10.webp?v=24"); border-width: 15.263158vh 17.105263vh 7.894737vh 6.315789vh; }
+.group11 .filmstill::before { background-image: url("img/story/roll11.webp?v=24"); border-width: 15.263158vh 19.473684vh 10.526316vh 5.789474vh; }
+.group12 .filmstill::before { background-image: url("img/story/roll12.webp?v=24"); border-width: 15.263158vh 20.263158vh 11.052632vh 6.052632vh; }
+.group13 .filmstill::before { background-image: url("img/story/roll13.webp?v=24"); border-width: 15.263158vh 20.263158vh 11.052632vh 5.789474vh; }
 .group14 .filmstill::before {
     background-image: url("img/topshrimpfive.webp?v=4");
     background-size: 75.24% 75.24%;
@@ -918,20 +907,20 @@ footer > span { font-size: 12px; }
         width: 100vw;
         height: 100vw;
     }
-    .group0 .filmstill::before { background-image: url("img/story/pocket0.webp?v=2"); border-width: 0 10vw 0 0; }
-    .group1 .filmstill::before { background-image: url("img/story/pocket1.webp?v=2"); border-width: 0 10vw 0 26.818182vw; }
-    .group2 .filmstill::before { background-image: url("img/story/pocket2.webp?v=2"); border-width: 0 10vw 0 26.363636vw; }
-    .group3 .filmstill::before { background-image: url("img/story/pocket3.webp?v=2"); border-width: 0 10vw 0 26.363636vw; }
-    .group4 .filmstill::before { background-image: url("img/story/pocket4.webp?v=2"); border-width: 0 10vw 0 26.363636vw; }
-    .group5 .filmstill::before { background-image: url("img/story/pocket5.webp?v=4"); border-width: 0 10vw 0 23.181818vw; }
-    .group6 .filmstill::before { background-image: url("img/story/pocket6.webp?v=4"); border-width: 0 17.272727vw 20vw 24.090909vw; }
-    .group7 .filmstill::before { background-image: url("img/story/pocket7.webp?v=4"); border-width: 3.636364vw 20.909091vw 18.636364vw 25.454545vw; }
-    .group8 .filmstill::before { background-image: url("img/story/pocket8.webp?v=4"); border-width: 4.090909vw 20vw 8.181818vw 25.454545vw; }
-    .group9 .filmstill::before { background-image: url("img/story/pocket9.webp?v=4"); border-width: 11.363636vw 13.636364vw 6.363636vw 6.363636vw; }
-    .group10 .filmstill::before { background-image: url("img/story/pocket10.webp?v=4"); border-width: 14.545455vw 16.363636vw 7.727273vw 5.454545vw; }
-    .group11 .filmstill::before { background-image: url("img/story/pocket11.webp?v=4"); border-width: 14.545455vw 19.090909vw 10vw 5.454545vw; }
-    .group12 .filmstill::before { background-image: url("img/story/pocket12.webp?v=4"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
-    .group13 .filmstill::before { background-image: url("img/story/pocket13.webp?v=4"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
+    .group0 .filmstill::before { background-image: url("img/story/pocket0.webp?v=24"); border-width: 0 10vw 0 0; }
+    .group1 .filmstill::before { background-image: url("img/story/pocket1.webp?v=24"); border-width: 0 10vw 0 26.818182vw; }
+    .group2 .filmstill::before { background-image: url("img/story/pocket2.webp?v=24"); border-width: 0 10vw 0 26.363636vw; }
+    .group3 .filmstill::before { background-image: url("img/story/pocket3.webp?v=24"); border-width: 0 10vw 0 26.363636vw; }
+    .group4 .filmstill::before { background-image: url("img/story/pocket4.webp?v=24"); border-width: 0 10vw 0 26.363636vw; }
+    .group5 .filmstill::before { background-image: url("img/story/pocket5.webp?v=24"); border-width: 0 10vw 0 23.181818vw; }
+    .group6 .filmstill::before { background-image: url("img/story/pocket6.webp?v=24"); border-width: 0 17.272727vw 20vw 24.090909vw; }
+    .group7 .filmstill::before { background-image: url("img/story/pocket7.webp?v=24"); border-width: 3.636364vw 20.909091vw 18.636364vw 25.454545vw; }
+    .group8 .filmstill::before { background-image: url("img/story/pocket8.webp?v=24"); border-width: 4.090909vw 20vw 8.181818vw 25.454545vw; }
+    .group9 .filmstill::before { background-image: url("img/story/pocket9.webp?v=24"); border-width: 11.363636vw 13.636364vw 6.363636vw 6.363636vw; }
+    .group10 .filmstill::before { background-image: url("img/story/pocket10.webp?v=24"); border-width: 14.545455vw 16.363636vw 7.727273vw 5.454545vw; }
+    .group11 .filmstill::before { background-image: url("img/story/pocket11.webp?v=24"); border-width: 14.545455vw 19.090909vw 10vw 5.454545vw; }
+    .group12 .filmstill::before { background-image: url("img/story/pocket12.webp?v=24"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
+    .group13 .filmstill::before { background-image: url("img/story/pocket13.webp?v=24"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
     .group14 .filmstill::before { background-image: url("img/topshrimpfive720.webp?v=4"); }
 }
 
@@ -3756,7 +3745,6 @@ footer > span { font-size: 12px; }
     .heroarrive { animation: productenters 1.12s cubic-bezier(.2, .7, .23, 1) both; }
     .hero h1 { animation: titleenters .72s .08s ease-out both; }
     .herocopy { animation: copyenters .62s .25s ease-out both; }
-    .heroart { animation: productrest 6s 1.05s ease-in-out infinite; }
 }
 @keyframes productenters {
     from { opacity: 0; transform: translate(8%, 6%) rotate(7deg) scale(.88); }
@@ -3770,11 +3758,6 @@ footer > span { font-size: 12px; }
 @keyframes copyenters {
     from { opacity: 0; transform: translateY(13px); }
     to { opacity: 1; transform: none; }
-}
-@keyframes productrest {
-    0%, 100% { transform: translate(0, 0) rotate(0); }
-    39% { transform: translate(-7px, -18px) rotate(-2deg); }
-    71% { transform: translate(7px, -5px) rotate(1.6deg); }
 }
 .flavorlead {
     display: grid;
@@ -4191,35 +4174,39 @@ footer > span { font-size: 12px; }
     padding: 72px 6%;
     margin: auto;
 }
-.tastefigure {
-    margin: 0;
-    background: #f8d6df;
-    border-radius: 32px;
-}
+.tastefigure { margin: 0; }
 .tastefigure img { max-height: 72vh; object-fit: contain; }
+
+@media (prefers-reduced-motion: no-preference) {
+    .tastefigure img { animation: bob 5.6s ease-in-out infinite; }
+}
 .flavornotes h2 { margin-bottom: 24px; }
-.flavornotes details {
-    margin: 10px 0 0;
+.flavorcards {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.flavorcards li {
+    padding: 15px 16px 16px;
     border: 1px solid #dfc2c5;
     border-radius: 16px;
-    background: #fff8ee;
+    background: #fae3e9;
 }
-.flavornotes details[open] { background: #fae3e9; }
-.flavornotes summary {
-    cursor: pointer;
-    padding: 15px 16px;
+.flavorcards h3 {
+    margin: 0 0 14px;
     font-size: 16px;
     font-weight: 800;
     line-height: 1.5;
-    border-radius: 16px;
 }
-.flavornotes p { margin: 0; padding: 0 16px 16px; font-size: 15px; line-height: 1.55; }
+.flavorcards p { margin: 0; font-size: 15px; line-height: 1.55; }
 
 @media (max-width: 800px) {
     .flavorlead { grid-template-columns: 1fr; gap: 24px; padding: 96px 6% 48px; }
     .productcopy h1 { font-size: 19vw; margin-bottom: 16px; }
     .productcopy p.productsubtitle { font-size: 21px; }
-    .productfigure, .tastefigure { border-radius: 24px; }
+    .productfigure { border-radius: 24px; }
     .processhead { padding-top: 48px; }
     .processhead h2, .flavornotes h2 { font-size: 34px; }
     .processnav { padding: 6px 4%; gap: 3px; font-size: 12px; }
