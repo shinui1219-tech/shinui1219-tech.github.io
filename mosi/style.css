@@ -1162,7 +1162,7 @@ footer > span { font-size: 12px; }
     position: relative;
     height: 9px;
     border-radius: inherit;
-    background: linear-gradient(to right, #e5c9aa 0%, #e5c9aa 38%, #f39684 38%, #f39684 53%, #bc1851 53%, #bc1851 76%, #f39684 76%, #f39684 88%, #885651 88%, #885651 100%);
+    background: linear-gradient(to right, #e5c9aa 0%, #e5c9aa 38%, #f39684 38%, #f39684 55%, #bc1851 55%, #bc1851 75%, #f39684 75%, #f39684 88%, #885651 88%, #885651 100%);
 }
 
 @media (min-width: 741px) {
@@ -1180,7 +1180,7 @@ footer > span { font-size: 12px; }
 .metertrack::after {
     content: '✓';
     position: absolute;
-    left: 64.5%;
+    left: 65%;
     top: 50%;
     color: white;
     font: 900 10px/1 sans-serif;
@@ -2269,11 +2269,11 @@ footer > span { font-size: 12px; }
 }
 
 .ticket:checked ~ #rawstage:checked ~ .kitchen .cookclock i {
-    animation: metertravel 5.4s linear both !important;
+    animation: metertravel 4.2s linear both !important;
 }
 
 .ticket:checked ~ #rawstage:checked ~ .kitchen .panpasta {
-    animation: noodlecolor 5.4s linear both !important;
+    animation: noodlecolor 4.2s linear both !important;
 }
 
 .ticket:checked ~ #rawstage:checked ~ .kitchen .potbubbles {
@@ -2857,7 +2857,12 @@ footer > span { font-size: 12px; }
     text-align: center;
 }
 .mixrelease:active { cursor: grabbing; }
-.mixrelease:active .mixcue, #mix:active:not(:checked) ~ .mixrelease .mixcue { transform: scale(.90); }
+.mixrelease:active .mixcue,
+#mix:active:not(:checked) ~ .mixrelease .mixcue,
+.heatrelease:active .gripcue,
+#heatdone:active:not(:checked) ~ .heatrelease .gripcue {
+    visibility: hidden;
+}
 .stirtool {
     position: absolute;
     top: 0;
@@ -2913,20 +2918,19 @@ footer > span { font-size: 12px; }
 #combine:checked ~ .kitchen .squeezebottle { display: none; }
 #combine:checked ~ #sauce:not(:checked) ~ .kitchen .saucewords,
 #combine:checked ~ #sauce:not(:checked) ~ .kitchen .sauceaction,
-#combine:checked ~ #sauce:not(:checked) ~ .kitchen .saucemeter,
-.saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .stirwords,
-.saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .stirtool,
-.saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .mixmeter,
+.sauceadded:checked ~ #mix:not(:checked) ~ .kitchen .stirwords,
+.sauceadded:checked ~ #mix:not(:checked) ~ .kitchen .stirtool,
+.sauceadded:checked ~ #mix:not(:checked) ~ .kitchen .mixmeter,
 .mixresult:checked ~ #toss:not(:checked) ~ .kitchen .chiliwords,
 .mixresult:checked ~ #toss:not(:checked) ~ .kitchen .chiliprep { display: block; }
 #serve:checked ~ .kitchen .chiliwords,
 #serve:checked ~ .kitchen .chiliprep { display: none !important; }
-.saucegrade:focus ~ .kitchen .sauceaction,
+.sauceadded:focus ~ .kitchen .sauceaction,
 #cutone:focus ~ .kitchen .firstcut,
 #cuttwo:focus ~ .kitchen .nextcut,
 #toss:focus ~ .kitchen .boardtip { outline: 3px dashed #983747; }
-.saucegrade:checked ~ .kitchen .sauceswirl { display: block; opacity: .94; }
-.saucegrade:checked ~ .kitchen .saucedpasta { display: block; opacity: .07; }
+.sauceadded:checked ~ .kitchen .sauceswirl { display: block; opacity: .94; }
+.sauceadded:checked ~ .kitchen .saucedpasta { display: block; opacity: .07; }
 .mixresult:checked ~ .kitchen .sauceswirl,
 .mixresult:checked ~ .kitchen .panpasta { opacity: 0; }
 .mixresult:checked ~ .kitchen .saucedpasta { opacity: 1; }
@@ -3084,9 +3088,9 @@ footer > span { font-size: 12px; }
     to { opacity: .94; }
 }
 @media (prefers-reduced-motion: no-preference) {
-    .saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .poursauce { display: block; animation: sauceangle .88s ease-in-out both; }
-    .saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .saucestream { animation: saucejet .88s linear both; }
-    .saucegrade:checked ~ #mix:not(:checked) ~ .kitchen .sauceswirl { animation: swirlarrival .40s .36s ease-out both; }
+    .sauceadded:checked ~ #mix:not(:checked) ~ .kitchen .poursauce { display: block; animation: sauceangle .88s ease-in-out both; }
+    .sauceadded:checked ~ #mix:not(:checked) ~ .kitchen .saucestream { animation: saucejet .88s linear both; }
+    .sauceadded:checked ~ #mix:not(:checked) ~ .kitchen .sauceswirl { animation: swirlarrival .40s .36s ease-out both; }
     #toss:checked ~ .kitchen .chiliflakes { animation: chiliarrival .72s ease-out both; }
     #mix:not(:checked) ~ .mixrelease:active ~ .kitchen .stirtool,
     #mixbegin:checked ~ #mix:not(:checked) ~ .kitchen .stirtool,
@@ -3305,7 +3309,7 @@ footer > span { font-size: 12px; }
     filter: brightness(1.07) drop-shadow(0 0 5px #fff2a4);
 }
 
-.saucemeter, .mixmeter {
+.mixmeter {
     display: none;
     position: absolute;
     z-index: 3;
@@ -3318,10 +3322,10 @@ footer > span { font-size: 12px; }
     border-radius: 12px;
     transform: translateX(-50%);
     pointer-events: none;
-    background: linear-gradient(to right, #fff4db 35%, #ffc64f 35%, #ffc64f 64%, #fff4db 64%);
+    background: linear-gradient(to right, #fff4db 40%, #ffc64f 40%, #ffc64f 60%, #fff4db 60%);
 }
 
-.saucemeter i, .mixmeter i {
+.mixmeter i {
     position: absolute;
     top: -2px;
     left: 0;
@@ -3329,10 +3333,6 @@ footer > span { font-size: 12px; }
     height: 12px;
     border-radius: 3px;
     background: #85234c;
-}
-.saucemeter i {
-    transform: translateX(-50%);
-    animation: metertravel 2.8s linear infinite !important;
 }
 
 .saucepick {
@@ -3423,8 +3423,8 @@ footer > span { font-size: 12px; }
     user-select: none;
 }
 .mixgrip .mixcue { pointer-events: none; }
-.saucegrade:checked ~ #mix:not(:checked) { visibility: visible; }
-.saucegrade:checked ~ #mix:not(:checked) ~ .mixrelease { display: block; }
+.sauceadded:checked ~ #mix:not(:checked) { visibility: visible; }
+.sauceadded:checked ~ #mix:not(:checked) ~ .mixrelease { display: block; }
 .mixgrip .touchcue, .heatgrip .touchcue, .windowwords .touchcue { display: none; }
 
 #mix:focus ~ .mixrelease .mixcue,
@@ -3433,21 +3433,17 @@ footer > span { font-size: 12px; }
     text-decoration: underline;
 }
 
-.mixmeter {
-    background: linear-gradient(to right, #fff4db 40%, #ffc64f 40%, #ffc64f 60%, #fff4db 60%);
-}
-
 .mixmeter i {
     transform: translateX(-50%);
     animation: mixtravel 1.6s linear infinite;
     animation-play-state: paused;
 }
 
-.saucegrade:checked ~ .kitchen .mixwin {
+.sauceadded:checked ~ .kitchen .mixwin {
     animation: mixgoldwindow 1.6s steps(1, end) infinite;
     animation-play-state: paused;
 }
-.saucegrade:checked ~ .kitchen .mixloss {
+.sauceadded:checked ~ .kitchen .mixloss {
     animation: mixplainwindow 1.6s steps(1, end) infinite;
     animation-play-state: paused;
 }
@@ -3518,10 +3514,11 @@ footer > span { font-size: 12px; }
 }
 
 @media (pointer: coarse) {
-    .saucegrade:checked ~ #mixbegin:not(:checked) { visibility: visible; }
-    .saucegrade:checked ~ #mixbegin:not(:checked) ~ #mix { visibility: hidden; }
-    .saucegrade:checked ~ #mixbegin:not(:checked) ~ #mix:not(:checked) ~ .mixstart { display: block; }
-    .saucegrade:checked ~ #mixbegin:not(:checked) ~ #mix:not(:checked) ~ .mixrelease { display: none; }
+    .sauceadded:checked ~ #mixbegin:not(:checked) { visibility: visible; }
+    .sauceadded:checked ~ #mixbegin:not(:checked) ~ #mix { visibility: hidden; }
+    .sauceadded:checked ~ #mixbegin:not(:checked) ~ #mix:not(:checked) ~ .mixstart { display: block; }
+    .sauceadded:checked ~ #mixbegin:not(:checked) ~ #mix:not(:checked) ~ .mixrelease { display: none; }
+    #heatmobile:checked ~ .heatrelease .gripcue i { display: none; }
     .mixgrip .mousecue, .heatgrip .mousecue, .windowwords .mousecue { display: none; }
     .mixgrip .touchcue, .heatgrip .touchcue, .windowwords .touchcue { display: block; }
 }
@@ -3556,8 +3553,9 @@ footer > span { font-size: 12px; }
     touch-action: none;
     user-select: none;
 }
-.skimmercontrol label, .saucepick, .grillitem .fliptarget { cursor: grab; }
-.skimmercontrol label:active, .saucepick:active, .grillitem .fliptarget:active { cursor: grabbing; }
+.saucepick { cursor: pointer; }
+.skimmercontrol label, .grillitem .fliptarget { cursor: grab; }
+.skimmercontrol label:active, .grillitem .fliptarget:active { cursor: grabbing; }
 
 #heatdone:checked ~ .kitchen .cookclock,
 #heatdone:checked ~ .kitchen .tosswords { display: none; }
@@ -3628,7 +3626,7 @@ footer > span { font-size: 12px; }
 .verdicttrack .scoreslot { right: auto; left: 0; }
 
 .ticket:checked ~ .kitchen .noodlescore {
-    animation: stovepoint 5.4s steps(1, end) both !important;
+    animation: stovepoint 4.2s steps(1, end) both !important;
 }
 #shrimp:checked ~ .kitchen .noodlescore {
     animation-play-state: paused !important;
@@ -3653,12 +3651,7 @@ footer > span { font-size: 12px; }
     animation-play-state: paused !important;
 }
 
-#combine:checked ~ .kitchen .saucescore {
-    animation: saucepoint 2.8s steps(1, end) infinite !important;
-}
-#sauce:checked ~ .kitchen .saucescore { animation-play-state: paused !important; }
-
-.saucegrade:checked ~ .kitchen .mixscore {
+.sauceadded:checked ~ .kitchen .mixscore {
     animation: mixingpoint 1.6s steps(1, end) infinite;
     animation-play-state: paused;
 }
@@ -3680,16 +3673,12 @@ footer > span { font-size: 12px; }
 }
 
 @keyframes stovepoint {
-    0%, 76%, 100% { height: 2em; }
-    53% { height: 0; }
+    0%, 75%, 100% { height: 2em; }
+    55% { height: 0; }
 }
 @keyframes grillpoint {
     from { height: 0; }
     to { height: 2em; }
-}
-@keyframes saucepoint {
-    0%, 64%, 100% { height: 2em; }
-    35% { height: 0; }
 }
 @keyframes mixingpoint {
     0%, 30%, 80%, 100% { height: 2em; }
@@ -3721,9 +3710,7 @@ footer > span { font-size: 12px; }
     background: #85234c;
     color: #fff4df;
 }
-.saucegrade.stagegrade { top: 41%; }
 #shrimp:checked ~ #combine:not(:checked) ~ .kitchen .noodlegrade,
-#sauce:checked ~ #mix:not(:checked) ~ .kitchen .saucegrade.stagegrade,
 #heatdone:checked ~ #serve:not(:checked) ~ .kitchen .heatgrade {
     animation: gradeflash 1s ease-out both;
 }

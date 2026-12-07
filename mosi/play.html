@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Wok Shift · MOSI 푸드트럭</title>
-        <link rel="stylesheet" href="style.css?v=26">
+        <link rel="stylesheet" href="style.css?v=27">
     </head>
     <body class="truckpage">
         <header>
@@ -36,7 +36,7 @@
                 <input id="garlic2" type="checkbox" aria-label="두 번째 마늘 뒤집기" class="statecontrol ingredient garliccount batch7">
                 <input id="garlic3" type="checkbox" aria-label="세 번째 마늘 뒤집기" class="statecontrol ingredient garliccount batch8">
                 <input id="combine" type="checkbox" class="statecontrol seasonstate finishstate" aria-label="건져 둔 면을 팬에 합치기">
-                <input id="sauce" type="checkbox" class="statecontrol seasonstate saucegrade" aria-label="타이밍에 맞춰 소스 붓기">
+                <input id="sauce" type="checkbox" class="statecontrol seasonstate sauceadded" aria-label="소스병 눌러 소스 붓기">
                 <input id="mixbegin" type="checkbox" class="statecontrol seasonstate" aria-label="젓가락으로 면 비비기 시작">
                 <input id="mix" type="checkbox" class="statecontrol seasonstate mixresult" aria-label="노란 구간에서 비비기 멈추기">
                 <label class="mixgrip mixstart" for="mixbegin"><span class="mixcue" aria-hidden="true">비비기</span></label>
@@ -70,10 +70,7 @@
                                             <span class="batch7"><span class="scoremark grillscore garlicscore part7"></span></span>
                                             <span class="batch8"><span class="scoremark grillscore garlicscore part8"></span></span>
                                         </div>
-                                        <div class="scoregroup">
-                                            <span class="scoremark saucescore"></span>
-                                            <span class="scoremark mixscore"></span>
-                                        </div>
+                                        <div class="scoregroup"><span class="scoremark mixscore"></span></div>
                                         <div class="scoregroup"><span class="scoremark heatscore"></span></div>
                                     </div>
                                     <div class="scoreslots">
@@ -189,8 +186,7 @@
                         </div>
                         <div class="saucewords">
                             <h2>소스 붓기</h2>
-                            <p class="mousecue">노란 구간에서 소스병을 놓아</p>
-                            <p class="touchcue">노란 구간에서 소스병을 눌러</p>
+                            <p>소스병을 눌러 팬에 소스를 넣어</p>
                         </div>
                         <div class="stirwords">
                             <h2>젓가락으로 비비기</h2>
@@ -221,10 +217,7 @@
                                             <span class="batch7"><span class="scoremark grillscore garlicscore part7"></span></span>
                                             <span class="batch8"><span class="scoremark grillscore garlicscore part8"></span></span>
                                         </div>
-                                        <div class="scoregroup">
-                                            <span class="scoremark saucescore"></span>
-                                            <span class="scoremark mixscore"></span>
-                                        </div>
+                                        <div class="scoregroup"><span class="scoremark mixscore"></span></div>
                                         <div class="scoregroup"><span class="scoremark heatscore"></span></div>
                                     </div>
                                     <div class="scoreslots">
@@ -254,15 +247,6 @@
                             </div>
                         </div>
                     </div>
-                    <div class="stagegrade saucegrade" aria-hidden="true">
-                        <div class="scoretrack">
-                            <div class="scoregroup"><span class="scoremark saucescore"></span></div>
-                            <div class="scoreslots">
-                                <span class="scoreslot slotzero">소스가 딱 좋아</span>
-                                <span class="scoreslot slotone">소스 타이밍이 아쉬워</span>
-                            </div>
-                        </div>
-                    </div>
                     <div class="stagegrade heatgrade" aria-hidden="true">
                         <div class="scoretrack">
                             <div class="scoregroup"><span class="scoremark heatscore"></span></div>
@@ -273,7 +257,6 @@
                         </div>
                     </div>
                     <div class="mixfeedback" role="status"><span class="mixwin">타이밍 성공!</span><span class="mixloss">조금 빗나갔어</span></div>
-                    <div class="saucemeter" aria-hidden="true"><i></i></div>
                     <div class="cookclock" aria-hidden="true"><span class="metertrack"><i></i></span></div>
                     <label class="addnoodles utensil" for="combine">
 
@@ -337,13 +320,10 @@
                                 <dt>양념</dt>
                                 <dd class="scorerow">
                                     <div class="scoretrack" aria-hidden="true">
-                                        <div class="scoregroup">
-                                            <span class="scoremark saucescore"></span>
-                                            <span class="scoremark mixscore"></span>
-                                        </div>
+                                        <div class="scoregroup"><span class="scoremark mixscore"></span></div>
                                         <div class="scoreslots">
                                             <span class="scoreslot slotzero"><b>★</b> 양념이 딱 좋아</span>
-                                            <span class="scoreslot slotone"><b>☆</b> 양념 타이밍이 아쉬워</span>
+                                            <span class="scoreslot slotone"><b>☆</b> 비비기 타이밍이 아쉬워</span>
                                         </div>
                                     </div>
                                 </dd>
@@ -378,10 +358,7 @@
                                         <span class="batch7"><span class="scoremark grillscore garlicscore part7"></span></span>
                                         <span class="batch8"><span class="scoremark grillscore garlicscore part8"></span></span>
                                     </div>
-                                    <div class="scoregroup">
-                                        <span class="scoremark saucescore"></span>
-                                        <span class="scoremark mixscore"></span>
-                                    </div>
+                                    <div class="scoregroup"><span class="scoremark mixscore"></span></div>
                                     <div class="scoregroup"><span class="scoremark heatscore"></span></div>
                                     <div class="scoreslots">
                                         <span class="scoreslot slotzero">5 / 5</span>
