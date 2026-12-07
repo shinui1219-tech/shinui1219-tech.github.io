@@ -3759,7 +3759,12 @@ footer > span { font-size: 12px; }
     from { opacity: 0; transform: translateY(13px); }
     to { opacity: 1; transform: none; }
 }
+.flavorpage > header {
+    background: #fff4df;
+    border-bottom: 0;
+}
 .flavorlead {
+    min-height: 100vh;
     display: grid;
     grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
     align-items: center;
@@ -3788,7 +3793,7 @@ footer > span { font-size: 12px; }
 .productcopy h1 span { color: #b81952; }
 .productcopy p:not(.productname) { line-height: 1.55; max-width: 32em; font-size: 16px; margin: 0 0 12px; }
 .productcopy p.productsubtitle { font-size: 24px; font-weight: 800; }
-.productcopy .roundlink, .processcopy .roundlink {
+.productcopy .roundlink, .flavornotes .roundlink {
     position: static;
     width: auto;
     min-height: 48px;
@@ -3800,8 +3805,6 @@ footer > span { font-size: 12px; }
 }
 .productfigure {
     margin: 0;
-    background: #f6cbda;
-    border-radius: 32px;
 }
 .productfigure img, .tastefigure img {
     display: block;
@@ -3828,8 +3831,19 @@ footer > span { font-size: 12px; }
     letter-spacing: -.055em;
 }
 .processhead p { margin: 12px 0 0; font-size: 16px; line-height: 1.55; }
+.cooksequence { position: relative; padding-top: 68px; }
+.processnavrail {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 100vh;
+    left: 0;
+    z-index: 5;
+    pointer-events: none;
+}
 .processnav {
     position: sticky;
+    pointer-events: auto;
     top: 0;
     z-index: 5;
     display: grid;
@@ -3872,24 +3886,52 @@ footer > span { font-size: 12px; }
 .cookchapters {
     position: relative;
     z-index: 1;
-    width: 26%;
+    width: 23%;
+    transform-style: preserve-3d;
+    pointer-events: none;
 }
-.cookchapter {
+.cookanchor {
+    position: relative;
+    top: 12px;
+    display: block;
     height: 114.8vh;
-    padding: 4vh 0 6vh;
 }
-.cookchapter:last-child { height: 200.8vh; }
+.cookanchor:last-of-type { height: 200.8vh; }
+.cookchapter {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform-origin: 0 0;
+    transform-style: preserve-3d;
+}
 .processcopy {
     position: sticky;
-    top: 33vh;
-    padding: 13px 0;
+    top: 68px;
+    height: 74vh;
+    transform-origin: 0 0;
 }
-.processcopy > span {
+.captionbody {
+    position: absolute;
+    top: calc(33vh - 55px);
+    right: 0;
+    left: 0;
+    min-height: 240px;
+    background: #eeafc8;
+}
+.captionbody > span {
     color: #741740;
     font-size: 12px;
     font-weight: 800;
     letter-spacing: .11em;
 }
+.cookchapter2 { transform: translateZ(-1.107vh) matrix3d(1,0,0,0, 0,1,.01,0, 0,0,1,0, 0,0,0,1); }
+.cookchapter2 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-.01,0, 0,0,1,0, 0,0,0,1); }
+.cookchapter3 { transform: translateZ(-3.362vh) matrix3d(1,0,0,0, 0,1,.02,0, 0,0,1,0, 0,0,0,1); }
+.cookchapter3 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-.02,0, 0,0,1,0, 0,0,0,1); }
+.cookchapter4 { transform: translateZ(-6.765vh) matrix3d(1,0,0,0, 0,1,.03,0, 0,0,1,0, 0,0,0,1); }
+.cookchapter4 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-.03,0, 0,0,1,0, 0,0,0,1); }
 .processcopy h3 {
     margin: 11px 0;
     font-size: 36px;
@@ -3898,7 +3940,7 @@ footer > span { font-size: 12px; }
     word-break: keep-all;
 }
 .processcopy p { margin: 0; line-height: 1.62; word-break: keep-all; }
-.processcopy .roundlink:hover, .processcopy .roundlink:focus { background: #841746; }
+
 .cooktrack {
     position: absolute;
     top: 0;
@@ -3954,19 +3996,23 @@ footer > span { font-size: 12px; }
     .cookstill::before { width: 73vw; height: 48.026316vw; right: 3%; }
 }
 @media (max-width: 800px) and (max-aspect-ratio: 1/1) {
+    .cooksequence { padding-top: 58px; }
     .processnav { height: 58px; }
     .cookstory { padding: 0 6%; }
     .cookchapters { width: 100%; }
     .cookstill { top: 58px; height: calc(65.789474vw + 16px); }
     .cookstill::before { top: 10px; width: 100vw; height: 65.789474vw; right: 0; }
     .cookstill::after { height: 4px; }
-    .cookchapter { padding-top: calc(65.789474vw + 23px); }
-    .processcopy { top: calc(65.789474vw + 81px); }
+    .cookanchor { top: 22px; }
+    .cookchapter { bottom: 166px; }
+    .processcopy { top: 58px; height: calc(65.789474vw + 16px); }
+    .captionbody { top: calc(65.789474vw + 23px); min-height: 146px; }
     .processcopy h3 { font-size: 29px; margin: 8px 0; }
     .processcopy p { font-size: 14px; }
-    .processcopy .roundlink { margin-top: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
+    .cooksequence { padding-top: 0; }
+    .processnavrail { position: static; }
     .cooktrack { display: none; }
     .cookstatic {
         position: relative;
@@ -3977,8 +4023,9 @@ footer > span { font-size: 12px; }
     }
     .cookstatic img { display: block; width: 100%; height: auto; }
     .cookchapters { width: 100%; }
-    .cookchapter, .cookchapter:last-child { height: auto; padding: 10px 0; }
-    .processcopy { position: static; }
+    .cookanchor, .cookanchor:last-of-type { top: 0; height: 0; }
+    .cookchapter, .cookchapter .processcopy { position: static; height: auto; transform: none; }
+    .captionbody { position: static; min-height: 0; padding: 12px 0; }
 }
 
 .cookframe0 { transform: translateZ(-0.000vh) matrix3d(1,0,0,0, 0,1,-0.275,0, 0,0,1,0, 0,0,0,1); }
@@ -4166,6 +4213,13 @@ footer > span { font-size: 12px; }
 .cookreel6 .cookstill::before { background-image: url("img/process/cook6.webp?v=23"); }
 
 .flavortaste {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: #fff4df;
+}
+.tastecontent {
+    width: 100%;
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
@@ -4206,13 +4260,12 @@ footer > span { font-size: 12px; }
     .flavorlead { grid-template-columns: 1fr; gap: 24px; padding: 96px 6% 48px; }
     .productcopy h1 { font-size: 19vw; margin-bottom: 16px; }
     .productcopy p.productsubtitle { font-size: 21px; }
-    .productfigure { border-radius: 24px; }
     .processhead { padding-top: 48px; }
     .processhead h2, .flavornotes h2 { font-size: 34px; }
     .processnav { padding: 6px 4%; gap: 3px; font-size: 12px; }
     .processnav a { padding: 4px 2px; gap: 4px; white-space: nowrap; }
     .processnav a span { min-width: 1.7em; padding: 2px; }
-    .flavortaste { grid-template-columns: 1fr; gap: 24px; padding: 48px 6%; }
+    .tastecontent { grid-template-columns: 1fr; gap: 24px; padding: 48px 6%; }
 }
 
 .mixfeedback .mixwin::before, .stagegrade .slotzero::before { content: "✓ "; }
