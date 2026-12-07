@@ -624,6 +624,57 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .group14 .filmstill::before { background-image: url("img/topshrimpfive720.webp?v=4"); }
 }
 
+.copyline, .copymeasure {
+    display: block;
+}
+.copytravel { display: none; }
+
+@media screen and (prefers-reduced-motion: no-preference) {
+    .copyline {
+        position: relative;
+        clip-path: inset(-.06em -.08em 0);
+    }
+    .copymeasure { opacity: 0; }
+    .copytravel {
+        display: block;
+        position: absolute;
+        top: -100%;
+        right: 0;
+        left: 0;
+        height: 300%;
+        pointer-events: none;
+        /* The sticky child moves through the line mask, then settles on its baseline. */
+        transform: translateY(66.666667%) scaleY(-.5);
+        transform-origin: 0 0;
+    }
+    .copyface {
+        display: block;
+        position: sticky;
+        top: 70vh;
+        height: 33.333333%;
+        transform: scaleY(-2);
+        transform-origin: 0 0;
+    }
+    .copylead .copyface { top: 78vh; }
+    .copydetail .copyface { top: 68vh; }
+    .flavornotes .copyface { top: 79vh; }
+    .flavornotes .copydetail .copyface { top: 77vh; }
+    .flavorcards .copytravel { height: 200%; transform: translateY(100%) scaleY(-1); }
+    .flavorcards .copyface { height: 50%; transform: scaleY(-1); }
+
+    .windowwords h2 {
+        animation: kitchenprompt .24s cubic-bezier(.2, .75, .32, 1) both;
+    }
+    .windowwords p {
+        animation: kitchenprompt .23s .045s ease-out both;
+    }
+}
+
+@keyframes kitchenprompt {
+    from { opacity: .4; transform: translateY(5px); }
+    to { opacity: 1; transform: none; }
+}
+
 .storycopy {
     position: relative;
     padding: 96px 6% 62px;
@@ -4087,6 +4138,7 @@ a.logo:hover, a.logo:focus { transform: rotate(-3deg) translateY(-2px); }
 }
 
 .flavornotes h2 { margin-bottom: 38px; }
+.flavornotes h2 .copyline:last-child { color: #b91653; }
 .flavorcards {
     display: grid;
     gap: 14px;
