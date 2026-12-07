@@ -81,7 +81,7 @@ header nav a:hover, header nav a:focus, header nav [aria-current="page"] {
     color: #6c1237;
 }
 
-header a:focus, .roundlink:focus, .nextlinks a:focus, .scroll:focus,
+header a:focus, .trucklink:focus, .nextlinks a:focus,
 .processnav a:focus {
     outline: 2px solid #96204d;
     outline-offset: 3px;
@@ -163,29 +163,6 @@ header a:focus, .roundlink:focus, .nextlinks a:focus, .scroll:focus,
     line-height: 1.65;
 }
 
-.roundlink {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: #52142b;
-    color: #fff4df;
-    padding: 17px 24px;
-    border-radius: 40px;
-    margin-top: 23px;
-    font-size: 13px;
-    width: 220px;
-    transition: background .2s, transform .2s;
-}
-
-.roundlink:hover {
-    background: #f41470;
-    transform: translateY(-3px);
-}
-
-.roundlink b {
-    font-size: 24px;
-}
-
 .sidetype {
     position: absolute;
     right: 2%;
@@ -194,23 +171,6 @@ header a:focus, .roundlink:focus, .nextlinks a:focus, .scroll:focus,
     font-size: 13px;
     letter-spacing: 2px;
 }
-
-.scroll {
-    position: relative;
-    z-index: 3;
-    margin-top: 36px;
-    display: inline-flex;
-    align-items: center;
-    min-height: 48px;
-    padding: 0 18px;
-    border: 1px solid #8b1040;
-    background: #ffdf54;
-    border-radius: 999px;
-    font: 700 15px/1.3 'Courier New', monospace;
-    letter-spacing: .1em;
-}
-
-.scroll:hover, .scroll:focus { background: #fff0a1; }
 
 .ticker {
     background: #f41470;
@@ -372,16 +332,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .herocopy { margin-top: 30px; }
     .herocopy p { font-size: 23px; }
     .herocopy > span { font-size: 17px; }
-    .roundlink {
-        position: absolute;
-        right: 0;
-        bottom: 0;
-        width: 160px;
-        padding: 12px 16px;
-        font-size: 13px;
-    }
     .sidetype { display: none; }
-    .scroll { margin-top: 26px; }
     .ticker { font-size: 25px; }
     .sectiontop { font-size: 10px; }
     .next { padding: 82px 6% 86px; }
@@ -2394,7 +2345,6 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
         background: url("img/topshrimpfive.webp?v=4") center / contain no-repeat;
     }
     
-    .storyrest a {display: block; pointer-events: auto; text-align: center; color: #a70b48; font-weight: bold;}
 
     .truckgame .utensil > img {
         transition: none;
@@ -3611,19 +3561,6 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .productcopy h1 span { color: #f41470; }
 .productcopy p:not(.productname) { line-height: 1.65; max-width: 30em; font-size: 18px; margin: 0 0 14px; }
 .productcopy p.productsubtitle { font-size: 27px; font-weight: 900; line-height: 1.32; }
-.productcopy .roundlink, .flavornotes .roundlink {
-    position: static;
-    width: auto;
-    min-height: 48px;
-    display: inline-flex;
-    margin-top: 18px;
-    padding: 0 24px;
-    font-size: 16px;
-    font-weight: 700;
-}
-.productcopy .roundlink { background: #ffdf54; color: #52142b; }
-.productcopy .roundlink:hover, .productcopy .roundlink:focus { background: #fff0a1; }
-
 .productfigure {
     margin: 0;
 }
@@ -3652,7 +3589,6 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     letter-spacing: -.055em;
 }
 .processhead h2 { color: #8b1040; }
-.processhead p { margin: 18px 0 0; font-size: 19px; line-height: 1.65; }
 
 .herocopy p, .storycopy h2, .next h2, .productsubtitle, .processhead h2,
 .flavornotes h2, .processcopy h3, .windowwords h2 {
@@ -4036,49 +3972,26 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .tastecontent {
     display: grid;
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-    align-items: start;
+    align-items: center;
     gap: 48px;
     max-width: 1540px;
     padding: 76px 6% 92px;
     margin: auto;
 }
-.flavornotes {
-    position: sticky;
-    top: 48px;
-    align-self: start;
-    padding: 16px 0;
-}
 .tastefigure {
-    position: relative;
-    height: calc(70vh + 250px);
     margin: 0;
+    min-width: 0;
 }
-.tastepanels, .tastephase {
-    position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    transform-style: preserve-3d;
-}
-.tastephase {
-    transform-origin: 0 0;
-}
-.tastepanel {
-    position: sticky;
-    top: 10vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 70vh;
-    overflow: hidden;
-    background: #fff4df;
-    transform-origin: 0 0;
+.tastemotion {
+    display: block;
+    width: 100%;
+    height: auto;
+    mix-blend-mode: multiply;
 }
 .tasteart {
+    display: none;
     position: relative;
     width: 100%;
-    max-width: 70vh;
 }
 .tasteart::before {
     display: block;
@@ -4088,15 +4001,6 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .tasteart img {
     position: absolute;
     height: auto;
-}
-.tasteimpact {
-    position: absolute;
-    top: 89%;
-    left: 21%;
-    width: 60%;
-    height: 7%;
-    border-radius: 50%;
-    background: radial-gradient(ellipse, rgba(104, 28, 27, .26), rgba(104, 28, 27, 0) 69%);
 }
 
 .tasteart .garlic-top { left: 38.278%; top: 4.466%; width: 14.912%; }
@@ -4112,113 +4016,43 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .tasteart .chili-right { left: 68.421%; top: 32.855%; width: 13.876%; }
 .tasteart .chili-low { left: 80.064%; top: 51.037%; width: 8.293%; }
 
-/* The panel in front changes at each scroll offset. */
-.tastephase0 .noodle-heap { transform: translateY(-47%); }
-.tastephase1 { transform: translateZ(-3.04px) matrix3d(1,0,0,0, 0,1,0.16,0, 0,0,1,0, 0,0,0,1); }
-.tastephase1 .tastepanel { transform: matrix3d(1,0,0,0, 0,1,-0.16,0, 0,0,1,0, 0,0,0,1); }
-.tastephase1 .noodle-heap { transform: translateY(-45%); }
-.tastephase2 { transform: translateZ(-9.28px) matrix3d(1,0,0,0, 0,1,0.32,0, 0,0,1,0, 0,0,0,1); }
-.tastephase2 .tastepanel { transform: matrix3d(1,0,0,0, 0,1,-0.32,0, 0,0,1,0, 0,0,0,1); }
-.tastephase2 .noodle-heap { transform: translateY(-36%); }
-.tastephase3 { transform: translateZ(-18.72px) matrix3d(1,0,0,0, 0,1,0.48,0, 0,0,1,0, 0,0,0,1); }
-.tastephase3 .tastepanel { transform: matrix3d(1,0,0,0, 0,1,-0.48,0, 0,0,1,0, 0,0,0,1); }
-.tastephase3 .noodle-heap { transform: translateY(-22%); }
-.tastephase4 { transform: translateZ(-31.36px) matrix3d(1,0,0,0, 0,1,0.64,0, 0,0,1,0, 0,0,0,1); }
-.tastephase4 .tastepanel { transform: matrix3d(1,0,0,0, 0,1,-0.64,0, 0,0,1,0, 0,0,0,1); }
-.tastephase4 .noodle-heap { transform: translateY(-6%); }
-.tastephase5 { transform: translateZ(-46.72px) matrix3d(1,0,0,0, 0,1,0.80,0, 0,0,1,0, 0,0,0,1); }
-.tastephase5 .tastepanel { transform: matrix3d(1,0,0,0, 0,1,-0.80,0, 0,0,1,0, 0,0,0,1); }
-.tastephase5 .noodle-heap { transform: translateY(3.2%) scale(1.020, 0.980); }
-.tastephase5 .tasteimpact { opacity: 1.000; transform: scaleX(1.000); }
-.tastephase5 .garlic-top { transform: translate(25.19%, 216.87%) rotate(32.20deg) scale(0.490); }
-.tastephase5 .chili-left { transform: translate(95.44%, 184.44%) rotate(-32.20deg) scale(0.490); }
-.tastephase5 .chili-right { transform: translate(-122.38%, 137.23%) rotate(32.20deg) scale(0.490); }
-.tastephase6 { transform: translateZ(-64.48px) matrix3d(1,0,0,0, 0,1,0.96,0, 0,0,1,0, 0,0,0,1); }
-.tastephase6 .tastepanel { transform: matrix3d(1,0,0,0, 0,1,-0.96,0, 0,0,1,0, 0,0,0,1); }
-.tastephase6 .noodle-heap { transform: translateY(0.3%) scale(1.000, 1.000); }
-.tastephase6 .tasteimpact { opacity: 0.740; transform: scaleX(1.104); }
-.tastephase6 .garlic-top { transform: translate(14.75%, 127.02%) rotate(18.86deg) scale(0.780); }
-.tastephase6 .chili-left { transform: translate(55.90%, 108.03%) rotate(-18.86deg) scale(0.780); }
-.tastephase6 .chili-right { transform: translate(-71.68%, 80.38%) rotate(18.86deg) scale(0.780); }
-.tastephase6 .garlic-left { transform: translate(118.29%, 148.25%) rotate(41.80deg) scale(0.430); }
-.tastephase6 .garlic-right { transform: translate(-101.35%, 178.74%) rotate(-41.80deg) scale(0.430); }
-.tastephase6 .chili-top { transform: translate(-101.56%, 305.28%) rotate(41.80deg) scale(0.430); }
-.tastephase6 .chili-low { transform: translate(-303.42%, 1.32%) rotate(-41.80deg) scale(0.430); }
-.tastephase7 { transform: translateZ(-84.80px) matrix3d(1,0,0,0, 0,1,1.12,0, 0,0,1,0, 0,0,0,1); }
-.tastephase7 .tastepanel { transform: matrix3d(1,0,0,0, 0,1,-1.12,0, 0,0,1,0, 0,0,0,1); }
-.tastephase7 .noodle-heap { transform: translateY(-1.6%) scale(1.000, 1.000); }
-.tastephase7 .tasteimpact { opacity: 0.520; transform: scaleX(1.192); }
-.tastephase7 .garlic-top { transform: translate(5.40%, 46.47%) rotate(6.90deg) scale(1.000); }
-.tastephase7 .chili-left { transform: translate(20.45%, 39.52%) rotate(-6.90deg) scale(1.000); }
-.tastephase7 .chili-right { transform: translate(-26.22%, 29.41%) rotate(6.90deg) scale(1.000); }
-.tastephase7 .garlic-left { transform: translate(63.81%, 79.98%) rotate(22.55deg) scale(0.780); }
-.tastephase7 .garlic-right { transform: translate(-54.68%, 96.43%) rotate(-22.55deg) scale(0.780); }
-.tastephase7 .chili-top { transform: translate(-54.79%, 164.69%) rotate(22.55deg) scale(0.780); }
-.tastephase7 .chili-low { transform: translate(-163.69%, 0.71%) rotate(-22.55deg) scale(0.780); }
-.tastephase7 .chili-middle { transform: translate(-25.75%, 168.76%) rotate(46.72deg) scale(0.460); }
-.tastephase7 .sesame-top { transform: translate(-114.82%, 1044.71%) rotate(-46.72deg) scale(0.460); }
-.tastephase7 .sesame-left { transform: translate(131.17%, 757.14%) rotate(46.72deg) scale(0.460); }
-.tastephase7 .sesame-right { transform: translate(-604.04%, 611.62%) rotate(-46.72deg) scale(0.460); }
-.tastephase8 { transform: translateZ(-107.68px) matrix3d(1,0,0,0, 0,1,1.28,0, 0,0,1,0, 0,0,0,1); }
-.tastephase8 .tastepanel { transform: matrix3d(1,0,0,0, 0,1,-1.28,0, 0,0,1,0, 0,0,0,1); }
-.tastephase8 .noodle-heap { transform: translateY(-1%) scale(1.000, 1.000); }
-.tastephase8 .tasteimpact { opacity: 0.350; transform: scaleX(1.260); }
-.tastephase8 .garlic-top { transform: translate(-1.08%, -9.29%) rotate(-1.38deg) scale(1.000); }
-.tastephase8 .chili-left { transform: translate(-4.09%, -7.90%) rotate(1.38deg) scale(1.000); }
-.tastephase8 .chili-right { transform: translate(5.24%, -5.88%) rotate(-1.38deg) scale(1.000); }
-.tastephase8 .garlic-left { transform: translate(24.90%, 31.21%) rotate(8.80deg) scale(1.000); }
-.tastephase8 .garlic-right { transform: translate(-21.34%, 37.63%) rotate(-8.80deg) scale(1.000); }
-.tastephase8 .chili-top { transform: translate(-21.38%, 64.27%) rotate(8.80deg) scale(1.000); }
-.tastephase8 .chili-low { transform: translate(-63.88%, 0.28%) rotate(-8.80deg) scale(1.000); }
-.tastephase8 .chili-middle { transform: translate(-12.70%, 83.22%) rotate(23.04deg) scale(0.830); }
-.tastephase8 .sesame-top { transform: translate(-56.62%, 515.20%) rotate(-23.04deg) scale(0.830); }
-.tastephase8 .sesame-left { transform: translate(64.68%, 373.38%) rotate(23.04deg) scale(0.830); }
-.tastephase8 .sesame-right { transform: translate(-297.88%, 301.62%) rotate(-23.04deg) scale(0.830); }
-.tastephase9 { transform: translateZ(-133.60px) matrix3d(1,0,0,0, 0,1,1.44,0, 0,0,1,0, 0,0,0,1); }
-.tastephase9 .tastepanel { transform: matrix3d(1,0,0,0, 0,1,-1.44,0, 0,0,1,0, 0,0,0,1); }
-.tastephase9 .tasteimpact { opacity: 0.180; transform: scaleX(1.328); }
-.tastephase9 .garlic-top { transform: translate(-3.24%, -27.88%) rotate(-4.14deg) scale(1.000); }
-.tastephase9 .chili-left { transform: translate(-12.27%, -23.71%) rotate(4.14deg) scale(1.000); }
-.tastephase9 .chili-right { transform: translate(15.73%, -17.64%) rotate(-4.14deg) scale(1.000); }
-.tastephase9 .garlic-left { transform: translate(-6.23%, -7.80%) rotate(-2.20deg) scale(1.000); }
-.tastephase9 .garlic-right { transform: translate(5.33%, -9.41%) rotate(2.20deg) scale(1.000); }
-.tastephase9 .chili-top { transform: translate(5.35%, -16.07%) rotate(-2.20deg) scale(1.000); }
-.tastephase9 .chili-low { transform: translate(15.97%, -0.07%) rotate(2.20deg) scale(1.000); }
-.tastephase9 .chili-middle { transform: translate(-2.12%, 13.87%) rotate(3.84deg) scale(1.000); }
-.tastephase9 .sesame-top { transform: translate(-9.44%, 85.87%) rotate(-3.84deg) scale(1.000); }
-.tastephase9 .sesame-left { transform: translate(10.78%, 62.23%) rotate(3.84deg) scale(1.000); }
-.tastephase9 .sesame-right { transform: translate(-49.65%, 50.27%) rotate(-3.84deg) scale(1.000); }
-.tastephase10 { transform: translateZ(-163.36px) matrix3d(1,0,0,0, 0,1,1.60,0, 0,0,1,0, 0,0,0,1); }
-.tastephase10 .tastepanel { transform: matrix3d(1,0,0,0, 0,1,-1.60,0, 0,0,1,0, 0,0,0,1); }
-.tastephase10 .tasteimpact { opacity: 0.080; transform: scaleX(1.368); }
-.tastephase10 .garlic-top { transform: translate(-1.44%, -12.39%) rotate(-1.84deg) scale(1.000); }
-.tastephase10 .chili-left { transform: translate(-5.45%, -10.54%) rotate(1.84deg) scale(1.000); }
-.tastephase10 .chili-right { transform: translate(6.99%, -7.84%) rotate(-1.84deg) scale(1.000); }
-.tastephase10 .garlic-left { transform: translate(-14.01%, -17.56%) rotate(-4.95deg) scale(1.000); }
-.tastephase10 .garlic-right { transform: translate(12.00%, -21.17%) rotate(4.95deg) scale(1.000); }
-.tastephase10 .chili-top { transform: translate(12.03%, -36.15%) rotate(-4.95deg) scale(1.000); }
-.tastephase10 .chili-low { transform: translate(35.93%, -0.16%) rotate(4.95deg) scale(1.000); }
-.tastephase10 .chili-middle { transform: translate(2.47%, -16.18%) rotate(-4.48deg) scale(1.000); }
-.tastephase10 .sesame-top { transform: translate(11.01%, -100.18%) rotate(4.48deg) scale(1.000); }
-.tastephase10 .sesame-left { transform: translate(-12.58%, -72.60%) rotate(-4.48deg) scale(1.000); }
-.tastephase10 .sesame-right { transform: translate(57.92%, -58.65%) rotate(4.48deg) scale(1.000); }
-.tastephase11 { transform: translateZ(-197.44px) matrix3d(1,0,0,0, 0,1,1.76,0, 0,0,1,0, 0,0,0,1); }
-.tastephase11 .tastepanel { transform: matrix3d(1,0,0,0, 0,1,-1.76,0, 0,0,1,0, 0,0,0,1); }
-
-@media (max-width: 800px) {
-    .tastefigure { height: calc(88vw + 250px); }
-    .tastepanel { height: 88vw; }
-    .tasteart { max-width: 88vw; }
-    .flavornotes { position: static; }
-}
 @media (prefers-reduced-motion: reduce) {
-    .tastefigure { height: auto; }
-    .tastepanels, .tastephase:last-child, .tastephase:last-child .tastepanel {
-        position: static;
-        transform: none;
-    }
-    .tastephase:not(:last-child) { display: none; }
+    .tastemotion { display: none; }
+    .tasteart { display: block; }
 }
+
+.trucklink {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 60px;
+    margin-top: 20px;
+    padding: 6px 16px 6px 7px;
+    border: 1px solid #52142b;
+    border-radius: 32px;
+    background: #ffdf54;
+    color: #52142b;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.25;
+    transition: background .18s ease-out, color .18s ease-out;
+}
+.trucklinkicon {
+    display: flex;
+    flex: 0 0 46px;
+    align-items: center;
+    justify-content: center;
+    height: 46px;
+    background: #fff4df;
+    border-radius: 50%;
+}
+.trucklinkicon img { display: block; width: 34px; height: 34px; }
+.trucklinkarrow {
+    font-size: 23px;
+    transition: transform .18s ease-out;
+}
+.trucklink:hover, .trucklink:focus { background: #52142b; color: #fff4df; }
+.trucklink:hover .trucklinkarrow, .trucklink:focus .trucklinkarrow { transform: translate(2px, -2px); }
 
 .flavornotes h2 { margin-bottom: 38px; }
 .flavorcards {
