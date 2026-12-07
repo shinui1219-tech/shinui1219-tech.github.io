@@ -222,7 +222,7 @@ header a:focus, .roundlink:focus, .nextlinks a:focus, .scroll:focus,
 
 .ticker div {
     width: max-content;
-    animation: marquee 32s steps(512, end) infinite;
+    animation: marquee 32s steps(512, end) 1 both;
     word-spacing: 26px;
 }
 
@@ -407,6 +407,8 @@ footer > span { font-size: 12px; }
     top: 0;
     height: 100vh;
     overflow: hidden;
+    z-index: 1;
+    pointer-events: none;
     background-image: linear-gradient(rgba(244,20,112,.037) 1px, transparent 1px),
         linear-gradient(90deg, rgba(244,20,112,.037) 1px, transparent 1px);
     background-size: 50px 50px;
@@ -424,7 +426,7 @@ footer > span { font-size: 12px; }
 .filmblend {
     position: relative;
     margin-top: -100vh;
-    mix-blend-mode: multiply;
+    contain: layout paint;
     pointer-events: none;
 }
 
@@ -436,8 +438,8 @@ footer > span { font-size: 12px; }
 
 .filmpose {
     position: absolute;
-    right: 0;
-    left: 0;
+    left: calc(55% - 50vh);
+    width: 100vh;
     transform-origin: 0 0;
     transform-style: preserve-3d;
 }
@@ -447,14 +449,13 @@ footer > span { font-size: 12px; }
     top: 0;
     display: block;
     height: 100vh;
-    width: 100vh;
-    margin-left: calc(55% - 50vh);
+    width: 100%;
     transform-origin: 0 0;
 }
 
 .filmstill::before {
     box-sizing: border-box;
-    border: 0 solid white;
+    border: 0 solid #fff4df;
     background-origin: padding-box;
     background-clip: padding-box;
     content: "";
@@ -463,11 +464,11 @@ footer > span { font-size: 12px; }
     top: 0;
     width: 100vh;
     height: 100vh;
-    background-color: white;
+    background-color: #fff4df;
     background-repeat: no-repeat;
 }
 
-.pose0, .pose2, .pose4, .pose6, .pose8, .pose10 {
+.pose0, .pose4, .pose8 {
     top: 0vh;
     bottom: 500vh;
 }
@@ -477,39 +478,37 @@ footer > span { font-size: 12px; }
     bottom: 400vh;
 }
 
-.pose16, .pose18, .pose20, .pose22, .pose24 {
+.pose16, .pose20, .pose24 {
     top: 100vh;
     bottom: 400vh;
 }
 
-.pose26, .pose28, .pose30, .pose57 {
+.pose28, .pose30, .pose57 {
     top: 100vh;
     bottom: 300vh;
 }
 
-.pose32, .pose34, .pose36, .pose38, .pose58, .pose60, .pose62, .pose64,
-.pose66 {
+.pose32, .pose36, .pose58, .pose60, .pose64, .pose66 {
     top: 200vh;
     bottom: 300vh;
 }
 
-.pose40, .pose42, .pose44, .pose68, .pose70, .pose71, .pose72 {
+.pose40, .pose44, .pose68, .pose71, .pose72 {
     top: 200vh;
     bottom: 200vh;
 }
 
-.pose46, .pose48, .pose50, .pose52, .pose54, .pose74, .pose76, .pose78,
-.pose80 {
+.pose46, .pose48, .pose52, .pose74, .pose76, .pose80 {
     top: 300vh;
     bottom: 200vh;
 }
 
-.pose55, .pose56, .pose82, .pose84, .pose85, .pose86 {
+.pose55, .pose56, .pose82, .pose85, .pose86 {
     top: 300vh;
     bottom: 100vh;
 }
 
-.pose88, .pose90, .pose92, .pose94, .pose96 {
+.pose88, .pose92, .pose96 {
     top: 400vh;
     bottom: 100vh;
 }
@@ -528,20 +527,11 @@ footer > span { font-size: 12px; }
 .pose0 { transform: translateZ(0vh) matrix3d(1,0,0,0, 0,1,-0.392,0, 0,0,1,0, 0,0,0,1); }
 .pose0 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.392,0, 0,0,1,0, 0,0,0,1); }
 
-.pose2 { transform: translateZ(-0.0975vh) matrix3d(1,0,0,0, 0,1,-0.378,0, 0,0,1,0, 0,0,0,1); }
-.pose2 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.378,0, 0,0,1,0, 0,0,0,1); }
-
 .pose4 { transform: translateZ(-0.39vh) matrix3d(1,0,0,0, 0,1,-0.364,0, 0,0,1,0, 0,0,0,1); }
 .pose4 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.364,0, 0,0,1,0, 0,0,0,1); }
 
-.pose6 { transform: translateZ(-0.8775vh) matrix3d(1,0,0,0, 0,1,-0.35,0, 0,0,1,0, 0,0,0,1); }
-.pose6 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.35,0, 0,0,1,0, 0,0,0,1); }
-
 .pose8 { transform: translateZ(-1.56vh) matrix3d(1,0,0,0, 0,1,-0.336,0, 0,0,1,0, 0,0,0,1); }
 .pose8 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.336,0, 0,0,1,0, 0,0,0,1); }
-
-.pose10 { transform: translateZ(-2.4375vh) matrix3d(1,0,0,0, 0,1,-0.322,0, 0,0,1,0, 0,0,0,1); }
-.pose10 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.322,0, 0,0,1,0, 0,0,0,1); }
 
 .pose12 { transform: translateZ(-3.51vh) matrix3d(1,0,0,0, 0,1,-0.308,0, 0,0,1,0, 0,0,0,1); }
 .pose12 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.308,0, 0,0,1,0, 0,0,0,1); }
@@ -552,20 +542,11 @@ footer > span { font-size: 12px; }
 .pose16 { transform: translateZ(-34.24vh) matrix3d(1,0,0,0, 0,1,-0.28,0, 0,0,1,0, 0,0,0,1); }
 .pose16 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.28,0, 0,0,1,0, 0,0,0,1); }
 
-.pose18 { transform: translateZ(-34.4975vh) matrix3d(1,0,0,0, 0,1,-0.266,0, 0,0,1,0, 0,0,0,1); }
-.pose18 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.266,0, 0,0,1,0, 0,0,0,1); }
-
 .pose20 { transform: translateZ(-34.95vh) matrix3d(1,0,0,0, 0,1,-0.252,0, 0,0,1,0, 0,0,0,1); }
 .pose20 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.252,0, 0,0,1,0, 0,0,0,1); }
 
-.pose22 { transform: translateZ(-35.5975vh) matrix3d(1,0,0,0, 0,1,-0.238,0, 0,0,1,0, 0,0,0,1); }
-.pose22 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.238,0, 0,0,1,0, 0,0,0,1); }
-
 .pose24 { transform: translateZ(-36.44vh) matrix3d(1,0,0,0, 0,1,-0.224,0, 0,0,1,0, 0,0,0,1); }
 .pose24 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.224,0, 0,0,1,0, 0,0,0,1); }
-
-.pose26 { transform: translateZ(-37.4775vh) matrix3d(1,0,0,0, 0,1,-0.21,0, 0,0,1,0, 0,0,0,1); }
-.pose26 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.21,0, 0,0,1,0, 0,0,0,1); }
 
 .pose28 { transform: translateZ(-38.71vh) matrix3d(1,0,0,0, 0,1,-0.196,0, 0,0,1,0, 0,0,0,1); }
 .pose28 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.196,0, 0,0,1,0, 0,0,0,1); }
@@ -576,20 +557,11 @@ footer > span { font-size: 12px; }
 .pose32 { transform: translateZ(-58.56vh) matrix3d(1,0,0,0, 0,1,-0.168,0, 0,0,1,0, 0,0,0,1); }
 .pose32 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.168,0, 0,0,1,0, 0,0,0,1); }
 
-.pose34 { transform: translateZ(-58.9775vh) matrix3d(1,0,0,0, 0,1,-0.154,0, 0,0,1,0, 0,0,0,1); }
-.pose34 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.154,0, 0,0,1,0, 0,0,0,1); }
-
 .pose36 { transform: translateZ(-59.59vh) matrix3d(1,0,0,0, 0,1,-0.14,0, 0,0,1,0, 0,0,0,1); }
 .pose36 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.14,0, 0,0,1,0, 0,0,0,1); }
 
-.pose38 { transform: translateZ(-60.3975vh) matrix3d(1,0,0,0, 0,1,-0.126,0, 0,0,1,0, 0,0,0,1); }
-.pose38 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.126,0, 0,0,1,0, 0,0,0,1); }
-
 .pose40 { transform: translateZ(-61.4vh) matrix3d(1,0,0,0, 0,1,-0.112,0, 0,0,1,0, 0,0,0,1); }
 .pose40 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.112,0, 0,0,1,0, 0,0,0,1); }
-
-.pose42 { transform: translateZ(-62.5975vh) matrix3d(1,0,0,0, 0,1,-0.098,0, 0,0,1,0, 0,0,0,1); }
-.pose42 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.098,0, 0,0,1,0, 0,0,0,1); }
 
 .pose44 { transform: translateZ(-63.99vh) matrix3d(1,0,0,0, 0,1,-0.084,0, 0,0,1,0, 0,0,0,1); }
 .pose44 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.084,0, 0,0,1,0, 0,0,0,1); }
@@ -600,14 +572,8 @@ footer > span { font-size: 12px; }
 .pose48 { transform: translateZ(-72.96vh) matrix3d(1,0,0,0, 0,1,-0.056,0, 0,0,1,0, 0,0,0,1); }
 .pose48 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.056,0, 0,0,1,0, 0,0,0,1); }
 
-.pose50 { transform: translateZ(-73.5375vh) matrix3d(1,0,0,0, 0,1,-0.042,0, 0,0,1,0, 0,0,0,1); }
-.pose50 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.042,0, 0,0,1,0, 0,0,0,1); }
-
 .pose52 { transform: translateZ(-74.31vh) matrix3d(1,0,0,0, 0,1,-0.028,0, 0,0,1,0, 0,0,0,1); }
 .pose52 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.028,0, 0,0,1,0, 0,0,0,1); }
-
-.pose54 { transform: translateZ(-75.2775vh) matrix3d(1,0,0,0, 0,1,-0.014,0, 0,0,1,0, 0,0,0,1); }
-.pose54 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.014,0, 0,0,1,0, 0,0,0,1); }
 
 .pose55 { transform: translateZ(-75.834375vh) matrix3d(1,0,0,0, 0,1,-0.007,0, 0,0,1,0, 0,0,0,1); }
 .pose55 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.007,0, 0,0,1,0, 0,0,0,1); }
@@ -624,9 +590,6 @@ footer > span { font-size: 12px; }
 .pose60 { transform: translateZ(-82.15vh) matrix3d(1,0,0,0, 0,1,0.028,0, 0,0,1,0, 0,0,0,1); }
 .pose60 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.028,0, 0,0,1,0, 0,0,0,1); }
 
-.pose62 { transform: translateZ(-85.2975vh) matrix3d(1,0,0,0, 0,1,0.042,0, 0,0,1,0, 0,0,0,1); }
-.pose62 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.042,0, 0,0,1,0, 0,0,0,1); }
-
 .pose64 { transform: translateZ(-88.64vh) matrix3d(1,0,0,0, 0,1,0.056,0, 0,0,1,0, 0,0,0,1); }
 .pose64 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.056,0, 0,0,1,0, 0,0,0,1); }
 
@@ -635,9 +598,6 @@ footer > span { font-size: 12px; }
 
 .pose68 { transform: translateZ(-95.91vh) matrix3d(1,0,0,0, 0,1,0.084,0, 0,0,1,0, 0,0,0,1); }
 .pose68 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.084,0, 0,0,1,0, 0,0,0,1); }
-
-.pose70 { transform: translateZ(-99.8375vh) matrix3d(1,0,0,0, 0,1,0.098,0, 0,0,1,0, 0,0,0,1); }
-.pose70 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.098,0, 0,0,1,0, 0,0,0,1); }
 
 .pose71 { transform: translateZ(-101.874375vh) matrix3d(1,0,0,0, 0,1,0.105,0, 0,0,1,0, 0,0,0,1); }
 .pose71 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.105,0, 0,0,1,0, 0,0,0,1); }
@@ -651,17 +611,11 @@ footer > span { font-size: 12px; }
 .pose76 { transform: translateZ(-98.79vh) matrix3d(1,0,0,0, 0,1,0.14,0, 0,0,1,0, 0,0,0,1); }
 .pose76 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.14,0, 0,0,1,0, 0,0,0,1); }
 
-.pose78 { transform: translateZ(-102.0975vh) matrix3d(1,0,0,0, 0,1,0.154,0, 0,0,1,0, 0,0,0,1); }
-.pose78 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.154,0, 0,0,1,0, 0,0,0,1); }
-
 .pose80 { transform: translateZ(-105.6vh) matrix3d(1,0,0,0, 0,1,0.168,0, 0,0,1,0, 0,0,0,1); }
 .pose80 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.168,0, 0,0,1,0, 0,0,0,1); }
 
 .pose82 { transform: translateZ(-109.2975vh) matrix3d(1,0,0,0, 0,1,0.182,0, 0,0,1,0, 0,0,0,1); }
 .pose82 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.182,0, 0,0,1,0, 0,0,0,1); }
-
-.pose84 { transform: translateZ(-113.19vh) matrix3d(1,0,0,0, 0,1,0.196,0, 0,0,1,0, 0,0,0,1); }
-.pose84 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.196,0, 0,0,1,0, 0,0,0,1); }
 
 .pose85 { transform: translateZ(-115.209375vh) matrix3d(1,0,0,0, 0,1,0.203,0, 0,0,1,0, 0,0,0,1); }
 .pose85 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.203,0, 0,0,1,0, 0,0,0,1); }
@@ -672,14 +626,8 @@ footer > span { font-size: 12px; }
 .pose88 { transform: translateZ(-99.16vh) matrix3d(1,0,0,0, 0,1,0.224,0, 0,0,1,0, 0,0,0,1); }
 .pose88 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.224,0, 0,0,1,0, 0,0,0,1); }
 
-.pose90 { transform: translateZ(-102.2375vh) matrix3d(1,0,0,0, 0,1,0.238,0, 0,0,1,0, 0,0,0,1); }
-.pose90 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.238,0, 0,0,1,0, 0,0,0,1); }
-
 .pose92 { transform: translateZ(-105.51vh) matrix3d(1,0,0,0, 0,1,0.252,0, 0,0,1,0, 0,0,0,1); }
 .pose92 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.252,0, 0,0,1,0, 0,0,0,1); }
-
-.pose94 { transform: translateZ(-108.9775vh) matrix3d(1,0,0,0, 0,1,0.266,0, 0,0,1,0, 0,0,0,1); }
-.pose94 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.266,0, 0,0,1,0, 0,0,0,1); }
 
 .pose96 { transform: translateZ(-112.64vh) matrix3d(1,0,0,0, 0,1,0.28,0, 0,0,1,0, 0,0,0,1); }
 .pose96 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.28,0, 0,0,1,0, 0,0,0,1); }
@@ -729,6 +677,11 @@ footer > span { font-size: 12px; }
 .pose112 { transform: translateZ(-109.76vh) matrix3d(1,0,0,0, 0,1,0.392,0, 0,0,1,0, 0,0,0,1); }
 .pose112 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.392,0, 0,0,1,0, 0,0,0,1); }
 
+.tile0of2 .filmstill::before, .tile0of2 .cookstill::before { background-position: 0% center; }
+.tile1of2 .filmstill::before, .tile1of2 .cookstill::before { background-position: 100% center; }
+.tile0of3 .filmstill::before, .tile0of3 .cookstill::before { background-position: 0% center; }
+.tile1of3 .filmstill::before, .tile1of3 .cookstill::before { background-position: 50% center; }
+.tile2of3 .filmstill::before, .tile2of3 .cookstill::before { background-position: 100% center; }
 .tile0of4 .filmstill::before, .tile0of4 .cookstill::before { background-position: 0% center; }
 .tile1of4 .filmstill::before, .tile1of4 .cookstill::before { background-position: 33.333333% center; }
 .tile2of4 .filmstill::before, .tile2of4 .cookstill::before { background-position: 66.666667% center; }
@@ -738,12 +691,6 @@ footer > span { font-size: 12px; }
 .tile2of5 .filmstill::before, .tile2of5 .cookstill::before { background-position: 50% center; }
 .tile3of5 .filmstill::before, .tile3of5 .cookstill::before { background-position: 75% center; }
 .tile4of5 .filmstill::before, .tile4of5 .cookstill::before { background-position: 100% center; }
-.tile0of6 .filmstill::before, .tile0of6 .cookstill::before { background-position: 0% center; }
-.tile1of6 .filmstill::before, .tile1of6 .cookstill::before { background-position: 20% center; }
-.tile2of6 .filmstill::before, .tile2of6 .cookstill::before { background-position: 40% center; }
-.tile3of6 .filmstill::before, .tile3of6 .cookstill::before { background-position: 60% center; }
-.tile4of6 .filmstill::before, .tile4of6 .cookstill::before { background-position: 80% center; }
-.tile5of6 .filmstill::before, .tile5of6 .cookstill::before { background-position: 100% center; }
 .tile0of7 .filmstill::before, .tile0of7 .cookstill::before { background-position: 0% center; }
 .tile1of7 .filmstill::before, .tile1of7 .cookstill::before { background-position: 16.666667% center; }
 .tile2of7 .filmstill::before, .tile2of7 .cookstill::before { background-position: 33.333333% center; }
@@ -760,21 +707,21 @@ footer > span { font-size: 12px; }
 .tile6of8 .filmstill::before, .tile6of8 .cookstill::before { background-position: 85.714286% center; }
 .tile7of8 .filmstill::before, .tile7of8 .cookstill::before { background-position: 100% center; }
 
-.group0 .filmstill::before { background-image: url("img/story/roll0.webp?v=25"); background-size: 400% 100%; border-width: 0 10.526316vh 0 0; }
+.group0 .filmstill::before { background-image: url("img/story/roll0.webp?v=26"); background-size: 200% 100%; border-width: 0 10.526316vh 0 0; }
 .pose0 .filmstill::before { clip-path: polygon(0 1.8%, 45% 0, 100% 0, 100% 100%, 0 100%); }
-.group1 .filmstill::before { background-image: url("img/story/roll1.webp?v=25"); background-size: 400% 100%; border-width: 0 10.263158vh 0 27.368421vh; }
-.group2 .filmstill::before { background-image: url("img/story/roll2.webp?v=25"); background-size: 400% 100%; border-width: 0 10.263158vh 0 26.842105vh; }
-.group3 .filmstill::before { background-image: url("img/story/roll3.webp?v=25"); background-size: 400% 100%; border-width: 0 10.789474vh 0 27.368421vh; }
-.group4 .filmstill::before { background-image: url("img/story/roll4.webp?v=25"); background-size: 400% 100%; border-width: 0 10.526316vh 0 27.368421vh; }
-.group5 .filmstill::before { background-image: url("img/story/roll5.webp?v=25"); background-size: 400% 100%; border-width: 0 10.263158vh 0 23.684211vh; }
-.group6 .filmstill::before { background-image: url("img/story/roll6.webp?v=25"); background-size: 500% 100%; border-width: 0 17.368421vh 20.789474vh 24.736842vh; }
-.group7 .filmstill::before { background-image: url("img/story/roll7.webp?v=25"); background-size: 500% 100%; border-width: 4.210526vh 21.578947vh 18.947368vh 25.789474vh; }
-.group8 .filmstill::before { background-image: url("img/story/roll8.webp?v=25"); background-size: 500% 100%; border-width: 4.736842vh 20.526316vh 8.684211vh 25.789474vh; }
-.group9 .filmstill::before { background-image: url("img/story/roll9.webp?v=25"); background-size: 400% 100%; border-width: 12.105263vh 14.736842vh 7.631579vh 6.842105vh; }
-.group10 .filmstill::before { background-image: url("img/story/roll10.webp?v=25"); background-size: 500% 100%; border-width: 15.263158vh 17.105263vh 7.894737vh 6.315789vh; }
-.group11 .filmstill::before { background-image: url("img/story/roll11.webp?v=25"); background-size: 400% 100%; border-width: 15.263158vh 19.473684vh 10.526316vh 5.789474vh; }
-.group12 .filmstill::before { background-image: url("img/story/roll12.webp?v=25"); background-size: 700% 100%; border-width: 15.263158vh 20.263158vh 11.052632vh 6.052632vh; }
-.group13 .filmstill::before { background-image: url("img/story/roll13.webp?v=25"); background-size: 800% 100%; border-width: 15.263158vh 20.263158vh 11.052632vh 5.789474vh; }
+.group1 .filmstill::before { background-image: url("img/story/roll1.webp?v=26"); background-size: 300% 100%; border-width: 0 10.263158vh 0 27.368421vh; }
+.group2 .filmstill::before { background-image: url("img/story/roll2.webp?v=26"); background-size: 200% 100%; border-width: 0 10.263158vh 0 26.842105vh; }
+.group3 .filmstill::before { background-image: url("img/story/roll3.webp?v=26"); background-size: 300% 100%; border-width: 0 10.789474vh 0 27.368421vh; }
+.group4 .filmstill::before { background-image: url("img/story/roll4.webp?v=26"); background-size: 200% 100%; border-width: 0 10.526316vh 0 27.368421vh; }
+.group5 .filmstill::before { background-image: url("img/story/roll5.webp?v=26"); background-size: 300% 100%; border-width: 0 10.263158vh 0 23.684211vh; }
+.group6 .filmstill::before { background-image: url("img/story/roll6.webp?v=26"); background-size: 300% 100%; border-width: 0 17.368421vh 20.789474vh 24.736842vh; }
+.group7 .filmstill::before { background-image: url("img/story/roll7.webp?v=26"); background-size: 400% 100%; border-width: 4.210526vh 21.578947vh 18.947368vh 25.789474vh; }
+.group8 .filmstill::before { background-image: url("img/story/roll8.webp?v=26"); background-size: 400% 100%; border-width: 4.736842vh 20.526316vh 8.684211vh 25.789474vh; }
+.group9 .filmstill::before { background-image: url("img/story/roll9.webp?v=26"); background-size: 300% 100%; border-width: 12.105263vh 14.736842vh 7.631579vh 6.842105vh; }
+.group10 .filmstill::before { background-image: url("img/story/roll10.webp?v=26"); background-size: 400% 100%; border-width: 15.263158vh 17.105263vh 7.894737vh 6.315789vh; }
+.group11 .filmstill::before { background-image: url("img/story/roll11.webp?v=26"); background-size: 200% 100%; border-width: 15.263158vh 19.473684vh 10.526316vh 5.789474vh; }
+.group12 .filmstill::before { background-image: url("img/story/roll12.webp?v=26"); background-size: 700% 100%; border-width: 15.263158vh 20.263158vh 11.052632vh 6.052632vh; }
+.group13 .filmstill::before { background-image: url("img/story/roll13.webp?v=26"); background-size: 800% 100%; border-width: 15.263158vh 20.263158vh 11.052632vh 5.789474vh; }
 .group14 .filmstill::before {
     background-image: url("img/topshrimpfive.webp?v=4");
     background-size: 75.24% 75.24%;
@@ -782,27 +729,28 @@ footer > span { font-size: 12px; }
 }
 
 @media (max-aspect-ratio: 1/1) {
-    .filmstill { width: 100%; margin-left: 0; background: #fff; }
+    .filmpose { width: 100%; left: 0; }
+    .filmstill { background: #fff4df; }
     .filmstill::before {
         left: 0;
         top: calc(60vh - 50vw);
         width: 100vw;
         height: 100vw;
     }
-    .group0 .filmstill::before { background-image: url("img/story/pocket0.webp?v=25"); border-width: 0 10vw 0 0; }
-    .group1 .filmstill::before { background-image: url("img/story/pocket1.webp?v=25"); border-width: 0 10vw 0 26.818182vw; }
-    .group2 .filmstill::before { background-image: url("img/story/pocket2.webp?v=25"); border-width: 0 10vw 0 26.363636vw; }
-    .group3 .filmstill::before { background-image: url("img/story/pocket3.webp?v=25"); border-width: 0 10vw 0 26.363636vw; }
-    .group4 .filmstill::before { background-image: url("img/story/pocket4.webp?v=25"); border-width: 0 10vw 0 26.363636vw; }
-    .group5 .filmstill::before { background-image: url("img/story/pocket5.webp?v=25"); border-width: 0 10vw 0 23.181818vw; }
-    .group6 .filmstill::before { background-image: url("img/story/pocket6.webp?v=25"); border-width: 0 17.272727vw 20vw 24.090909vw; }
-    .group7 .filmstill::before { background-image: url("img/story/pocket7.webp?v=25"); border-width: 3.636364vw 20.909091vw 18.636364vw 25.454545vw; }
-    .group8 .filmstill::before { background-image: url("img/story/pocket8.webp?v=25"); border-width: 4.090909vw 20vw 8.181818vw 25.454545vw; }
-    .group9 .filmstill::before { background-image: url("img/story/pocket9.webp?v=25"); border-width: 11.363636vw 13.636364vw 6.363636vw 6.363636vw; }
-    .group10 .filmstill::before { background-image: url("img/story/pocket10.webp?v=25"); border-width: 14.545455vw 16.363636vw 7.727273vw 5.454545vw; }
-    .group11 .filmstill::before { background-image: url("img/story/pocket11.webp?v=25"); border-width: 14.545455vw 19.090909vw 10vw 5.454545vw; }
-    .group12 .filmstill::before { background-image: url("img/story/pocket12.webp?v=25"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
-    .group13 .filmstill::before { background-image: url("img/story/pocket13.webp?v=25"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
+    .group0 .filmstill::before { background-image: url("img/story/pocket0.webp?v=26"); border-width: 0 10vw 0 0; }
+    .group1 .filmstill::before { background-image: url("img/story/pocket1.webp?v=26"); border-width: 0 10vw 0 26.818182vw; }
+    .group2 .filmstill::before { background-image: url("img/story/pocket2.webp?v=26"); border-width: 0 10vw 0 26.363636vw; }
+    .group3 .filmstill::before { background-image: url("img/story/pocket3.webp?v=26"); border-width: 0 10vw 0 26.363636vw; }
+    .group4 .filmstill::before { background-image: url("img/story/pocket4.webp?v=26"); border-width: 0 10vw 0 26.363636vw; }
+    .group5 .filmstill::before { background-image: url("img/story/pocket5.webp?v=26"); border-width: 0 10vw 0 23.181818vw; }
+    .group6 .filmstill::before { background-image: url("img/story/pocket6.webp?v=26"); border-width: 0 17.272727vw 20vw 24.090909vw; }
+    .group7 .filmstill::before { background-image: url("img/story/pocket7.webp?v=26"); border-width: 3.636364vw 20.909091vw 18.636364vw 25.454545vw; }
+    .group8 .filmstill::before { background-image: url("img/story/pocket8.webp?v=26"); border-width: 4.090909vw 20vw 8.181818vw 25.454545vw; }
+    .group9 .filmstill::before { background-image: url("img/story/pocket9.webp?v=26"); border-width: 11.363636vw 13.636364vw 6.363636vw 6.363636vw; }
+    .group10 .filmstill::before { background-image: url("img/story/pocket10.webp?v=26"); border-width: 14.545455vw 16.363636vw 7.727273vw 5.454545vw; }
+    .group11 .filmstill::before { background-image: url("img/story/pocket11.webp?v=26"); border-width: 14.545455vw 19.090909vw 10vw 5.454545vw; }
+    .group12 .filmstill::before { background-image: url("img/story/pocket12.webp?v=26"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
+    .group13 .filmstill::before { background-image: url("img/story/pocket13.webp?v=26"); border-width: 14.545455vw 19.545455vw 10.454545vw 5.454545vw; }
     .group14 .filmstill::before { background-image: url("img/topshrimpfive720.webp?v=4"); }
 }
 
@@ -2555,7 +2503,7 @@ footer > span { font-size: 12px; }
         background: url("img/topshrimpfive.webp?v=4") center / contain no-repeat;
     }
     
-    .storyrest a {display: block; text-align: center; color: #a70b48; font-weight: bold;}
+    .storyrest a {display: block; pointer-events: auto; text-align: center; color: #a70b48; font-weight: bold;}
 
     .truckgame .utensil > img {
         transition: none;
@@ -3795,34 +3743,15 @@ footer > span { font-size: 12px; }
     font-weight: 800;
     letter-spacing: .11em;
 }
-.copyphase1 { transform: translateZ(-0.082vh) matrix3d(1,0,0,0, 0,1,0.01,0, 0,0,1,0, 0,0,0,1); }
-.copyphase1 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.01,0, 0,0,1,0, 0,0,0,1); }
-.copyphase2 { transform: translateZ(-0.246vh) matrix3d(1,0,0,0, 0,1,0.02,0, 0,0,1,0, 0,0,0,1); }
-.copyphase2 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.02,0, 0,0,1,0, 0,0,0,1); }
-.copyphase3 { transform: translateZ(-1.353vh) matrix3d(1,0,0,0, 0,1,0.03,0, 0,0,1,0, 0,0,0,1); }
-.copyphase3 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.03,0, 0,0,1,0, 0,0,0,1); }
-.copyphase4 { transform: translateZ(-2.542vh) matrix3d(1,0,0,0, 0,1,0.04,0, 0,0,1,0, 0,0,0,1); }
-.copyphase4 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.04,0, 0,0,1,0, 0,0,0,1); }
-.copyphase5 { transform: translateZ(-3.813vh) matrix3d(1,0,0,0, 0,1,0.05,0, 0,0,1,0, 0,0,0,1); }
-.copyphase5 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.05,0, 0,0,1,0, 0,0,0,1); }
-.copyphase6 { transform: translateZ(-6.068vh) matrix3d(1,0,0,0, 0,1,0.06,0, 0,0,1,0, 0,0,0,1); }
-.copyphase6 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.06,0, 0,0,1,0, 0,0,0,1); }
-.copyphase7 { transform: translateZ(-8.405vh) matrix3d(1,0,0,0, 0,1,0.07,0, 0,0,1,0, 0,0,0,1); }
-.copyphase7 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.07,0, 0,0,1,0, 0,0,0,1); }
-.copyphase8 { transform: translateZ(-10.824vh) matrix3d(1,0,0,0, 0,1,0.08,0, 0,0,1,0, 0,0,0,1); }
-.copyphase8 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.08,0, 0,0,1,0, 0,0,0,1); }
-.copyphase9 { transform: translateZ(-14.227vh) matrix3d(1,0,0,0, 0,1,0.09,0, 0,0,1,0, 0,0,0,1); }
-.copyphase9 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.09,0, 0,0,1,0, 0,0,0,1); }
-.copyphase10 { transform: translateZ(-17.712vh) matrix3d(1,0,0,0, 0,1,0.10,0, 0,0,1,0, 0,0,0,1); }
-.copyphase10 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.10,0, 0,0,1,0, 0,0,0,1); }
-.copyphase11 { transform: translateZ(-21.279vh) matrix3d(1,0,0,0, 0,1,0.11,0, 0,0,1,0, 0,0,0,1); }
-.copyphase11 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.11,0, 0,0,1,0, 0,0,0,1); }
 
-.copyrise .captionbody > span { transform: translateY(4px); opacity: .88; }
-.copyrise h3 { transform: translateY(15px); opacity: .83; }
-.copyrise p { transform: translateY(23px); opacity: .73; }
-.copynear h3 { transform: translateY(5px); opacity: .95; }
-.copynear p { transform: translateY(10px); opacity: .88; }
+.copyphase2 { transform: translateZ(0.000000vh) matrix3d(1,0,0,0, 0,1,0.00,0, 0,0,1,0, 0,0,0,1); }
+.copyphase2 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.00,0, 0,0,1,0, 0,0,0,1); }
+.copyphase5 { transform: translateZ(-3.444000vh) matrix3d(1,0,0,0, 0,1,0.03,0, 0,0,1,0, 0,0,0,1); }
+.copyphase5 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.03,0, 0,0,1,0, 0,0,0,1); }
+.copyphase8 { transform: translateZ(-10.332000vh) matrix3d(1,0,0,0, 0,1,0.06,0, 0,0,1,0, 0,0,0,1); }
+.copyphase8 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.06,0, 0,0,1,0, 0,0,0,1); }
+.copyphase11 { transform: translateZ(-20.664000vh) matrix3d(1,0,0,0, 0,1,0.09,0, 0,0,1,0, 0,0,0,1); }
+.copyphase11 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.09,0, 0,0,1,0, 0,0,0,1); }
 
 .processcopy h3 {
     margin: 11px 0;
@@ -3845,9 +3774,9 @@ footer > span { font-size: 12px; }
 .cookcell {
     position: absolute;
     top: 0;
-    right: 0;
+    right: 4%;
     bottom: 0;
-    left: 0;
+    width: 106vh;
     transform-origin: 0 0;
     transform-style: preserve-3d;
 }
@@ -3862,29 +3791,33 @@ footer > span { font-size: 12px; }
     content: "";
     position: absolute;
     top: 16px;
-    right: 4%;
-    width: 106vh;
+    right: 0;
+    width: 100%;
     height: 69.736842vh;
     background-color: #eeafc8;
     background-repeat: no-repeat;
 }
-.cookstill::after {
+.processcopy::after {
     content: "";
     position: absolute;
     top: 0;
-    left: 6%;
-    right: 6%;
+    left: 1vw;
+    width: 88vw;
     height: 5px;
     border-radius: 4px;
     background-color: #d388ab;
     background-image: linear-gradient(#8c2352, #8c2352);
-    background-size: 0 100%;
+    background-size: 25% 100%;
     background-repeat: no-repeat;
 }
+.copyphase5 .processcopy::after { background-size: 50% 100%; }
+.copyphase8 .processcopy::after { background-size: 75% 100%; }
+.copyphase11 .processcopy::after { background-size: 100% 100%; }
 .cookstatic { display: none; }
 
 @media (max-aspect-ratio: 3/2) {
-    .cookstill::before { width: 73vw; height: 48.026316vw; right: 3%; }
+    .cookcell { width: 73vw; right: 3%; }
+    .cookstill::before { height: 48.026316vw; }
 }
 @media (max-width: 800px) and (max-aspect-ratio: 1/1) {
     .cooksequence { padding-top: 58px; }
@@ -3892,8 +3825,9 @@ footer > span { font-size: 12px; }
     .cookstory { padding: 0 6%; }
     .cookchapters { width: 100%; }
     .cookstill { top: 58px; height: calc(65.789474vw + 16px); }
-    .cookstill::before { top: 10px; width: 100vw; height: 65.789474vw; right: 0; }
-    .cookstill::after { height: 4px; }
+    .cookcell { width: 100vw; right: 0; }
+    .cookstill::before { top: 10px; height: 65.789474vw; }
+    .processcopy::after { height: 4px; left: 0; }
     .cookanchor { top: 22px; }
     .cookchapter { bottom: 166px; }
     .processcopy { top: 58px; height: calc(65.789474vw + 16px); }
@@ -3913,119 +3847,88 @@ footer > span { font-size: 12px; }
         margin: 24px auto;
     }
     .cookstatic img { display: block; width: 100%; height: auto; }
+    .processcopy::after { content: none; }
     .cookchapters { width: 100%; }
     .cookanchor, .cookanchor:last-of-type { top: 0; height: 0; }
-    .cookchapter[aria-hidden="true"] { display: none; }
     .cookchapter, .cookchapter .processcopy { position: static; height: auto; transform: none; }
     .captionbody { position: static; min-height: 0; padding: 12px 0; }
 }
 
 .cookframe0 { transform: translateZ(-0.000vh) matrix3d(1,0,0,0, 0,1,-0.275,0, 0,0,1,0, 0,0,0,1); }
 .cookframe0 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.275,0, 0,0,1,0, 0,0,0,1); }
-.cookframe0 .cookstill::after { background-size: 0.0000% 100%; }
 .cookframe2 { transform: translateZ(-0.164vh) matrix3d(1,0,0,0, 0,1,-0.255,0, 0,0,1,0, 0,0,0,1); }
 .cookframe2 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.255,0, 0,0,1,0, 0,0,0,1); }
-.cookframe2 .cookstill::after { background-size: 3.6364% 100%; }
 .cookframe4 { transform: translateZ(-0.656vh) matrix3d(1,0,0,0, 0,1,-0.235,0, 0,0,1,0, 0,0,0,1); }
 .cookframe4 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.235,0, 0,0,1,0, 0,0,0,1); }
-.cookframe4 .cookstill::after { background-size: 7.2727% 100%; }
 .cookframe6 { transform: translateZ(-1.476vh) matrix3d(1,0,0,0, 0,1,-0.215,0, 0,0,1,0, 0,0,0,1); }
 .cookframe6 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.215,0, 0,0,1,0, 0,0,0,1); }
-.cookframe6 .cookstill::after { background-size: 10.9091% 100%; }
 .cookframe8 { transform: translateZ(-2.624vh) matrix3d(1,0,0,0, 0,1,-0.195,0, 0,0,1,0, 0,0,0,1); }
 .cookframe8 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.195,0, 0,0,1,0, 0,0,0,1); }
-.cookframe8 .cookstill::after { background-size: 14.5455% 100%; }
-.cookframe10 { transform: translateZ(-4.100vh) matrix3d(1,0,0,0, 0,1,-0.175,0, 0,0,1,0, 0,0,0,1); }
-.cookframe10 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.175,0, 0,0,1,0, 0,0,0,1); }
-.cookframe10 .cookstill::after { background-size: 18.1818% 100%; }
 .cookframe12 { transform: translateZ(-5.904vh) matrix3d(1,0,0,0, 0,1,-0.155,0, 0,0,1,0, 0,0,0,1); }
 .cookframe12 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.155,0, 0,0,1,0, 0,0,0,1); }
-.cookframe12 .cookstill::after { background-size: 21.8182% 100%; }
 .cookframe13 { transform: translateZ(-6.929vh) matrix3d(1,0,0,0, 0,1,-0.145,0, 0,0,1,0, 0,0,0,1); }
 .cookframe13 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.145,0, 0,0,1,0, 0,0,0,1); }
-.cookframe13 .cookstill::after { background-size: 23.6364% 100%; }
 .cookframe14 { transform: translateZ(-8.036vh) matrix3d(1,0,0,0, 0,1,-0.135,0, 0,0,1,0, 0,0,0,1); }
 .cookframe14 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.135,0, 0,0,1,0, 0,0,0,1); }
-.cookframe14 .cookstill::after { background-size: 25.4545% 100%; }
 .cookframe16 { transform: translateZ(-10.496vh) matrix3d(1,0,0,0, 0,1,-0.115,0, 0,0,1,0, 0,0,0,1); }
 .cookframe16 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.115,0, 0,0,1,0, 0,0,0,1); }
-.cookframe16 .cookstill::after { background-size: 29.0909% 100%; }
 .cookframe18 { transform: translateZ(-13.284vh) matrix3d(1,0,0,0, 0,1,-0.095,0, 0,0,1,0, 0,0,0,1); }
 .cookframe18 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.095,0, 0,0,1,0, 0,0,0,1); }
-.cookframe18 .cookstill::after { background-size: 32.7273% 100%; }
 .cookframe20 { transform: translateZ(-16.400vh) matrix3d(1,0,0,0, 0,1,-0.075,0, 0,0,1,0, 0,0,0,1); }
 .cookframe20 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.075,0, 0,0,1,0, 0,0,0,1); }
-.cookframe20 .cookstill::after { background-size: 36.3636% 100%; }
-.cookframe22 { transform: translateZ(-19.844vh) matrix3d(1,0,0,0, 0,1,-0.055,0, 0,0,1,0, 0,0,0,1); }
-.cookframe22 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.055,0, 0,0,1,0, 0,0,0,1); }
-.cookframe22 .cookstill::after { background-size: 40.0000% 100%; }
 .cookframe24 { transform: translateZ(-23.616vh) matrix3d(1,0,0,0, 0,1,-0.035,0, 0,0,1,0, 0,0,0,1); }
 .cookframe24 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.035,0, 0,0,1,0, 0,0,0,1); }
-.cookframe24 .cookstill::after { background-size: 43.6364% 100%; }
 .cookframe26 { transform: translateZ(-27.716vh) matrix3d(1,0,0,0, 0,1,-0.015,0, 0,0,1,0, 0,0,0,1); }
 .cookframe26 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.015,0, 0,0,1,0, 0,0,0,1); }
-.cookframe26 .cookstill::after { background-size: 47.2727% 100%; }
 .cookframe27 { transform: translateZ(-29.889vh) matrix3d(1,0,0,0, 0,1,-0.005,0, 0,0,1,0, 0,0,0,1); }
 .cookframe27 .cookstill { transform: matrix3d(1,0,0,0, 0,1,0.005,0, 0,0,1,0, 0,0,0,1); }
-.cookframe27 .cookstill::after { background-size: 49.0909% 100%; }
 .cookframe28 { transform: translateZ(-32.144vh) matrix3d(1,0,0,0, 0,1,0.005,0, 0,0,1,0, 0,0,0,1); }
 .cookframe28 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.005,0, 0,0,1,0, 0,0,0,1); }
-.cookframe28 .cookstill::after { background-size: 50.9091% 100%; }
 .cookframe30 { transform: translateZ(-36.900vh) matrix3d(1,0,0,0, 0,1,0.025,0, 0,0,1,0, 0,0,0,1); }
 .cookframe30 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.025,0, 0,0,1,0, 0,0,0,1); }
-.cookframe30 .cookstill::after { background-size: 54.5455% 100%; }
 .cookframe32 { transform: translateZ(-41.984vh) matrix3d(1,0,0,0, 0,1,0.045,0, 0,0,1,0, 0,0,0,1); }
 .cookframe32 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.045,0, 0,0,1,0, 0,0,0,1); }
-.cookframe32 .cookstill::after { background-size: 58.1818% 100%; }
 .cookframe34 { transform: translateZ(-47.396vh) matrix3d(1,0,0,0, 0,1,0.065,0, 0,0,1,0, 0,0,0,1); }
 .cookframe34 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.065,0, 0,0,1,0, 0,0,0,1); }
-.cookframe34 .cookstill::after { background-size: 61.8182% 100%; }
 .cookframe36 { transform: translateZ(-53.136vh) matrix3d(1,0,0,0, 0,1,0.085,0, 0,0,1,0, 0,0,0,1); }
 .cookframe36 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.085,0, 0,0,1,0, 0,0,0,1); }
-.cookframe36 .cookstill::after { background-size: 65.4545% 100%; }
-.cookframe38 { transform: translateZ(-59.204vh) matrix3d(1,0,0,0, 0,1,0.105,0, 0,0,1,0, 0,0,0,1); }
-.cookframe38 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.105,0, 0,0,1,0, 0,0,0,1); }
-.cookframe38 .cookstill::after { background-size: 69.0909% 100%; }
 .cookframe40 { transform: translateZ(-65.600vh) matrix3d(1,0,0,0, 0,1,0.125,0, 0,0,1,0, 0,0,0,1); }
 .cookframe40 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.125,0, 0,0,1,0, 0,0,0,1); }
-.cookframe40 .cookstill::after { background-size: 72.7273% 100%; }
 .cookframe41 { transform: translateZ(-68.921vh) matrix3d(1,0,0,0, 0,1,0.135,0, 0,0,1,0, 0,0,0,1); }
 .cookframe41 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.135,0, 0,0,1,0, 0,0,0,1); }
-.cookframe41 .cookstill::after { background-size: 74.5455% 100%; }
 .cookframe42 { transform: translateZ(-72.324vh) matrix3d(1,0,0,0, 0,1,0.145,0, 0,0,1,0, 0,0,0,1); }
 .cookframe42 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.145,0, 0,0,1,0, 0,0,0,1); }
-.cookframe42 .cookstill::after { background-size: 76.3636% 100%; }
 .cookframe44 { transform: translateZ(-79.376vh) matrix3d(1,0,0,0, 0,1,0.165,0, 0,0,1,0, 0,0,0,1); }
 .cookframe44 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.165,0, 0,0,1,0, 0,0,0,1); }
-.cookframe44 .cookstill::after { background-size: 80.0000% 100%; }
 .cookframe46 { transform: translateZ(-86.756vh) matrix3d(1,0,0,0, 0,1,0.185,0, 0,0,1,0, 0,0,0,1); }
 .cookframe46 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.185,0, 0,0,1,0, 0,0,0,1); }
-.cookframe46 .cookstill::after { background-size: 83.6364% 100%; }
 .cookframe48 { transform: translateZ(-94.464vh) matrix3d(1,0,0,0, 0,1,0.205,0, 0,0,1,0, 0,0,0,1); }
 .cookframe48 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.205,0, 0,0,1,0, 0,0,0,1); }
-.cookframe48 .cookstill::after { background-size: 87.2727% 100%; }
-.cookframe50 { transform: translateZ(-102.500vh) matrix3d(1,0,0,0, 0,1,0.225,0, 0,0,1,0, 0,0,0,1); }
-.cookframe50 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.225,0, 0,0,1,0, 0,0,0,1); }
-.cookframe50 .cookstill::after { background-size: 90.9091% 100%; }
 .cookframe52 { transform: translateZ(-110.864vh) matrix3d(1,0,0,0, 0,1,0.245,0, 0,0,1,0, 0,0,0,1); }
 .cookframe52 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.245,0, 0,0,1,0, 0,0,0,1); }
-.cookframe52 .cookstill::after { background-size: 94.5455% 100%; }
 .cookframe53 { transform: translateZ(-115.169vh) matrix3d(1,0,0,0, 0,1,0.255,0, 0,0,1,0, 0,0,0,1); }
 .cookframe53 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.255,0, 0,0,1,0, 0,0,0,1); }
-.cookframe53 .cookstill::after { background-size: 96.3636% 100%; }
 .cookframe54 { transform: translateZ(-119.556vh) matrix3d(1,0,0,0, 0,1,0.265,0, 0,0,1,0, 0,0,0,1); }
 .cookframe54 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.265,0, 0,0,1,0, 0,0,0,1); }
-.cookframe54 .cookstill::after { background-size: 98.1818% 100%; }
 .cookframe55 { transform: translateZ(-124.025vh) matrix3d(1,0,0,0, 0,1,0.275,0, 0,0,1,0, 0,0,0,1); }
 .cookframe55 .cookstill { transform: matrix3d(1,0,0,0, 0,1,-0.275,0, 0,0,1,0, 0,0,0,1); }
-.cookframe55 .cookstill::after { background-size: 100.0000% 100%; }
-.cookreel0 .cookstill::before { background-image: url("img/process/cook0.webp?v=24"); background-size: 400% 100%; }
-.cookreel1 .cookstill::before { background-image: url("img/process/cook1.webp?v=24"); background-size: 500% 100%; }
-.cookreel2 .cookstill::before { background-image: url("img/process/cook2.webp?v=24"); background-size: 400% 100%; }
-.cookreel3 .cookstill::before { background-image: url("img/process/cook3.webp?v=24"); background-size: 500% 100%; }
-.cookreel4 .cookstill::before { background-image: url("img/process/cook4.webp?v=24"); background-size: 400% 100%; }
-.cookreel5 .cookstill::before { background-image: url("img/process/cook5.webp?v=24"); background-size: 500% 100%; }
-.cookreel6 .cookstill::before { background-image: url("img/process/cook6.webp?v=24"); background-size: 600% 100%; }
+.cookreel0 .cookstill::before { background-image: url("img/process/cook0.webp?v=25"); background-size: 400% 100%; }
+.cookreel1 .cookstill::before { background-image: url("img/process/cook1.webp?v=25"); background-size: 400% 100%; }
+.cookreel2 .cookstill::before { background-image: url("img/process/cook2.webp?v=25"); background-size: 300% 100%; }
+.cookreel3 .cookstill::before { background-image: url("img/process/cook3.webp?v=25"); background-size: 500% 100%; }
+.cookreel4 .cookstill::before { background-image: url("img/process/cook4.webp?v=25"); background-size: 300% 100%; }
+.cookreel5 .cookstill::before { background-image: url("img/process/cook5.webp?v=25"); background-size: 500% 100%; }
+.cookreel6 .cookstill::before { background-image: url("img/process/cook6.webp?v=25"); background-size: 500% 100%; }
+
+@media (max-width: 800px) and (max-aspect-ratio: 1/1) {
+    .cookreel0 .cookstill::before { background-image: url("img/process/cooksmall0.webp"); }
+    .cookreel1 .cookstill::before { background-image: url("img/process/cooksmall1.webp"); }
+    .cookreel2 .cookstill::before { background-image: url("img/process/cooksmall2.webp"); }
+    .cookreel3 .cookstill::before { background-image: url("img/process/cooksmall3.webp"); }
+    .cookreel4 .cookstill::before { background-image: url("img/process/cooksmall4.webp"); }
+    .cookreel5 .cookstill::before { background-image: url("img/process/cooksmall5.webp"); }
+    .cookreel6 .cookstill::before { background-image: url("img/process/cooksmall6.webp"); }
+}
 
 .flavortaste {
     min-height: 100vh;
