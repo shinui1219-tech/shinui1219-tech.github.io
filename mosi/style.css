@@ -159,6 +159,7 @@ header a:focus, footer a:focus, .trucklink:focus, .nextlinks a:focus,
 }
 
 .herocopy > span {
+    display: block;
     font-size: 18px;
     line-height: 1.65;
 }
@@ -628,6 +629,8 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     display: block;
 }
 .copytravel { display: none; }
+.storylead .copyline { display: inline-block; }
+.introsentence, .introsentence > span { display: block; }
 
 @media screen and (prefers-reduced-motion: no-preference) {
     .copyline {
@@ -655,23 +658,35 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
         transform: scaleY(-2);
         transform-origin: 0 0;
     }
-    .copylead .copyface { top: 78vh; }
-    .copydetail .copyface { top: 68vh; }
+    .copylead .copyface { top: 80vh; }
+    .copyresponse .copyface { top: 76vh; }
+    .copydetail .copytravel {
+        transform: translateY(-33.333333%) matrix(1, 0, .12, -.5, 0, 0);
+        transform-origin: 0 66.666667%;
+    }
+    .copydetail .copyface { top: 68vh; transform: matrix(1, 0, .24, -2, 0, 0); }
+    .footersentence .copyface { top: calc(100vh - 15px); }
+    .footersentence + .footersentence .copyface { top: calc(100vh - 23px); }
     .flavornotes .copyface { top: 79vh; }
     .flavornotes .copydetail .copyface { top: 77vh; }
     .flavorcards .copytravel { height: 200%; transform: translateY(100%) scaleY(-1); }
     .flavorcards .copyface { height: 50%; transform: scaleY(-1); }
+    .flavorcards .copydetail .copytravel {
+        transform: matrix(1, 0, .28, -1, 0, 0);
+        transform-origin: 0 50%;
+    }
+    .flavorcards .copydetail .copyface { transform: matrix(1, 0, .28, -1, 0, 0); }
 
     .windowwords h2 {
-        animation: kitchenprompt .24s cubic-bezier(.2, .75, .32, 1) both;
+        animation: kitchenprompt .28s cubic-bezier(.2, .75, .32, 1) both;
     }
     .windowwords p {
-        animation: kitchenprompt .23s .045s ease-out both;
+        animation: kitchenprompt .26s .095s ease-out both;
     }
 }
 
 @keyframes kitchenprompt {
-    from { opacity: .4; transform: translateY(5px); }
+    from { opacity: .4; transform: translateY(7px); }
     to { opacity: 1; transform: none; }
 }
 
@@ -3514,7 +3529,16 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .heroaccent .heroletter:nth-child(8) { animation-delay: 1.900s; }
 
     .heroart { animation: productenters .58s 2.95s linear backwards; }
-    .herocopy { animation: copyenters .36s 2.38s ease-out both; }
+    .introsentence { overflow: hidden; }
+    .herocopy .introsentence > span {
+        animation: copyenters .29s 2.36s cubic-bezier(.2, .75, .32, 1) both;
+    }
+    .herocopy > span .introsentence > span { animation-delay: 2.47s; }
+    .herocopy > span .introsentence + .introsentence > span { animation-delay: 2.57s; }
+    .productcopy .introsentence > span {
+        animation: copyenters .38s .15s cubic-bezier(.2, .75, .32, 1) both;
+    }
+    .productcopy p:not(.productsubtitle) .introsentence > span { animation-delay: .26s; }
 }
 
 @media (prefers-reduced-motion: no-preference) and (max-width: 800px) {
@@ -3578,7 +3602,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     77%, 100% { transform: none; }
 }
 @keyframes copyenters {
-    from { opacity: 0; transform: translateY(13px); }
+    from { opacity: 0; transform: translateY(.78em); }
     to { opacity: 1; transform: none; }
 }
 .flavorpage > header {
@@ -3645,7 +3669,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .processhead h2 { color: #8b1040; }
 
 .herocopy p, .storycopy h2, .next h2, .productsubtitle, .processhead h2,
-.flavornotes h2, .processcopy h3, .windowwords h2 {
+.flavornotes h2, .captionbody h3, .windowwords h2 {
     font-family: "Apple SD Gothic Neo", "Malgun Gothic", Arial, sans-serif;
     font-weight: 900;
 }
@@ -3714,16 +3738,15 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     position: relative;
     z-index: 2;
     width: 100%;
+    height: 533.2vh;
     transform-style: preserve-3d;
     pointer-events: none;
 }
 .cookanchor {
-    position: relative;
-    top: 12px;
-    display: block;
-    height: 114.8vh;
+    position: absolute;
+    top: 132px;
+    left: 0;
 }
-.cookanchor:last-of-type { height: 188.8vh; }
 .cookchapter {
     position: absolute;
     top: 0;
@@ -3739,13 +3762,48 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     height: 74vh;
     transform-origin: 0 0;
 }
-.captionbody {
+.cookcaptions {
     position: absolute;
-    top: calc(33vh - 36px);
-    right: 75%;
-    left: 0;
-    min-height: 162px;
-    background: #eeafc8;
+    top: 0;
+    bottom: 0;
+    left: 4%;
+    z-index: 3;
+    width: 23%;
+    pointer-events: none;
+}
+.cookcaption {
+    position: relative;
+    height: 114.8vh;
+    padding-top: calc(33vh + 180px);
+}
+.cookcaption:last-child { height: 188.8vh; }
+.captionbody {
+    position: sticky;
+    top: calc(33vh + 32px);
+}
+.captionfollow { margin-top: .28em; }
+
+@media screen and (prefers-reduced-motion: no-preference) {
+    .captionbody .copytravel {
+        top: 0;
+        height: 160%;
+        transform: translateY(62.5%) scaleY(-1.666667);
+    }
+    .captionbody .copyface {
+        height: 62.5%;
+        transform: scaleY(-.6);
+    }
+    .captionstep .copyface { top: calc(33vh + 172px); }
+    .captiontitle .copyface { top: calc(33vh + 180px); }
+    .captionsentence .copytravel, .captionfollow .copytravel {
+        transform: translateY(-37.5%) matrix(1, 0, .37, -1.666667, 0, 0);
+        transform-origin: 0 37.5%;
+    }
+    .captionsentence .copyface, .captionfollow .copyface {
+        transform: matrix(1, 0, .222, -.6, 0, 0);
+    }
+    .captionsentence .copyface { top: calc(33vh + 203px); }
+    .captionfollow .copyface { top: calc(33vh + 208px); }
 }
 .captionbody > span {
     color: #741740;
@@ -3762,14 +3820,14 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .copyphase11 { transform: translateZ(-20.664000vh) matrix3d(1,0,0,0, 0,1,0.09,0, 0,0,1,0, 0,0,0,1); }
 .copyphase11 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.09,0, 0,0,1,0, 0,0,0,1); }
 
-.processcopy h3 {
+.captionbody h3 {
     margin: 11px 0;
     font-size: 44px;
     letter-spacing: -.055em;
     line-height: 1.08;
     word-break: keep-all;
 }
-.processcopy p { margin: 0; font-size: 18px; line-height: 1.6; word-break: keep-all; }
+.captionbody p { margin: 0; font-size: 18px; line-height: 1.6; word-break: keep-all; }
 
 .cooktrack {
     position: absolute;
@@ -3867,6 +3925,8 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .cooksequence { padding-top: 58px; }
     .processnav { height: 58px; }
     .cookstory { padding: 0 6%; }
+    .cookcaptions { left: 6%; width: 88%; }
+    .cookcaption { padding-top: calc(65.789474vw + 229px); }
     .cookstill, .cookmatte i { top: 58px; height: calc(65.789474vw + 16px); }
     .cookmatte i::before { height: calc(100vh + 10px); }
     .cookmatte i::after { top: calc(10px + 65.789474vw); }
@@ -3914,12 +3974,25 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .cooktrack .cookframe54 { height: calc(55.820915vh + 65.789474vw + 16px); }
     .cookimage { top: 10px; height: 65.789474vw; }
     .processcopy::after { height: 4px; left: 0; }
-    .cookanchor { top: 22px; }
     .cookchapter { bottom: 166px; }
     .processcopy { top: 58px; height: calc(65.789474vw + 16px); }
-    .captionbody { top: calc(65.789474vw + 23px); right: 0; min-height: 146px; }
-    .processcopy h3 { font-size: 34px; margin: 9px 0; }
-    .processcopy p { font-size: 16px; }
+    .captionbody { top: calc(65.789474vw + 81px); }
+    .captionbody h3 { font-size: 34px; margin: 9px 0; }
+    .captionbody p { font-size: 16px; }
+}
+@media (min-width: 801px) and (max-width: 1080px) {
+    .cookcaptions { width: 25%; }
+    .captionbody h3 { font-size: 32px; }
+}
+@media screen and (prefers-reduced-motion: no-preference) and (min-width: 801px) and (max-width: 1080px) {
+    .captionsentence .copyface { top: calc(33vh + 191px); }
+    .captionfollow .copyface { top: calc(33vh + 196px); }
+}
+@media screen and (prefers-reduced-motion: no-preference) and (max-width: 800px) and (max-aspect-ratio: 1/1) {
+    .captionstep .copyface { top: calc(65.789474vw + 221px); }
+    .captiontitle .copyface { top: calc(65.789474vw + 229px); }
+    .captionsentence .copyface { top: calc(65.789474vw + 247px); }
+    .captionfollow .copyface { top: calc(65.789474vw + 249px); }
 }
 @media (prefers-reduced-motion: reduce) {
     .cooksequence { padding-top: 0; }
@@ -3934,9 +4007,11 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     }
     .cookstatic img { display: block; width: 100%; height: auto; }
     .processcopy::after { content: none; }
-    .cookanchor, .cookanchor:last-of-type { top: 0; height: 0; }
-    .cookchapter, .cookchapter .processcopy { position: static; height: auto; transform: none; }
-    .captionbody { position: static; min-height: 0; padding: 12px 0; }
+    .cookchapters { display: none; }
+    .cookanchor { top: 0; }
+    .cookcaptions { position: relative; left: auto; width: 100%; }
+    .cookcaption, .cookcaption:last-child { height: auto; padding: 12px 0; }
+    .captionbody { position: static; }
 }
 
 .cookframe0 { top: 0.000000vh; height: 129.058515vh; transform: translateZ(0.00000000vh) matrix3d(1,0,0,0, 0,1,-8.59408112,0, 0,0,1,0, 0,0,0,1); }
