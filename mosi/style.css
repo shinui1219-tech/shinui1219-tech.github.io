@@ -882,6 +882,7 @@ footer > span {
 .cell7 .filmstill::before { background-position: 100% center; }
 
 .group0 .filmstill::before { background-image: url("img/story/roll0.webp?v=2"); border-width: 0 10.526316vh 0 0; }
+.pose0 .filmstill::before { clip-path: polygon(0 1.8%, 45% 0, 100% 0, 100% 100%, 0 100%); }
 .group1 .filmstill::before { background-image: url("img/story/roll1.webp?v=2"); border-width: 0 10.263158vh 0 27.368421vh; }
 .group2 .filmstill::before { background-image: url("img/story/roll2.webp?v=2"); border-width: 0 10.263158vh 0 26.842105vh; }
 .group3 .filmstill::before { background-image: url("img/story/roll3.webp?v=2"); border-width: 0 10.789474vh 0 27.368421vh; }
@@ -3813,21 +3814,11 @@ footer > span {
     pointer-events: none;
 }
 .heroart .heropackage { transform: rotate(11deg); }
-.heroart .herochef {
-    position: absolute;
-    left: -1%;
-    bottom: 0;
-    width: 29%;
-    height: auto;
-    transform: rotate(-7deg);
-    filter: drop-shadow(7px 11px 8px rgba(82, 20, 43, .22));
-}
 @media (prefers-reduced-motion: no-preference) {
     .heroarrive { animation: productenters 1.12s cubic-bezier(.2, .7, .23, 1) both; }
     .hero h1 { animation: titleenters .72s .08s ease-out both; }
     .herocopy { animation: copyenters .62s .25s ease-out both; }
     .heroart { animation: productrest 6s 1.05s ease-in-out infinite; }
-    .heroart .herochef { animation: chefenters .86s .24s cubic-bezier(.2, .72, .26, 1) both; }
 }
 @keyframes productenters {
     from { opacity: 0; transform: translate(8%, 6%) rotate(7deg) scale(.88); }
@@ -3847,12 +3838,6 @@ footer > span {
     39% { transform: translate(-7px, -18px) rotate(-2deg); }
     71% { transform: translate(7px, -5px) rotate(1.6deg); }
 }
-@keyframes chefenters {
-    from { opacity: 0; transform: translate(-22%, 13%) rotate(-16deg); }
-    76% { opacity: 1; transform: translate(1%, -2%) rotate(-3deg); }
-    to { opacity: 1; transform: rotate(-7deg); }
-}
-
 .flavorlead {
     display: grid;
     grid-template-columns: 42% 58%;
@@ -4047,7 +4032,6 @@ footer > span {
 .flavornotes p { margin-bottom: 0; line-height: 1.6; }
 
 @media (max-width: 800px) {
-    .heroart .herochef { left: -2%; width: 29%; bottom: 2%; }
     .flavorlead { grid-template-columns: 1fr; padding: 103px 6% 45px; }
     .productcopy h1 { font-size: 19vw; margin: 22px 0 14px; }
     .productcopy .productsubtitle { font-size: 20px; }
