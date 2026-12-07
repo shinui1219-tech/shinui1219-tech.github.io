@@ -3529,28 +3529,42 @@ footer > span { font-size: 12px; }
     .story:target ~ .brandintro,
     .next:target ~ .brandintro { display: none; }
 
-    .heroart { animation: productenters 1.12s .44s steps(20, end) both; }
-    .heroletter {
-        animation: letterland .62s cubic-bezier(.22, .6, .33, 1) backwards;
-    }
+    .heroletter { animation: letterland .46s linear backwards; }
 
-    .heroline:first-child .heroletter:nth-child(1) { animation-delay: 0.78s; }
-    .heroline:first-child .heroletter:nth-child(2) { animation-delay: 0.84s; }
-    .heroline:first-child .heroletter:nth-child(3) { animation-delay: 0.9s; }
-    .heroline:first-child .heroletter:nth-child(4) { animation-delay: 0.96s; }
-    .heroline:first-child .heroletter:nth-child(5) { animation-delay: 1.02s; }
-    .heroline:first-child .heroletter:nth-child(6) { animation-delay: 1.08s; }
+    .heroline:first-child .heroletter:nth-child(1) { animation-delay: 1.628s; }
+    .heroline:first-child .heroletter:nth-child(2) { animation-delay: 2.172s; }
+    .heroline:first-child .heroletter:nth-child(3) { animation-delay: 1.968s; }
+    .heroline:first-child .heroletter:nth-child(4) { animation-delay: 2.308s; }
+    .heroline:first-child .heroletter:nth-child(5) { animation-delay: 1.832s; }
+    .heroline:first-child .heroletter:nth-child(6) { animation-delay: 2.104s; }
+    .heroaccent .heroletter:nth-child(1) { animation-delay: 2.240s; }
+    .heroaccent .heroletter:nth-child(2) { animation-delay: 1.764s; }
+    .heroaccent .heroletter:nth-child(3) { animation-delay: 2.444s; }
+    .heroaccent .heroletter:nth-child(4) { animation-delay: 1.560s; }
+    .heroaccent .heroletter:nth-child(5) { animation-delay: 2.036s; }
+    .heroaccent .heroletter:nth-child(6) { animation-delay: 2.376s; }
+    .heroaccent .heroletter:nth-child(7) { animation-delay: 1.696s; }
+    .heroaccent .heroletter:nth-child(8) { animation-delay: 1.900s; }
 
-    .heroaccent .heroletter:nth-child(1) { animation-delay: 1.14s; }
-    .heroaccent .heroletter:nth-child(2) { animation-delay: 1.195s; }
-    .heroaccent .heroletter:nth-child(3) { animation-delay: 1.25s; }
-    .heroaccent .heroletter:nth-child(4) { animation-delay: 1.305s; }
-    .heroaccent .heroletter:nth-child(5) { animation-delay: 1.36s; }
-    .heroaccent .heroletter:nth-child(6) { animation-delay: 1.415s; }
-    .heroaccent .heroletter:nth-child(7) { animation-delay: 1.47s; }
-    .heroaccent .heroletter:nth-child(8) { animation-delay: 1.525s; }
+    .heroart { animation: productenters .58s 2.95s linear backwards; }
+    .herocopy { animation: copyenters .36s 2.38s ease-out both; }
+}
 
-    .herocopy { animation: copyenters .62s 1.25s ease-out both; }
+@media (prefers-reduced-motion: no-preference) and (max-width: 800px) {
+    .heroline:first-child .heroletter:nth-child(1) { animation-delay: 1.696s; }
+    .heroline:first-child .heroletter:nth-child(2) { animation-delay: 2.240s; }
+    .heroline:first-child .heroletter:nth-child(3) { animation-delay: 1.900s; }
+    .heroline:first-child .heroletter:nth-child(4) { animation-delay: 1.560s; }
+    .heroline:first-child .heroletter:nth-child(5) { animation-delay: 2.376s; }
+    .heroline:first-child .heroletter:nth-child(6) { animation-delay: 2.036s; }
+    .heroaccent .heroletter:nth-child(1) { animation-delay: 1.764s; }
+    .heroaccent .heroletter:nth-child(2) { animation-delay: 2.444s; }
+    .heroaccent .heroletter:nth-child(3) { animation-delay: 1.968s; }
+    .heroaccent .heroletter:nth-child(4) { animation-delay: 2.308s; }
+    .heroaccent .heroletter:nth-child(5) { animation-delay: 2.172s; }
+    .heroaccent .heroletter:nth-child(6) { animation-delay: 1.628s; }
+    .heroaccent .heroletter:nth-child(7) { animation-delay: 2.104s; }
+    .heroaccent .heroletter:nth-child(8) { animation-delay: 1.832s; }
 }
 
 @keyframes brandreveal {
@@ -3568,16 +3582,35 @@ footer > span { font-size: 12px; }
 }
 
 @keyframes productenters {
-    from { opacity: 0; transform: translate(14%, 10%) rotate(7deg) scale(.88); }
-    76% { opacity: 1; transform: translate(-.7%, -1%) rotate(-.6deg) scale(1.01); }
-    to { opacity: 1; transform: none; }
+    0% {
+        opacity: 0;
+        transform: translate(102%, -49%) rotate(20deg) scale(1.18);
+        animation-timing-function: cubic-bezier(.57, .07, .91, .57);
+    }
+    16% { opacity: 1; }
+    48% {
+        transform: translate(-3.8%, 2.6%) rotate(-5.5deg) scale(1.025, .98);
+        animation-timing-function: ease-out;
+    }
+    68% { transform: translate(1.4%, -2.1%) rotate(2.6deg) scale(1.025); }
+    83% { transform: translate(-.45%, .68%) rotate(-.8deg) scale(.992); }
+    100% { transform: none; }
 }
+
 @keyframes letterland {
-    0% { opacity: 0; transform: translateY(-.16em) scale(2.55); }
-    12% { opacity: 1; }
-    61% { opacity: 1; transform: translateY(.024em) scale(.97, 1.045); }
-    80% { transform: translateY(-.014em) scale(1.028, .986); }
-    100% { opacity: 1; transform: none; }
+    0% { opacity: 0; transform: translate(-.25em, -.27em) rotate(-8deg) scale(4.25); }
+    7% { opacity: 1; transform: translate(-.21em, -.23em) rotate(-6deg) scale(3.95); }
+    14% {
+        transform: translate(-.13em, -.16em) rotate(-4deg) scale(3.6);
+        animation-timing-function: cubic-bezier(.72, .03, .94, .57);
+    }
+    38% {
+        transform: translateY(.062em) scale(1.16, .83);
+        animation-timing-function: ease-out;
+    }
+    63% { transform: translateY(-.085em) scale(.955, 1.105); }
+    80% { transform: translateY(.023em) scale(1.033, .969); }
+    100% { transform: none; }
 }
 @keyframes copyenters {
     from { opacity: 0; transform: translateY(13px); }
