@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>MOSI — 칠리 갈릭의 맛</title>
-        <link rel="stylesheet" href="style.css?v=18">
+        <link rel="stylesheet" href="style.css?v=19">
     </head>
     <body class="flavorpage">
         <header>
@@ -22,7 +22,7 @@
                     <h1 id="flavortitle">CHILI<br><span>GARLIC.</span></h1>
                     <p class="productsubtitle">새우 칠리 갈릭 볶음면</p>
                     <p>구운 마늘의 고소함과 홍고추의 매콤함을 한 상자에 담았어.</p>
-                    <a class="roundlink" href="#process">어떻게 만드는지 보기 ↓</a>
+                    <a class="roundlink" href="#process">스크롤로 요리하기 ↓</a>
                 </div>
                 <figure class="productfigure">
                     <img src="img/process/box.webp" width="920" height="780" alt="MOSI 볶음면의 크림색 종이 상자와 핑크 앞치마를 두른 고양이 셰프">
@@ -31,60 +31,122 @@
 
             <section class="process" id="process" aria-labelledby="processtitle">
                 <div class="processhead">
-                    <h2 id="processtitle">한 상자가 완성되기까지</h2>
-                    <p>고양이 셰프를 따라 스크롤하거나, 보고 싶은 단계를 골라봐.</p>
+                    <h2 id="processtitle">스크롤로 한 상자 만들기</h2>
+                    <p>내리면 조리가 진행되고, 올리면 이전 장면으로 돌아가.</p>
                 </div>
                 <nav class="processnav" aria-label="볶음면 조리 단계">
-                    <a href="#unbox"><span>01</span> 상자 열기</a>
-                    <a href="#noodles"><span>02</span> 면 준비</a>
-                    <a href="#toss"><span>03</span> 볶기</a>
-                    <a href="#serveplate"><span>04</span> 완성</a>
+                    <a href="#unbox"><span>01</span> 재료 볶기</a>
+                    <a href="#noodles"><span>02</span> 면 넣기</a>
+                    <a href="#toss"><span>03</span> 소스에 볶기</a>
+                    <a href="#serveplate"><span>04</span> 포장</a>
                 </nav>
-                <div class="processflow">
-                    <article class="processstep processunbox" id="unbox">
-                        <div class="processcopy">
-                            <h3>01. 상자 열기</h3>
-                            <p>접힌 뚜껑을 들면 면과 토핑을 채울 종이 상자 안쪽이 보여.</p>
-                        </div>
-                        <figure class="processfigure">
-                            <img src="img/process/open.webp" width="920" height="780" alt="고양이 셰프 옆에서 종이 상자의 접힌 뚜껑들이 펼쳐진 모습">
-                        </figure>
-                    </article>
-                    <article class="processstep processnoodles" id="noodles">
-                        <div class="processcopy">
-                            <h3>02. 면 준비</h3>
-                            <p>면을 삶아 탱글할 때 건지고, 물기를 충분히 빼.</p>
-                        </div>
-                        <figure class="processfigure">
-                            <img src="img/process/noodles.webp" width="920" height="780" alt="고양이 셰프와 펼쳐진 종이 상자 위로 들어 올린 꼬불꼬불한 면">
-                        </figure>
-                    </article>
-                    <article class="processstep processtoss" id="toss">
-                        <div class="processcopy">
-                            <h3>03. 칠리 갈릭에 볶기</h3>
-                            <p>새우와 마늘을 먼저 볶고, 면과 소스를 섞은 다음 홍고추로 매콤함을 더해.</p>
-                        </div>
-                        <figure class="processfigure">
-                            <img src="img/process/toss.webp" width="920" height="780" alt="상자 위로 올라온 면과 새우, 마늘, 홍고추를 바라보며 앞발을 든 고양이 셰프">
-                        </figure>
-                    </article>
-                    <article class="processstep processserve" id="serveplate">
-                        <div class="processcopy">
-                            <h3>04. 한 상자에 담기</h3>
-                            <p>양념을 입은 면에 토핑을 얹으면 MOSI 한 상자 완성.</p>
-                            <a class="roundlink" href="play.html">푸드트럭에서 직접 만들어보기 ↗</a>
-                        </div>
-                        <figure class="processfigure">
-                            <img src="img/process/serve.webp" width="920" height="780" alt="고양이 셰프가 완성된 새우 칠리 갈릭 볶음면을 상자에 담아 건네는 장면">
-                        </figure>
-                    </article>
-                </div>
-                <div class="processmovie">
-                    <h3>고양이 셰프의 조리 영상</h3>
-                    <video controls preload="none" poster="img/process/toss.webp" width="768" height="650" aria-label="고양이 셰프의 MOSI 조리 장면">
-                        <source src="img/process/cook.mp4" type="video/mp4">
-                        <a href="img/process/cook.mp4">조리 영상 열기</a>
-                    </video>
+                <div class="cookstory">
+                    <div class="cooktrack" aria-hidden="true">
+                        <div class="cookcell cookframe0 cookreel0 cookstrip0"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe1 cookreel0 cookstrip1"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe2 cookreel0 cookstrip2"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe3 cookreel0 cookstrip3"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe4 cookreel0 cookstrip4"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe5 cookreel0 cookstrip5"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe6 cookreel0 cookstrip6"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe7 cookreel0 cookstrip7"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe8 cookreel1 cookstrip0"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe9 cookreel1 cookstrip1"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe10 cookreel1 cookstrip2"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe11 cookreel1 cookstrip3"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe12 cookreel1 cookstrip4"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe13 cookreel1 cookstrip5"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe14 cookreel1 cookstrip6"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe15 cookreel1 cookstrip7"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe16 cookreel2 cookstrip0"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe17 cookreel2 cookstrip1"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe18 cookreel2 cookstrip2"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe19 cookreel2 cookstrip3"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe20 cookreel2 cookstrip4"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe21 cookreel2 cookstrip5"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe22 cookreel2 cookstrip6"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe23 cookreel2 cookstrip7"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe24 cookreel3 cookstrip0"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe25 cookreel3 cookstrip1"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe26 cookreel3 cookstrip2"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe27 cookreel3 cookstrip3"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe28 cookreel3 cookstrip4"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe29 cookreel3 cookstrip5"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe30 cookreel3 cookstrip6"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe31 cookreel3 cookstrip7"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe32 cookreel4 cookstrip0"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe33 cookreel4 cookstrip1"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe34 cookreel4 cookstrip2"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe35 cookreel4 cookstrip3"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe36 cookreel4 cookstrip4"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe37 cookreel4 cookstrip5"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe38 cookreel4 cookstrip6"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe39 cookreel4 cookstrip7"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe40 cookreel5 cookstrip0"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe41 cookreel5 cookstrip1"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe42 cookreel5 cookstrip2"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe43 cookreel5 cookstrip3"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe44 cookreel5 cookstrip4"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe45 cookreel5 cookstrip5"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe46 cookreel5 cookstrip6"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe47 cookreel5 cookstrip7"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe48 cookreel6 cookstrip0"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe49 cookreel6 cookstrip1"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe50 cookreel6 cookstrip2"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe51 cookreel6 cookstrip3"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe52 cookreel6 cookstrip4"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe53 cookreel6 cookstrip5"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe54 cookreel6 cookstrip6"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe55 cookreel6 cookstrip7"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe56 cookreel7 cookstrip0"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe57 cookreel7 cookstrip1"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe58 cookreel7 cookstrip2"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe59 cookreel7 cookstrip3"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe60 cookreel7 cookstrip4"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe61 cookreel7 cookstrip5"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe62 cookreel7 cookstrip6"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe63 cookreel7 cookstrip7"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe64 cookreel8 cookstrip0"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe65 cookreel8 cookstrip1"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe66 cookreel8 cookstrip2"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe67 cookreel8 cookstrip3"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe68 cookreel8 cookstrip4"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe69 cookreel8 cookstrip5"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe70 cookreel8 cookstrip6"><i class="cookstill"></i></div>
+                        <div class="cookcell cookframe71 cookreel8 cookstrip7"><i class="cookstill"></i></div>
+                    </div>
+                    <img class="cookstatic" src="img/process/finished.webp" width="624" height="486" alt="MOSI 상자에 새우 칠리 갈릭 볶음면을 담아 건네는 고양이 셰프">
+                    <div class="cookchapters">
+                        <article class="cookchapter" id="unbox">
+                            <div class="processcopy">
+                                <span>STEP 01</span>
+                                <h3>재료부터 구워.</h3>
+                                <p>뜨거운 팬에 새우와 마늘을 떨어뜨려.</p>
+                            </div>
+                        </article>
+                        <article class="cookchapter" id="noodles">
+                            <div class="processcopy">
+                                <span>STEP 02</span>
+                                <h3>면을 넣어.</h3>
+                                <p>물기를 뺀 면이 팬에 들어가.</p>
+                            </div>
+                        </article>
+                        <article class="cookchapter" id="toss">
+                            <div class="processcopy">
+                                <span>STEP 03</span>
+                                <h3>소스를 입혀.</h3>
+                                <p>칠리 갈릭 소스와 고추를 넣고 팬을 흔들어.</p>
+                            </div>
+                        </article>
+                        <article class="cookchapter" id="serveplate">
+                            <div class="processcopy">
+                                <span>STEP 04</span>
+                                <h3>한 상자 완성.</h3>
+                                <p>볶은 면과 재료를 상자에 담아 건네.</p>
+                                <a class="roundlink" href="play.html">푸드트럭에서 도전하기 ↗</a>
+                            </div>
+                        </article>
+                    </div>
                 </div>
             </section>
 
