@@ -3926,12 +3926,35 @@ footer > span { font-size: 12px; }
     font-weight: 800;
     letter-spacing: .11em;
 }
-.cookchapter2 { transform: translateZ(-1.107vh) matrix3d(1,0,0,0, 0,1,.01,0, 0,0,1,0, 0,0,0,1); }
-.cookchapter2 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-.01,0, 0,0,1,0, 0,0,0,1); }
-.cookchapter3 { transform: translateZ(-3.362vh) matrix3d(1,0,0,0, 0,1,.02,0, 0,0,1,0, 0,0,0,1); }
-.cookchapter3 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-.02,0, 0,0,1,0, 0,0,0,1); }
-.cookchapter4 { transform: translateZ(-6.765vh) matrix3d(1,0,0,0, 0,1,.03,0, 0,0,1,0, 0,0,0,1); }
-.cookchapter4 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-.03,0, 0,0,1,0, 0,0,0,1); }
+.copyphase1 { transform: translateZ(-0.082vh) matrix3d(1,0,0,0, 0,1,0.01,0, 0,0,1,0, 0,0,0,1); }
+.copyphase1 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.01,0, 0,0,1,0, 0,0,0,1); }
+.copyphase2 { transform: translateZ(-0.246vh) matrix3d(1,0,0,0, 0,1,0.02,0, 0,0,1,0, 0,0,0,1); }
+.copyphase2 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.02,0, 0,0,1,0, 0,0,0,1); }
+.copyphase3 { transform: translateZ(-1.353vh) matrix3d(1,0,0,0, 0,1,0.03,0, 0,0,1,0, 0,0,0,1); }
+.copyphase3 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.03,0, 0,0,1,0, 0,0,0,1); }
+.copyphase4 { transform: translateZ(-2.542vh) matrix3d(1,0,0,0, 0,1,0.04,0, 0,0,1,0, 0,0,0,1); }
+.copyphase4 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.04,0, 0,0,1,0, 0,0,0,1); }
+.copyphase5 { transform: translateZ(-3.813vh) matrix3d(1,0,0,0, 0,1,0.05,0, 0,0,1,0, 0,0,0,1); }
+.copyphase5 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.05,0, 0,0,1,0, 0,0,0,1); }
+.copyphase6 { transform: translateZ(-6.068vh) matrix3d(1,0,0,0, 0,1,0.06,0, 0,0,1,0, 0,0,0,1); }
+.copyphase6 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.06,0, 0,0,1,0, 0,0,0,1); }
+.copyphase7 { transform: translateZ(-8.405vh) matrix3d(1,0,0,0, 0,1,0.07,0, 0,0,1,0, 0,0,0,1); }
+.copyphase7 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.07,0, 0,0,1,0, 0,0,0,1); }
+.copyphase8 { transform: translateZ(-10.824vh) matrix3d(1,0,0,0, 0,1,0.08,0, 0,0,1,0, 0,0,0,1); }
+.copyphase8 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.08,0, 0,0,1,0, 0,0,0,1); }
+.copyphase9 { transform: translateZ(-14.227vh) matrix3d(1,0,0,0, 0,1,0.09,0, 0,0,1,0, 0,0,0,1); }
+.copyphase9 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.09,0, 0,0,1,0, 0,0,0,1); }
+.copyphase10 { transform: translateZ(-17.712vh) matrix3d(1,0,0,0, 0,1,0.10,0, 0,0,1,0, 0,0,0,1); }
+.copyphase10 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.10,0, 0,0,1,0, 0,0,0,1); }
+.copyphase11 { transform: translateZ(-21.279vh) matrix3d(1,0,0,0, 0,1,0.11,0, 0,0,1,0, 0,0,0,1); }
+.copyphase11 .processcopy { transform: matrix3d(1,0,0,0, 0,1,-0.11,0, 0,0,1,0, 0,0,0,1); }
+
+.copyrise .captionbody > span { transform: translateY(4px); opacity: .88; }
+.copyrise h3 { transform: translateY(15px); opacity: .83; }
+.copyrise p { transform: translateY(23px); opacity: .73; }
+.copynear h3 { transform: translateY(5px); opacity: .95; }
+.copynear p { transform: translateY(10px); opacity: .88; }
+
 .processcopy h3 {
     margin: 11px 0;
     font-size: 36px;
@@ -4024,6 +4047,7 @@ footer > span { font-size: 12px; }
     .cookstatic img { display: block; width: 100%; height: auto; }
     .cookchapters { width: 100%; }
     .cookanchor, .cookanchor:last-of-type { top: 0; height: 0; }
+    .cookchapter[aria-hidden="true"] { display: none; }
     .cookchapter, .cookchapter .processcopy { position: static; height: auto; transform: none; }
     .captionbody { position: static; min-height: 0; padding: 12px 0; }
 }
