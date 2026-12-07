@@ -3,46 +3,111 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>MOSI</title>
-        <link rel="stylesheet" href="style.css?v=16">
+        <title>MOSI — 칠리 갈릭의 맛</title>
+        <link rel="stylesheet" href="style.css?v=17">
     </head>
-    <body>
+    <body class="flavorpage">
         <header>
             <a class="logo" href="index.html" aria-label="MOSI 홈">mosi<span>もし</span></a>
             <nav>
-                <a href="flavors.html">맛의 발견 ↗</a>
+                <a href="flavors.html" aria-current="page">맛의 발견 ↗</a>
                 <a href="play.html">라면 만들기 ↗</a>
             </nav>
             <a class="stamp" href="index.html#inside">OPEN<br>YOUR<br>WHAT IF ↓</a>
         </header>
-        <main class="subpage">
-            <div class="sectiontop">
-                <span>02 / FLAVORS</span>
-                <a href="index.html">BACK TO MOSI ↗</a>
-            </div>
-            <h1>MEET YOUR<br><span class="pinktext">WHAT IF.</span></h1>
-            <p class="subintro">만약 한 입에, 새로운 발견이 담긴다면?<br>MOSI의 첫 번째 맛을 상상해봤어.</p>
-            <div class="flavorlayout">
-                <img src="img/noodles.webp" srcset="img/noodles720.webp 720w, img/noodles.webp 1254w" sizes="(max-width: 800px) 88vw, 40.92vw" alt="마늘과 고추를 곁들인 볶음면">
-                <div>
-                    <small>01 / THE FIRST IMAGINATION</small>
-                    <h2>매콤하게 시작해서,<br>고소하게 남는.</h2>
-                    <p class="subintro">CHILI GARLIC / 칠리 갈릭 볶음면<br>마늘의 고소함과 고추의 매콤함을 더한 맛.</p>
-                    <details open>
-                        <summary>돌돌 감기는 면발 ＋</summary>
-                        <p>꼬불꼬불한 면 사이로 소스가 스며들어.<br>마지막 한 입까지 풍성하게.</p>
-                    </details>
-                    <details>
-                        <summary>바삭한 마늘 칩 ＋</summary>
-                        <p>부드러운 면발 위의 작은 반전.<br>바삭한 식감과 고소한 향을 더해.</p>
-                    </details>
-                    <details>
-                        <summary>매콤한 고추 ＋</summary>
-                        <p>고추의 매콤함으로 한 입을 선명하게.<br>취향에 따라 토핑을 더해봐.</p>
-                    </details>
-                    <a class="roundlink" href="play.html">푸드트럭에서 라면 만들기 ↗</a>
+        <main class="flavors">
+            <section class="flavorlead" aria-labelledby="flavortitle">
+                <div class="productcopy">
+                    <p class="productname">MOSI / STIR-FRIED NOODLES</p>
+                    <h1 id="flavortitle">CHILI<br><span>GARLIC.</span></h1>
+                    <p class="productsubtitle">새우 칠리 갈릭 볶음면</p>
+                    <p>구운 마늘의 고소함과 홍고추의 매콤함을 한 상자에 담았어.</p>
+                    <a class="roundlink" href="#process">어떻게 만드는지 보기 ↓</a>
                 </div>
-            </div>
+                <figure class="productfigure">
+                    <img src="img/process/box.webp" width="920" height="780" alt="MOSI 볶음면의 크림색 종이 상자와 핑크 앞치마를 두른 고양이 셰프">
+                </figure>
+            </section>
+
+            <section class="process" id="process" aria-labelledby="processtitle">
+                <div class="processhead">
+                    <h2 id="processtitle">한 상자가 완성되기까지</h2>
+                    <p>고양이 셰프를 따라 스크롤하거나, 보고 싶은 단계를 골라봐.</p>
+                </div>
+                <nav class="processnav" aria-label="볶음면 조리 단계">
+                    <a href="#unbox"><span>01</span> 상자 열기</a>
+                    <a href="#noodles"><span>02</span> 면 준비</a>
+                    <a href="#toss"><span>03</span> 볶기</a>
+                    <a href="#serveplate"><span>04</span> 완성</a>
+                </nav>
+                <div class="processflow">
+                    <article class="processstep processunbox" id="unbox">
+                        <div class="processcopy">
+                            <h3>01. 상자 열기</h3>
+                            <p>접힌 뚜껑을 들면 면과 토핑을 채울 종이 상자 안쪽이 보여.</p>
+                        </div>
+                        <figure class="processfigure">
+                            <img src="img/process/open.webp" width="920" height="780" alt="고양이 셰프 옆에서 종이 상자의 접힌 뚜껑들이 펼쳐진 모습">
+                        </figure>
+                    </article>
+                    <article class="processstep processnoodles" id="noodles">
+                        <div class="processcopy">
+                            <h3>02. 면 준비</h3>
+                            <p>면을 삶아 탱글할 때 건지고, 물기를 충분히 빼.</p>
+                        </div>
+                        <figure class="processfigure">
+                            <img src="img/process/noodles.webp" width="920" height="780" alt="고양이 셰프와 펼쳐진 종이 상자 위로 들어 올린 꼬불꼬불한 면">
+                        </figure>
+                    </article>
+                    <article class="processstep processtoss" id="toss">
+                        <div class="processcopy">
+                            <h3>03. 칠리 갈릭에 볶기</h3>
+                            <p>새우와 마늘을 먼저 볶고, 면과 소스를 섞은 다음 홍고추로 매콤함을 더해.</p>
+                        </div>
+                        <figure class="processfigure">
+                            <img src="img/process/toss.webp" width="920" height="780" alt="상자 위로 올라온 면과 새우, 마늘, 홍고추를 바라보며 앞발을 든 고양이 셰프">
+                        </figure>
+                    </article>
+                    <article class="processstep processserve" id="serveplate">
+                        <div class="processcopy">
+                            <h3>04. 한 상자에 담기</h3>
+                            <p>양념을 입은 면에 토핑을 얹으면 MOSI 한 상자 완성.</p>
+                            <a class="roundlink" href="play.html">푸드트럭에서 직접 만들어보기 ↗</a>
+                        </div>
+                        <figure class="processfigure">
+                            <img src="img/process/serve.webp" width="920" height="780" alt="고양이 셰프가 완성된 새우 칠리 갈릭 볶음면을 상자에 담아 건네는 장면">
+                        </figure>
+                    </article>
+                </div>
+                <div class="processmovie">
+                    <h3>고양이 셰프의 조리 영상</h3>
+                    <video controls preload="none" poster="img/process/toss.webp" width="768" height="650" aria-label="고양이 셰프의 MOSI 조리 장면">
+                        <source src="img/process/cook.mp4" type="video/mp4">
+                        <a href="img/process/cook.mp4">조리 영상 열기</a>
+                    </video>
+                </div>
+            </section>
+
+            <section class="flavortaste" aria-labelledby="tastetitle">
+                <figure class="tastefigure">
+                    <img src="img/noodles.webp" srcset="img/noodles720.webp 720w, img/noodles.webp 1254w" sizes="(max-width: 800px) 86vw, 43vw" alt="볶음면에 올라가는 구운 마늘과 홍고추를 가까이 담은 이미지">
+                </figure>
+                <div class="flavornotes">
+                    <h2 id="tastetitle">매콤하게 시작해서,<br>고소하게 남는 맛.</h2>
+                    <details open>
+                        <summary>돌돌 감기는 면발</summary>
+                        <p>꼬불꼬불한 면 사이사이에 칠리 갈릭 소스가 배어들어.</p>
+                    </details>
+                    <details>
+                        <summary>바삭한 마늘 칩</summary>
+                        <p>바삭한 식감과 구운 마늘의 고소함이 남아.</p>
+                    </details>
+                    <details>
+                        <summary>매콤한 홍고추</summary>
+                        <p>홍고추가 달큰하고 알싸한 끝맛을 더해.</p>
+                    </details>
+                </div>
+            </section>
         </main>
         <footer>
             <a class="logo" href="index.html">mosi<span>もし</span></a>
