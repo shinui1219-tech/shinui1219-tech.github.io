@@ -205,20 +205,7 @@ header a:focus, footer a:focus, .trucklink:focus, .nextlinks a:focus,
 .next {
     background: #52142b;
     color: #fff4df;
-    padding: 124px 6% 132px;
-}
-
-.next > span {
-    color: #ffc4d6;
-    font: 700 15px/1.35 'Courier New', monospace;
-    letter-spacing: .09em;
-}
-
-.next h2 {
-    font-size: 82px;
-    line-height: 1.1;
-    letter-spacing: -.055em;
-    margin: 27px 0 56px;
+    padding: 36px 6%;
 }
 
 .nextlinks {
@@ -339,8 +326,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .sidetype { display: none; }
     .ticker { font-size: 25px; }
     .sectiontop { font-size: 10px; }
-    .next { padding: 82px 6% 86px; }
-    .next h2 { font-size: 49px; margin-bottom: 36px; }
+    .next { padding: 24px 6%; }
     .nextlinks { gap: 16px; }
     .nextlinks a { min-height: 120px; font-size: 22px; padding: 19px 30px 19px 17px; border-radius: 18px; }
     .nextlinks small { font-size: 13px; margin-bottom: 10px; }
@@ -386,7 +372,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 
 .storyfilm {
     position: relative;
-    height: 880vh;
+    height: 1090vh;
     transform-style: preserve-3d;
 }
 
@@ -623,6 +609,231 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .group12 .filmimage { top: 14.545455vw; right: 19.545455vw; bottom: calc(40vh - 50vw + 10.454545vw); left: 5.454545vw; }
     .group13 .filmimage { top: 14.545455vw; right: 19.545455vw; bottom: calc(40vh - 50vw + 10.454545vw); left: 5.454545vw; }
     .group14 .filmstill::before { background-image: url("img/topshrimpfive720.webp?v=4"); }
+}
+
+
+/* The planes pin before they pass in front of the preceding pose.
+   They share one photo, including the reduced-motion poster. */
+.closingpose { left: 0; width: 100%; bottom: 0; }
+.endingart { position: relative; height: 100vh; color: #52142b; background: #fff4df; overflow: hidden; }
+.closingpose .endingart { position: sticky; }
+.endingart::before {
+    content: "CHILI\A GARLIC.";
+    position: absolute;
+    top: 47%;
+    left: 7%;
+    transform: translateY(-50%);
+    white-space: pre;
+    font: 900 14.5vw/.77 Impact, "Arial Black", sans-serif;
+    letter-spacing: -.045em;
+    color: #cf1257;
+}
+.endingart::after {
+    content: "새우 칠리 갈릭 볶음면";
+    position: absolute;
+    bottom: 11%;
+    left: 7%;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.endingpack {
+    position: absolute;
+    top: 52%;
+    left: 68%;
+    display: block;
+    width: 75.24vh;
+    height: 75.24vh;
+    transform: translate(-50%, -50%) scale(1.04);
+    perspective: 100vh;
+}
+.endingpack i {
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    display: block;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.endingtop {
+    background-image: url("img/topshrimpfive.webp?v=4");
+    opacity: 0;
+}
+.endingmiddle {
+    background-image: url("img/endingturn.webp?v=1");
+    opacity: 0;
+}
+.endingmockup { background-image: url("img/endingmockup.webp?v=1"); }
+
+.closing1 { top: 680vh; transform: translateZ(-5735.280576vh) matrix3d(1,0,0,0, 0,1,85.000000,0, 0,0,1,0, 0,0,0,1); }
+.closing1 .endingart { transform: matrix3d(1,0,0,0, 0,1,-85.000000,0, 0,0,1,0, 0,0,0,1); }
+.closing1 .endingpack { left: calc(55.0000% - 7.2400vh); transform: translate(-50%, -50%) scale(1.0000); }
+.closing1 .endingart::before, .closing1 .endingart::after { opacity: 0.000; }
+.closing1 .endingtop { opacity: 1.000; transform: rotateX(0.00deg) rotateZ(0.00deg); }
+.closing1 .endingmockup { opacity: 0.000; }
+.closing2 { top: 680vh; transform: translateZ(-5864.880576vh) matrix3d(1,0,0,0, 0,1,86.200000,0, 0,0,1,0, 0,0,0,1); }
+.closing2 .endingart { transform: matrix3d(1,0,0,0, 0,1,-86.200000,0, 0,0,1,0, 0,0,0,1); }
+.closing2 .endingpack { left: calc(55.0716% - 7.2001vh); transform: translate(-50%, -50%) scale(1.0002); }
+.closing2 .endingart::before, .closing2 .endingart::after { opacity: 0.000; }
+.closing2 .endingtop { opacity: 1.000; transform: rotateX(0.07deg) rotateZ(0.04deg); }
+.closing2 .endingmockup { opacity: 0.000; }
+.closing3 { top: 680vh; transform: translateZ(-6001.680576vh) matrix3d(1,0,0,0, 0,1,87.400000,0, 0,0,1,0, 0,0,0,1); }
+.closing3 .endingart { transform: matrix3d(1,0,0,0, 0,1,-87.400000,0, 0,0,1,0, 0,0,0,1); }
+.closing3 .endingpack { left: calc(55.2778% - 7.0853vh); transform: translate(-50%, -50%) scale(1.0009); }
+.closing3 .endingart::before, .closing3 .endingart::after { opacity: 0.000; }
+.closing3 .endingtop { opacity: 1.000; transform: rotateX(0.28deg) rotateZ(0.17deg); }
+.closing3 .endingmockup { opacity: 0.000; }
+.closing4 { top: 680vh; transform: translateZ(-6145.680576vh) matrix3d(1,0,0,0, 0,1,88.600000,0, 0,0,1,0, 0,0,0,1); }
+.closing4 .endingart { transform: matrix3d(1,0,0,0, 0,1,-88.600000,0, 0,0,1,0, 0,0,0,1); }
+.closing4 .endingpack { left: calc(55.6058% - 6.9026vh); transform: translate(-50%, -50%) scale(1.0019); }
+.closing4 .endingart::before, .closing4 .endingart::after { opacity: 0.000; }
+.closing4 .endingtop { opacity: 1.000; transform: rotateX(0.61deg) rotateZ(0.37deg); }
+.closing4 .endingmockup { opacity: 0.000; }
+.closing5 { top: 680vh; transform: translateZ(-6296.880576vh) matrix3d(1,0,0,0, 0,1,89.800000,0, 0,0,1,0, 0,0,0,1); }
+.closing5 .endingart { transform: matrix3d(1,0,0,0, 0,1,-89.800000,0, 0,0,1,0, 0,0,0,1); }
+.closing5 .endingpack { left: calc(56.0428% - 6.6592vh); transform: translate(-50%, -50%) scale(1.0032); }
+.closing5 .endingart::before, .closing5 .endingart::after { opacity: 0.000; }
+.closing5 .endingtop { opacity: 1.000; transform: rotateX(1.04deg) rotateZ(0.64deg); }
+.closing5 .endingmockup { opacity: 0.000; }
+.closing6 { top: 680vh; transform: translateZ(-6455.280576vh) matrix3d(1,0,0,0, 0,1,91.000000,0, 0,0,1,0, 0,0,0,1); }
+.closing6 .endingart { transform: matrix3d(1,0,0,0, 0,1,-91.000000,0, 0,0,1,0, 0,0,0,1); }
+.closing6 .endingpack { left: calc(56.5760% - 6.3623vh); transform: translate(-50%, -50%) scale(1.0048); }
+.closing6 .endingart::before, .closing6 .endingart::after { opacity: 0.000; }
+.closing6 .endingtop { opacity: 1.000; transform: rotateX(1.58deg) rotateZ(0.97deg); }
+.closing6 .endingmockup { opacity: 0.000; }
+.closing7 { top: 680vh; transform: translateZ(-6620.880576vh) matrix3d(1,0,0,0, 0,1,92.200000,0, 0,0,1,0, 0,0,0,1); }
+.closing7 .endingart { transform: matrix3d(1,0,0,0, 0,1,-92.200000,0, 0,0,1,0, 0,0,0,1); }
+.closing7 .endingpack { left: calc(57.1925% - 6.0190vh); transform: translate(-50%, -50%) scale(1.0067); }
+.closing7 .endingart::before, .closing7 .endingart::after { opacity: 0.000; }
+.closing7 .endingtop { opacity: 0.929; transform: rotateX(2.19deg) rotateZ(1.35deg); }
+.closing7 .endingmiddle { opacity: 0.071; transform: rotateZ(-3.65deg); }
+.closing7 .endingmockup { opacity: 0.000; }
+.closing8 { top: 680vh; transform: translateZ(-6793.680576vh) matrix3d(1,0,0,0, 0,1,93.400000,0, 0,0,1,0, 0,0,0,1); }
+.closing8 .endingart { transform: matrix3d(1,0,0,0, 0,1,-93.400000,0, 0,0,1,0, 0,0,0,1); }
+.closing8 .endingpack { left: calc(57.8795% - 5.6363vh); transform: translate(-50%, -50%) scale(1.0089); }
+.closing8 .endingart::before, .closing8 .endingart::after { opacity: 0.000; }
+.closing8 .endingtop { opacity: 0.735; transform: rotateX(2.88deg) rotateZ(1.77deg); }
+.closing8 .endingmiddle { opacity: 0.265; transform: rotateZ(-3.23deg); }
+.closing8 .endingmockup { opacity: 0.000; }
+.closing9 { top: 680vh; transform: translateZ(-6973.680576vh) matrix3d(1,0,0,0, 0,1,94.600000,0, 0,0,1,0, 0,0,0,1); }
+.closing9 .endingart { transform: matrix3d(1,0,0,0, 0,1,-94.600000,0, 0,0,1,0, 0,0,0,1); }
+.closing9 .endingpack { left: calc(58.6242% - 5.2216vh); transform: translate(-50%, -50%) scale(1.0112); }
+.closing9 .endingart::before, .closing9 .endingart::after { opacity: 0.055; }
+.closing9 .endingtop { opacity: 0.483; transform: rotateX(3.62deg) rotateZ(2.23deg); }
+.closing9 .endingmiddle { opacity: 0.517; transform: rotateZ(-2.77deg); }
+.closing9 .endingmockup { opacity: 0.000; }
+.closing10 { top: 680vh; transform: translateZ(-7160.880576vh) matrix3d(1,0,0,0, 0,1,95.800000,0, 0,0,1,0, 0,0,0,1); }
+.closing10 .endingart { transform: matrix3d(1,0,0,0, 0,1,-95.800000,0, 0,0,1,0, 0,0,0,1); }
+.closing10 .endingpack { left: calc(59.4138% - 4.7818vh); transform: translate(-50%, -50%) scale(1.0136); }
+.closing10 .endingart::before, .closing10 .endingart::after { opacity: 0.140; }
+.closing10 .endingtop { opacity: 0.235; transform: rotateX(4.41deg) rotateZ(2.72deg); }
+.closing10 .endingmiddle { opacity: 0.765; transform: rotateZ(-2.28deg); }
+.closing10 .endingmockup { opacity: 0.000; }
+.closing11 { top: 680vh; transform: translateZ(-7355.280576vh) matrix3d(1,0,0,0, 0,1,97.000000,0, 0,0,1,0, 0,0,0,1); }
+.closing11 .endingart { transform: matrix3d(1,0,0,0, 0,1,-97.000000,0, 0,0,1,0, 0,0,0,1); }
+.closing11 .endingpack { left: calc(60.2355% - 4.3242vh); transform: translate(-50%, -50%) scale(1.0161); }
+.closing11 .endingart::before, .closing11 .endingart::after { opacity: 0.225; }
+.closing11 .endingtop { opacity: 0.054; transform: rotateX(5.24deg) rotateZ(3.22deg); }
+.closing11 .endingmiddle { opacity: 0.946; transform: rotateZ(-1.78deg); }
+.closing11 .endingmockup { opacity: 0.000; }
+.closing12 { top: 680vh; transform: translateZ(-7556.880576vh) matrix3d(1,0,0,0, 0,1,98.200000,0, 0,0,1,0, 0,0,0,1); }
+.closing12 .endingart { transform: matrix3d(1,0,0,0, 0,1,-98.200000,0, 0,0,1,0, 0,0,0,1); }
+.closing12 .endingpack { left: calc(61.0764% - 3.8559vh); transform: translate(-50%, -50%) scale(1.0187); }
+.closing12 .endingart::before, .closing12 .endingart::after { opacity: 0.310; }
+.closing12 .endingtop { opacity: 0.000; transform: rotateX(6.08deg) rotateZ(3.74deg); }
+.closing12 .endingmiddle { opacity: 1.000; transform: rotateZ(-1.26deg); }
+.closing12 .endingmockup { opacity: 0.000; }
+.closing13 { top: 680vh; transform: translateZ(-7765.680576vh) matrix3d(1,0,0,0, 0,1,99.400000,0, 0,0,1,0, 0,0,0,1); }
+.closing13 .endingart { transform: matrix3d(1,0,0,0, 0,1,-99.400000,0, 0,0,1,0, 0,0,0,1); }
+.closing13 .endingpack { left: calc(61.9236% - 3.3841vh); transform: translate(-50%, -50%) scale(1.0213); }
+.closing13 .endingart::before, .closing13 .endingart::after { opacity: 0.396; }
+.closing13 .endingtop { opacity: 0.000; transform: rotateX(6.92deg) rotateZ(4.26deg); }
+.closing13 .endingmiddle { opacity: 1.000; transform: rotateZ(-0.74deg); }
+.closing13 .endingmockup { opacity: 0.000; }
+.closing14 { top: 680vh; transform: translateZ(-7981.680576vh) matrix3d(1,0,0,0, 0,1,100.600000,0, 0,0,1,0, 0,0,0,1); }
+.closing14 .endingart { transform: matrix3d(1,0,0,0, 0,1,-100.600000,0, 0,0,1,0, 0,0,0,1); }
+.closing14 .endingpack { left: calc(62.7645% - 2.9158vh); transform: translate(-50%, -50%) scale(1.0239); }
+.closing14 .endingart::before, .closing14 .endingart::after { opacity: 0.481; }
+.closing14 .endingtop { opacity: 0.000; transform: rotateX(7.76deg) rotateZ(4.78deg); }
+.closing14 .endingmiddle { opacity: 1.000; transform: rotateZ(-0.22deg); }
+.closing14 .endingmockup { opacity: 0.000; }
+.closing15 { top: 680vh; transform: translateZ(-8204.880576vh) matrix3d(1,0,0,0, 0,1,101.800000,0, 0,0,1,0, 0,0,0,1); }
+.closing15 .endingart { transform: matrix3d(1,0,0,0, 0,1,-101.800000,0, 0,0,1,0, 0,0,0,1); }
+.closing15 .endingpack { left: calc(63.5862% - 2.4582vh); transform: translate(-50%, -50%) scale(1.0264); }
+.closing15 .endingart::before, .closing15 .endingart::after { opacity: 0.566; }
+.closing15 .endingtop { opacity: 0.000; transform: rotateX(8.59deg) rotateZ(5.28deg); }
+.closing15 .endingmiddle { opacity: 0.969; transform: rotateZ(0.28deg); }
+.closing15 .endingmockup { opacity: 0.031; }
+.closing16 { top: 680vh; transform: translateZ(-8435.280576vh) matrix3d(1,0,0,0, 0,1,103.000000,0, 0,0,1,0, 0,0,0,1); }
+.closing16 .endingart { transform: matrix3d(1,0,0,0, 0,1,-103.000000,0, 0,0,1,0, 0,0,0,1); }
+.closing16 .endingpack { left: calc(64.3758% - 2.0184vh); transform: translate(-50%, -50%) scale(1.0288); }
+.closing16 .endingart::before, .closing16 .endingart::after { opacity: 0.651; }
+.closing16 .endingtop { opacity: 0.000; transform: rotateX(9.38deg) rotateZ(5.77deg); }
+.closing16 .endingmiddle { opacity: 0.824; transform: rotateZ(0.77deg); }
+.closing16 .endingmockup { opacity: 0.176; }
+.closing17 { top: 680vh; transform: translateZ(-8672.880576vh) matrix3d(1,0,0,0, 0,1,104.200000,0, 0,0,1,0, 0,0,0,1); }
+.closing17 .endingart { transform: matrix3d(1,0,0,0, 0,1,-104.200000,0, 0,0,1,0, 0,0,0,1); }
+.closing17 .endingpack { left: calc(65.1205% - 1.6037vh); transform: translate(-50%, -50%) scale(1.0311); }
+.closing17 .endingart::before, .closing17 .endingart::after { opacity: 0.737; }
+.closing17 .endingtop { opacity: 0.000; transform: rotateX(10.12deg) rotateZ(6.23deg); }
+.closing17 .endingmiddle { opacity: 0.607; transform: rotateZ(1.23deg); }
+.closing17 .endingmockup { opacity: 0.393; }
+.closing18 { top: 680vh; transform: translateZ(-8917.680576vh) matrix3d(1,0,0,0, 0,1,105.400000,0, 0,0,1,0, 0,0,0,1); }
+.closing18 .endingart { transform: matrix3d(1,0,0,0, 0,1,-105.400000,0, 0,0,1,0, 0,0,0,1); }
+.closing18 .endingpack { left: calc(65.8075% - 1.2210vh); transform: translate(-50%, -50%) scale(1.0333); }
+.closing18 .endingart::before, .closing18 .endingart::after { opacity: 0.822; }
+.closing18 .endingtop { opacity: 0.000; transform: rotateX(10.81deg) rotateZ(6.65deg); }
+.closing18 .endingmiddle { opacity: 0.367; transform: rotateZ(1.65deg); }
+.closing18 .endingmockup { opacity: 0.633; }
+.closing19 { top: 680vh; transform: translateZ(-9169.680576vh) matrix3d(1,0,0,0, 0,1,106.600000,0, 0,0,1,0, 0,0,0,1); }
+.closing19 .endingart { transform: matrix3d(1,0,0,0, 0,1,-106.600000,0, 0,0,1,0, 0,0,0,1); }
+.closing19 .endingpack { left: calc(66.4240% - 0.8777vh); transform: translate(-50%, -50%) scale(1.0352); }
+.closing19 .endingart::before, .closing19 .endingart::after { opacity: 0.907; }
+.closing19 .endingtop { opacity: 0.000; transform: rotateX(11.42deg) rotateZ(7.03deg); }
+.closing19 .endingmiddle { opacity: 0.156; transform: rotateZ(2.03deg); }
+.closing19 .endingmockup { opacity: 0.844; }
+.closing20 { top: 680vh; transform: translateZ(-9428.880576vh) matrix3d(1,0,0,0, 0,1,107.800000,0, 0,0,1,0, 0,0,0,1); }
+.closing20 .endingart { transform: matrix3d(1,0,0,0, 0,1,-107.800000,0, 0,0,1,0, 0,0,0,1); }
+.closing20 .endingpack { left: calc(66.9572% - 0.5808vh); transform: translate(-50%, -50%) scale(1.0368); }
+.closing20 .endingart::before, .closing20 .endingart::after { opacity: 0.992; }
+.closing20 .endingtop { opacity: 0.000; transform: rotateX(11.96deg) rotateZ(7.36deg); }
+.closing20 .endingmiddle { opacity: 0.022; transform: rotateZ(2.36deg); }
+.closing20 .endingmockup { opacity: 0.978; }
+.closing21 { top: 680vh; transform: translateZ(-9695.280576vh) matrix3d(1,0,0,0, 0,1,109.000000,0, 0,0,1,0, 0,0,0,1); }
+.closing21 .endingart { transform: matrix3d(1,0,0,0, 0,1,-109.000000,0, 0,0,1,0, 0,0,0,1); }
+.closing21 .endingpack { left: calc(67.3942% - 0.3374vh); transform: translate(-50%, -50%) scale(1.0381); }
+.closing21 .endingtop { opacity: 0.000; transform: rotateX(12.39deg) rotateZ(7.63deg); }
+.closing22 { top: 680vh; transform: translateZ(-9968.880576vh) matrix3d(1,0,0,0, 0,1,110.200000,0, 0,0,1,0, 0,0,0,1); }
+.closing22 .endingart { transform: matrix3d(1,0,0,0, 0,1,-110.200000,0, 0,0,1,0, 0,0,0,1); }
+.closing22 .endingpack { left: calc(67.7222% - 0.1547vh); transform: translate(-50%, -50%) scale(1.0391); }
+.closing22 .endingtop { opacity: 0.000; transform: rotateX(12.72deg) rotateZ(7.83deg); }
+.closing23 { top: 680vh; transform: translateZ(-10249.680576vh) matrix3d(1,0,0,0, 0,1,111.400000,0, 0,0,1,0, 0,0,0,1); }
+.closing23 .endingart { transform: matrix3d(1,0,0,0, 0,1,-111.400000,0, 0,0,1,0, 0,0,0,1); }
+.closing23 .endingpack { left: calc(67.9284% - 0.0399vh); transform: translate(-50%, -50%) scale(1.0398); }
+.closing23 .endingtop { opacity: 0.000; transform: rotateX(12.93deg) rotateZ(7.96deg); }
+.closing24 { top: 680vh; transform: translateZ(-10537.680576vh) matrix3d(1,0,0,0, 0,1,112.600000,0, 0,0,1,0, 0,0,0,1); }
+.closing24 .endingart { transform: matrix3d(1,0,0,0, 0,1,-112.600000,0, 0,0,1,0, 0,0,0,1); }
+.closing24 .endingpack { left: calc(68.0000% - 0.0000vh); transform: translate(-50%, -50%) scale(1.0400); }
+.closing24 .endingtop { opacity: 0.000; transform: rotateX(13.00deg) rotateZ(8.00deg); }
+
+@media (min-aspect-ratio: 1/1) and (max-aspect-ratio: 3/2) {
+    .endingpack { max-width: 63vw; }
+}
+
+@media (max-aspect-ratio: 1/1) {
+    .endingart::before {
+        top: 21%;
+        left: 7%;
+        font-size: 23vw;
+    }
+    .endingart::after { bottom: 7%; font-size: 17px; }
+    .story .endingart .endingpack {
+        top: 60%;
+        left: 50%;
+        width: 75.24vw;
+        height: 75.24vw;
+    }
+    .endingtop { background-image: url("img/topshrimpfive720.webp?v=4"); }
 }
 
 .copyline, .copymeasure {
@@ -2403,17 +2614,8 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .filmblend { display: none; }
     .storyview { position: relative; }
     .storyrest {
-        display: block; position: absolute; top: 52%; left: 50%;
-        width: 72vw; max-width: 76vh;
-        transform: translate(-50%, -50%);
+        display: block; position: absolute; top: 0; right: 0; bottom: 0; left: 0;
     }
-    
-    .restphoto {
-        width: 100%;
-        padding-bottom: 100%;
-        background: url("img/topshrimpfive.webp?v=4") center / contain no-repeat;
-    }
-    
 
     .truckgame .utensil > img {
         transition: none;
@@ -3035,10 +3237,6 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .doneness:checked ~ .kitchen .grillitem .turnmark,
 .doneness:checked ~ .kitchen .grillitem .grillfood {
     animation-delay: inherit !important;
-}
-
-@media (max-width: 800px) and (prefers-reduced-motion: reduce) {
-    .restphoto { background-image: url("img/topshrimpfive720.webp?v=4"); }
 }
 
 .sauceaction > img {
@@ -3668,7 +3866,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 }
 .processhead h2 { color: #8b1040; }
 
-.herocopy p, .storycopy h2, .next h2, .productsubtitle, .processhead h2,
+.herocopy p, .storycopy h2, .productsubtitle, .processhead h2,
 .flavornotes h2, .captionbody h3, .windowwords h2 {
     font-family: "Apple SD Gothic Neo", "Malgun Gothic", Arial, sans-serif;
     font-weight: 900;
