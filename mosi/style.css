@@ -1114,7 +1114,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .orderreceipt {
     position: absolute;
     right: auto;
-    bottom: 16px;
+    top: 50%;
     left: 50%;
     min-width: 241px;
     max-width: 340px;
@@ -1125,7 +1125,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     padding: 11px 14px 14px;
     border-top: 5px solid #e64b6a;
     visibility: hidden;
-    transform: translate(-50%, 0);
+    transform: translate(-50%, -50%);
 }
 
 @media (min-width: 764px) {
@@ -1179,7 +1179,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 @keyframes handreceipt {
     from {
         opacity: 0;
-        transform: translateX(-50%) translateY(10px);
+        transform: translate(-50%, calc(-50% + 10px));
     }
 }
 
