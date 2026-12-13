@@ -4303,10 +4303,56 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     margin: 0;
     min-width: 0;
 }
+/* Navigating only the player restarts the original clip. */
+.tasteplayer {
+    position: relative;
+    padding-top: 100%;
+}
+.tastemotion, .tastereplay {
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+}
 .tastemotion {
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
+    border: 0;
+}
+.tastereplay {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 12px;
+}
+.tastereplay span {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #96204d;
+    border-radius: 50%;
+    background: #fff5e3;
+    color: #52142b;
+    font-size: 25px;
+    line-height: 1;
+}
+.tastereplay:hover span, .tastereplay:focus span {
+    background: #52142b;
+    color: #fff5e3;
+}
+.tastereplay:focus { outline: 2px solid #96204d; outline-offset: -2px; }
+.tastevideo {
+    margin: 0;
+    background: #fff5e3;
+}
+.tastevideo video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 .tasteart {
     display: none;
@@ -4337,7 +4383,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .tasteart .chili-low { left: 80.064%; top: 51.037%; width: 8.293%; }
 
 @media (prefers-reduced-motion: reduce) {
-    .tastemotion { display: none; }
+    .tasteplayer { display: none; }
     .tasteart { display: block; }
 }
 
