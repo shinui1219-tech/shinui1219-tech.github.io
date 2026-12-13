@@ -4329,6 +4329,35 @@ a.logo:hover, a.logo:focus { transform: rotate(-3deg) translateY(-2px); }
 .mixfeedback span { box-shadow: 0 2px 7px rgba(82, 20, 43, .27); font-size: 14px; }
 .stagegrade { width: 170px; }
 
-/* Keep the original opening frames visible through the turn. */
-.group8, .group9 { z-index: 1; transform: translateZ(1px); }
-.group8 .filmstill, .group9 .filmstill { transform: none; }
+
+/* ==========================================================================
+   FIX: 장면이 가로 띠로 잘리는 문제 (group 7 부근부터)
+   원인: 프레임이 겹치는 순서를 translateZ 의 아주 작은 깊이 차이(0.01px 미만)에 맡겼는데,
+         브라우저가 그 차이를 "같은 평면"으로 보고 DOM 순서대로 그려버림.
+         그러면 아래에서 올라오는 다음 프레임이 현재 프레임을 덮어서 띠 모양으로 잘림.
+   해결: 3D 깊이 정렬을 쓰지 않고, 각 프레임을 "화면 맨 위에 고정되는 순간"까지 숨김.
+         (순수 CSS scroll-driven animation, JS 없음 / 미지원 브라우저는 기존 방식 유지)
+   ========================================================================== */
+@supports (animation-timeline: view()) {
+    .storyfilm,
+    .filmpose { transform-style: flat; }
+    .filmpose,
+    .filmpose .filmstill { transform: none; }
+
+    .filmpose { view-timeline: --pose block; }
+
+    .filmpose .filmstill {
+        animation: filmappear 1s linear both;
+        animation-duration: auto;
+        animation-timeline: --pose;
+        /* pose 윗면이 화면 윗면에 닿는 순간(= sticky 로 고정되는 순간)에 나타남 */
+        animation-range: cover 100vh cover calc(100vh + 2px);
+    }
+    /* 첫 장면은 원래대로 아래에서 올라오며 등장 */
+    .filmpose.pose0 .filmstill { animation: none; }
+
+    @keyframes filmappear {
+        from { visibility: hidden; }
+        to   { visibility: visible; }
+    }
+}
