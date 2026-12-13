@@ -4398,26 +4398,43 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     border: 0;
 }
 .tastereplay {
-    display: flex;
-    justify-content: flex-end;
-    align-items: flex-end;
-    padding: 12px;
-}
-.tastereplay span {
-    display: grid;
-    place-items: center;
-    width: 44px;
-    height: 44px;
-    border: 1px solid #96204d;
+    cursor: pointer;
     border-radius: 50%;
-    background: #fff5e3;
-    color: #52142b;
-    font-size: 25px;
-    line-height: 1;
 }
-.tastereplay:hover span, .tastereplay:focus span {
-    background: #52142b;
-    color: #fff5e3;
+.tastereplay::before, .tastereplay::after {
+    position: absolute;
+    color: #f30866;
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    line-height: 1;
+    opacity: 0;
+    pointer-events: none;
+}
+.tastereplay::before {
+    content: "✦";
+    top: 22%;
+    right: 13%;
+    font-size: 34px;
+}
+.tastereplay::after {
+    content: "✧";
+    bottom: 24%;
+    left: 12%;
+    font-size: 27px;
+}
+.tastereplay:hover::before, .tastereplay:hover::after,
+.tastereplay:focus::before, .tastereplay:focus::after {
+    opacity: 1;
+}
+.tastereplay:hover::before, .tastereplay:focus::before {
+    animation: tastetwinkle 1s ease-in-out infinite alternate;
+}
+.tastereplay:hover::after, .tastereplay:focus::after {
+    animation: tastetwinkle 1s .25s ease-in-out infinite alternate;
+}
+@keyframes tastetwinkle {
+    from { opacity: .55; transform: scale(.75) rotate(-12deg); }
+    to { opacity: 1; transform: scale(1.12) rotate(12deg); }
 }
 .tastereplay:focus { outline: 2px solid #96204d; outline-offset: -2px; }
 .tastevideo {
