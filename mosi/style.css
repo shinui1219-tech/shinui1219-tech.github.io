@@ -621,31 +621,45 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     z-index: 2;
 }
 .endingart {
-    display: grid;
-    place-items: center;
+    position: relative;
     height: 100vh;
+    overflow: hidden;
     background: #fff4df;
 }
 .endingtrack .endingart { position: sticky; top: 0; }
 .endingphoto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
     display: block;
-    width: 100%;
-    max-width: 150vh;
+    width: 150vh;
+    min-width: 100%;
+    max-width: none;
     height: auto;
-}
-@media (max-aspect-ratio: 1/1) {
-    .endingphoto { height: 118vw; max-height: 100vh; object-fit: cover; }
+    transform: translate(-50%, -50%);
 }
 @supports (animation-timeline: view()) {
     .endingtrack { top: 782vh; view-timeline: --ending block; }
-    .endingtrack .endingart {
+    .endingtrack .endingart, .endingtrack .endingphoto {
         animation: desk-ending 1s ease-in-out both;
         animation-timeline: --ending;
         animation-range: contain 0% contain 65%;
     }
+    .endingtrack .endingphoto { animation-name: desk-framing; }
     @keyframes desk-ending {
         from { opacity: 0; }
         to { opacity: 1; }
+    }
+    /* Start with the printed carton aligned to the preceding top-down frame. */
+    @keyframes desk-framing {
+        0%, 30% { top: 53%; left: calc(55% - 6.6vh); width: 132vh; min-width: 0; }
+        100% { top: 50%; left: 50%; width: 150vh; min-width: 100%; }
+    }
+    @media (max-aspect-ratio: 1/1) {
+        @keyframes desk-framing {
+            0%, 30% { top: 61%; left: 50.7%; width: 132vw; min-width: 0; }
+            100% { top: 50%; left: 50%; width: 150vh; min-width: 100%; }
+        }
     }
 }
 
