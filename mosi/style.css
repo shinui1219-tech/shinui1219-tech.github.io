@@ -582,7 +582,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .group12 .filmimage { top: 15.263158vh; right: 20.263158vh; bottom: 11.052632vh; left: 6.052632vh; }
 .group13 .filmimage { top: 15.263158vh; right: 20.263158vh; bottom: 11.052632vh; left: 5.789474vh; }
 .group14 .filmstill::before {
-    background-image: url("img/topshrimpfive.webp?v=4");
+    background-image: url("img/topshrimpfive.webp?v=63");
     background-size: 75.24% 75.24%;
     background-position: 20.77% 58.08%;
 }
@@ -611,7 +611,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .group11 .filmimage { top: 14.545455vw; right: 19.090909vw; bottom: calc(40vh - 50vw + 10vw); left: 5.454545vw; }
     .group12 .filmimage { top: 14.545455vw; right: 19.545455vw; bottom: calc(40vh - 50vw + 10.454545vw); left: 5.454545vw; }
     .group13 .filmimage { top: 14.545455vw; right: 19.545455vw; bottom: calc(40vh - 50vw + 10.454545vw); left: 5.454545vw; }
-    .group14 .filmstill::before { background-image: url("img/topshrimpfive720.webp?v=4"); }
+    .group14 .filmstill::before { background-image: url("img/topshrimpfive720.webp?v=63"); }
 }
 
 
@@ -642,7 +642,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .endingdesk {
     position: absolute;
     top: 0; right: 0; bottom: 0; left: 0;
-    background: url("img/desk-plate.webp") center / cover no-repeat;
+    background: url("img/desk-plate.webp?v=63") center / cover no-repeat;
 }
 .endingcarton {
     position: absolute;
@@ -651,7 +651,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     width: 75.24vh;
     height: 75.24vh;
     transform: translate(-50%, -50%);
-    background: url("img/topshrimpfive.webp?v=4") center / contain no-repeat;
+    background: url("img/topshrimpfive.webp?v=63") center / contain no-repeat;
     filter: drop-shadow(.55vmin .85vmin .55vmin rgba(64, 29, 12, .36))
         drop-shadow(3.2vmin 4.8vmin 1.65vmin rgba(74, 34, 15, .44));
 }
@@ -661,7 +661,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
         left: 50%;
         width: 75.24vw;
         height: 75.24vw;
-        background-image: url("img/topshrimpfive720.webp?v=4");
+        background-image: url("img/topshrimpfive720.webp?v=63");
     }
 }
 
@@ -2737,7 +2737,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     right: 0;
     bottom: 0;
     left: 0;
-    background: url("img/game/chiliboard.svg?v=6") left center / 400% 100% no-repeat;
+    background: url("img/game/chiliboard.svg?v=63") left center / 400% 100% no-repeat;
 }
 .chiliknife {
     position: absolute;
