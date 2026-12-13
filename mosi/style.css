@@ -639,7 +639,8 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     height: 75.24vh;
     transform: translate(-50%, -50%);
     background: url("img/topshrimpfive.webp?v=4") center / contain no-repeat;
-    filter: drop-shadow(1.1vh 1.7vh 1.25vh rgba(75, 36, 15, .39));
+    filter: drop-shadow(.55vmin .85vmin .55vmin rgba(64, 29, 12, .36))
+        drop-shadow(3.2vmin 4.8vmin 1.65vmin rgba(74, 34, 15, .44));
 }
 @media (max-aspect-ratio: 1/1) {
     .endingcarton {
@@ -660,8 +661,14 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .endingtrack .endingcarton { animation-name: desk-settle; }
     @keyframes desk-reveal { from { opacity: 0; } to { opacity: 1; } }
     @keyframes desk-settle {
-        from { filter: drop-shadow(0 0 0 rgba(75, 36, 15, 0)); }
-        to { filter: drop-shadow(1.1vh 1.7vh 1.25vh rgba(75, 36, 15, .39)); }
+        from {
+            filter: drop-shadow(0 0 0 rgba(64, 29, 12, 0))
+                drop-shadow(0 0 0 rgba(74, 34, 15, 0));
+        }
+        to {
+            filter: drop-shadow(.55vmin .85vmin .55vmin rgba(64, 29, 12, .36))
+                drop-shadow(3.2vmin 4.8vmin 1.65vmin rgba(74, 34, 15, .44));
+        }
     }
 }
 
