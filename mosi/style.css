@@ -3678,15 +3678,20 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .productcopy p:not(.productname) { line-height: 1.65; max-width: 30em; font-size: 18px; margin: 0 0 14px; }
 .productcopy p.productsubtitle { font-size: 27px; font-weight: 900; line-height: 1.32; }
 .productfigure {
-    display: grid;
-    grid-template-columns: minmax(0, 36fr) minmax(0, 64fr);
-    align-items: end;
+    position: relative;
     margin: 0;
 }
 .productfigure img {
     display: block;
     width: 100%;
     height: auto;
+}
+.productfigure .productchef {
+    position: absolute;
+    width: 44%;
+    height: auto;
+    left: 5%;
+    bottom: 23%;
 }
 @media (min-width: 1410px) {
     .productcopy h1 { font-size: 144px; }
