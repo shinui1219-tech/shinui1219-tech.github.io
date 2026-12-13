@@ -3774,7 +3774,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .cookcaption {
     position: relative;
     height: 114.8vh;
-    padding-top: calc(33vh + 180px);
+    padding-top: calc(33vh + 72px);
 }
 .cookcaption:last-child { height: 188.8vh; }
 .captionbody {
@@ -3784,22 +3784,14 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .captionfollow { margin-top: .28em; }
 
 @media screen and (prefers-reduced-motion: no-preference) {
-    .captionbody .copytravel {
+    .captionsentence .copytravel, .captionfollow .copytravel {
         top: 0;
         height: 160%;
-        transform: translateY(62.5%) scaleY(-1.666667);
-    }
-    .captionbody .copyface {
-        height: 62.5%;
-        transform: scaleY(-.6);
-    }
-    .captionstep .copyface { top: calc(33vh + 172px); }
-    .captiontitle .copyface { top: calc(33vh + 180px); }
-    .captionsentence .copytravel, .captionfollow .copytravel {
         transform: translateY(-37.5%) matrix(1, 0, .37, -1.666667, 0, 0);
         transform-origin: 0 37.5%;
     }
     .captionsentence .copyface, .captionfollow .copyface {
+        height: 62.5%;
         transform: matrix(1, 0, .222, -.6, 0, 0);
     }
     .captionsentence .copyface { top: calc(33vh + 203px); }
@@ -3926,7 +3918,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .processnav { height: 58px; }
     .cookstory { padding: 0 6%; }
     .cookcaptions { left: 6%; width: 88%; }
-    .cookcaption { padding-top: calc(65.789474vw + 229px); }
+    .cookcaption { padding-top: calc(65.789474vw + 121px); }
     .cookstill, .cookmatte i { top: 58px; height: calc(65.789474vw + 16px); }
     .cookmatte i::before { height: calc(100vh + 10px); }
     .cookmatte i::after { top: calc(10px + 65.789474vw); }
@@ -3989,8 +3981,6 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .captionfollow .copyface { top: calc(33vh + 196px); }
 }
 @media screen and (prefers-reduced-motion: no-preference) and (max-width: 800px) and (max-aspect-ratio: 1/1) {
-    .captionstep .copyface { top: calc(65.789474vw + 221px); }
-    .captiontitle .copyface { top: calc(65.789474vw + 229px); }
     .captionsentence .copyface { top: calc(65.789474vw + 247px); }
     .captionfollow .copyface { top: calc(65.789474vw + 249px); }
 }
