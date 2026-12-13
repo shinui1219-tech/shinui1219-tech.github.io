@@ -615,10 +615,10 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 }
 
 
-/* A single photograph fades in over the original top-down shot. */
+/* The desk scrolls in behind the stationary carton. */
 .endingtrack {
     position: absolute;
-    top: 990vh;
+    top: 890vh;
     right: 0;
     bottom: 0;
     left: 0;
@@ -630,6 +630,15 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     overflow: hidden;
 }
 .endingtrack .endingart { position: sticky; top: 0; }
+.endingbackdrop {
+    position: absolute;
+    top: 100vh;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+.endingtrack > .endingart { z-index: 1; }
+
 .endingdesk {
     position: absolute;
     top: 0; right: 0; bottom: 0; left: 0;
