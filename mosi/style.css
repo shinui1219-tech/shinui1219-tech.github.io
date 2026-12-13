@@ -366,7 +366,6 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .filmblend {
     position: relative;
     margin-top: -100vh;
-    contain: layout paint;
     pointer-events: none;
 }
 
@@ -4395,44 +4394,20 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     width: 100%;
     height: 100%;
     border: 0;
-    transition: transform .24s ease-out, filter .24s ease-out;
+    transition: transform .24s ease-out;
 }
 .tasteplayer:hover .tastemotion, .tasteplayer:focus-within .tastemotion {
     transform: scale(1.035);
-    filter: brightness(1.07) saturate(1.08);
 }
 .tastereplay {
     cursor: pointer;
     border-radius: 50%;
 }
 .tastereplay::before, .tastereplay::after {
-    position: absolute;
-    color: #f30866;
-    font-family: Arial, sans-serif;
-    font-weight: 700;
-    line-height: 1;
-    opacity: 0;
-    pointer-events: none;
-}
-.tastereplay::before {
-    content: "✦";
-    top: 22%;
-    right: 13%;
-    font-size: 46px;
-}
-.tastereplay::after {
-    content: "한 번 더 보기 ↻";
-    bottom: 8%;
-    left: 50%;
-    padding: 11px 17px;
-    border-radius: 999px;
-    background: #52142b;
-    color: #fff4df;
-    font-family: Arial, sans-serif;
-    font-size: 16px;
-    white-space: nowrap;
-    transform: translate(-50%, 6px);
-    transition: opacity .2s ease-out, transform .2s ease-out;
+    content: "✧";
+    bottom: 24%;
+    left: 12%;
+    font-size: 34px;
 }
 .tastereplay:hover::before, .tastereplay:hover::after,
 .tastereplay:focus::before, .tastereplay:focus::after {
@@ -4442,7 +4417,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     animation: tastetwinkle 1s ease-in-out infinite alternate;
 }
 .tastereplay:hover::after, .tastereplay:focus::after {
-    transform: translate(-50%, 0);
+    animation: tastetwinkle 1s .25s ease-in-out infinite alternate;
 }
 @keyframes tastetwinkle {
     from { opacity: .55; transform: scale(.75) rotate(-12deg); }
