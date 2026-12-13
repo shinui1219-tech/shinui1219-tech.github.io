@@ -375,7 +375,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 
 .storyfilm {
     position: relative;
-    height: 1090vh;
+    height: 890vh;
     transform-style: preserve-3d;
 }
 
@@ -519,7 +519,6 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     position: absolute;
     display: block;
     overflow: hidden;
-    contain: paint;
 }
 
 .frameimage img {
@@ -615,28 +614,10 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 }
 
 
-/* The desk slides behind the existing final frame, which stays in place. */
-.endingtrack {
-    position: absolute;
-    top: 990vh;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    transform: translateZ(-3.57vh);
-}
 .endingart {
     position: relative;
     height: 100vh;
     overflow: hidden;
-}
-.endingtrack .endingart { position: sticky; top: 0; }
-.group14 .filmstill,
-.group14 .filmstill::before { background-color: transparent; }
-
-.endingdesk {
-    position: absolute;
-    top: 0; right: 0; bottom: 0; left: 0;
-    background: url("img/desk-plate.webp?v=63") center / cover no-repeat;
 }
 .endingcarton {
     position: absolute;
