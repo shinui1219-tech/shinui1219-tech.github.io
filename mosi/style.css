@@ -4269,23 +4269,9 @@ a.logo:hover, a.logo:focus { transform: rotate(-3deg) translateY(-2px); }
 
 
 
-.turn-hold {
-    position: absolute;
-    top: 345vh;
-    height: 190vh;
-    left: 0;
-    right: 0;
-    pointer-events: none;
+/* Separate nearly coplanar frames at the middle of the turn. */
+.group8, .group9 {
+    z-index: 1;
+    transform: translateZ(1px);
 }
-.turn-still {
-    position: sticky;
-    top: 0;
-    left: 0;
-    width: 100vh;
-    height: 100vh;
-    margin-left: calc(55% - 50vh);
-    background: #fff4df;
-}
-@media (max-aspect-ratio: 1/1) {
-    .turn-still { margin-left: 0; width: 100%; }
-}
+.group8 .filmstill, .group9 .filmstill { transform: none; }
