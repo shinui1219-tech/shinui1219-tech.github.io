@@ -4292,27 +4292,6 @@ a.logo:hover, a.logo:focus { transform: rotate(-3deg) translateY(-2px); }
 .mixfeedback span { box-shadow: 0 2px 7px rgba(82, 20, 43, .27); font-size: 14px; }
 .stagegrade { width: 170px; }
 
-/* Full scenes scroll in order without overlapping frame layers. */
-.story-scene {
-    position: relative;
-    display: grid;
-    place-items: center;
-    min-height: 100vh;
-    overflow: hidden;
-}
-.story-scene img {
-    position: relative;
-    display: block;
-    width: 82%;
-    max-width: 76vh;
-    max-height: 78vh;
-    object-fit: contain;
-}
-.story-scene p {
-    position: absolute;
-    bottom: 24px;
-    left: 5%;
-    margin: 0;
-    color: #be1450;
-    font: 700 14px/1.35 "Courier New", monospace;
+@media (prefers-reduced-motion: reduce) {
+    .story-ending { display: none; }
 }
