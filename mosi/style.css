@@ -3686,13 +3686,6 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     width: 100%;
     height: auto;
 }
-.productfigure .productchef {
-    position: absolute;
-    width: 44%;
-    height: auto;
-    left: 5%;
-    bottom: 23%;
-}
 @media (min-width: 1410px) {
     .productcopy h1 { font-size: 144px; }
 }
@@ -4151,12 +4144,11 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     margin: 0;
     min-width: 0;
 }
-/* Navigating only the player restarts the original clip. */
 .tasteplayer {
     position: relative;
     padding-top: 100%;
 }
-.tastemotion, .tastereplay {
+.tastemotion {
     position: absolute;
     top: 0; right: 0; bottom: 0; left: 0;
 }
@@ -4169,24 +4161,6 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 }
 .tasteplayer:hover .tastemotion, .tasteplayer:focus-within .tastemotion {
     transform: scale(1.035);
-}
-.tastereplay {
-    cursor: pointer;
-    border-radius: 50%;
-}
-.tastereplay:focus { outline: 2px solid #96204d; outline-offset: -2px; }
-.tastevideo {
-    margin: 0;
-    background: #fff5e3;
-}
-.tastevideo video {
-    position: absolute;
-    top: 0;
-    left: 0;
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
 }
 .tasteart {
     display: none;
