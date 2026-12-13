@@ -4328,3 +4328,7 @@ a.logo:hover, a.logo:focus { transform: rotate(-3deg) translateY(-2px); }
 .mixfeedback .mixloss, .stagegrade .slotone { color: #fff4df; background: #711538; }
 .mixfeedback span { box-shadow: 0 2px 7px rgba(82, 20, 43, .27); font-size: 14px; }
 .stagegrade { width: 170px; }
+
+/* Keep the original opening frames visible through the turn. */
+.group8, .group9 { z-index: 1; transform: translateZ(1px); }
+.group8 .filmstill, .group9 .filmstill { transform: none; }
