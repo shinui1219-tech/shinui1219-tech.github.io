@@ -203,6 +203,10 @@ header a:focus, footer a:focus, .trucklink:focus, .nextlinks a:focus,
 }
 
 .next {
+    /* Cover the subpixel seam where the sticky ending meets the menu. */
+    position: relative;
+    z-index: 3;
+    margin-top: -2px;
     background: #52142b;
     color: #fff4df;
     padding: 36px 6%;
