@@ -615,14 +615,14 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 }
 
 
-/* The desk scrolls in behind the stationary carton. */
+/* The desk slides behind the existing final frame, which stays in place. */
 .endingtrack {
     position: absolute;
-    top: 890vh;
+    top: 990vh;
     right: 0;
     bottom: 0;
     left: 0;
-    z-index: 2;
+    transform: translateZ(-3.57vh);
 }
 .endingart {
     position: relative;
@@ -630,14 +630,8 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     overflow: hidden;
 }
 .endingtrack .endingart { position: sticky; top: 0; }
-.endingbackdrop {
-    position: absolute;
-    top: 100vh;
-    right: 0;
-    bottom: 0;
-    left: 0;
-}
-.endingtrack > .endingart { z-index: 1; }
+.group14 .filmstill,
+.group14 .filmstill::before { background-color: transparent; }
 
 .endingdesk {
     position: absolute;
@@ -4292,6 +4286,3 @@ a.logo:hover, a.logo:focus { transform: rotate(-3deg) translateY(-2px); }
 .mixfeedback span { box-shadow: 0 2px 7px rgba(82, 20, 43, .27); font-size: 14px; }
 .stagegrade { width: 170px; }
 
-@media (prefers-reduced-motion: reduce) {
-    .story-ending { display: none; }
-}
