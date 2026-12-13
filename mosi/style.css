@@ -611,161 +611,42 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 }
 
 
-.endingtrack { position: absolute; top: 990vh; right: 0; bottom: 0; left: 0; z-index: 2; }
-.endingart { position: relative; height: 100vh; color: #52142b; overflow: hidden; }
-.endingtrack .endingart { position: sticky; top: 0; background: #fff4df; }
-.endingart::before {
-    content: "CHILI\A GARLIC.";
+/* A single photograph fades in over the original top-down shot. */
+.endingtrack {
     position: absolute;
-    top: 47%;
-    left: 7%;
-    transform: translateY(-50%);
-    white-space: pre;
-    font: 900 14.5vw/.77 Impact, "Arial Black", sans-serif;
-    letter-spacing: -.045em;
-    color: #cf1257;
+    top: 990vh;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
 }
-.endingart::after {
-    content: "새우 칠리 갈릭 볶음면";
-    position: absolute;
-    bottom: 11%;
-    left: 7%;
-    font-size: 20px;
-    font-weight: 800;
+.endingart {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    background: #fff4df;
 }
-
-.endingpack {
-    position: absolute;
-    top: 52%;
-    left: 68%;
+.endingtrack .endingart { position: sticky; top: 0; }
+.endingphoto {
     display: block;
-    width: 75.24vh;
-    height: 75.24vh;
-    transform: translate(-50%, -50%) scale(1.04);
-    perspective: 100vh;
+    width: 100%;
+    max-width: 150vh;
+    height: auto;
 }
-.endingpack i {
-    position: absolute;
-    top: 0; right: 0; bottom: 0; left: 0;
-    display: block;
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-.endingtop {
-    background-image: url("img/topshrimpfive.webp?v=4");
-    opacity: 0;
-}
-.endingmockup { background-image: url("img/endingmockup.webp?v=1"); }
-
-.endingframe { background-image: url("img/endingmockup.webp?v=1"); }
-
-@supports (animation-timeline: view()) {
-    .endingtrack {
-        top: 782vh;
-        view-timeline: --ending block;
-    }
-    .endingtrack .endingart {
-        animation: ending-visible 1s steps(1, end) both;
-        animation-timeline: --ending;
-        animation-range: entry 0% contain 0%;
-    }
-    .endingtrack .endingpack, .endingtrack .endingframe,
-    .endingtrack .endingart::before, .endingtrack .endingart::after {
-        animation-duration: 1s;
-        animation-fill-mode: both;
-        animation-timeline: --ending;
-        animation-range: contain 0% contain 66.35%;
-    }
-    .endingtrack .endingpack { animation-name: ending-position; animation-timing-function: ease-in-out; }
-    .endingtrack .endingframe {
-        background-size: 600% 100%;
-        animation-name: ending-frames;
-        animation-timing-function: steps(1, end);
-    }
-    .endingtrack .endingart::before, .endingtrack .endingart::after { animation-name: ending-caption; }
-    @keyframes ending-visible { from { visibility: hidden; } to { visibility: visible; } }
-    @keyframes ending-position {
-        from { left: calc(55% - 7.24vh); transform: translate(-50%, -50%); }
-        to { left: 68%; transform: translate(-50%, -50%) scale(1.04); }
-    }
-    @keyframes ending-caption { 0%, 32% { opacity: 0; } 83%, 100% { opacity: 1; } }
-    @keyframes ending-frames {
-        0.00000% { background-image: url("img/story/ending0.webp?v=2"); background-position: 0% 0; }
-        2.12766% { background-image: url("img/story/ending0.webp?v=2"); background-position: 20% 0; }
-        4.25532% { background-image: url("img/story/ending0.webp?v=2"); background-position: 40% 0; }
-        6.38298% { background-image: url("img/story/ending0.webp?v=2"); background-position: 60% 0; }
-        8.51064% { background-image: url("img/story/ending0.webp?v=2"); background-position: 80% 0; }
-        10.63830% { background-image: url("img/story/ending0.webp?v=2"); background-position: 100% 0; }
-        12.76596% { background-image: url("img/story/ending1.webp?v=2"); background-position: 0% 0; }
-        14.89362% { background-image: url("img/story/ending1.webp?v=2"); background-position: 20% 0; }
-        17.02128% { background-image: url("img/story/ending1.webp?v=2"); background-position: 40% 0; }
-        19.14894% { background-image: url("img/story/ending1.webp?v=2"); background-position: 60% 0; }
-        21.27660% { background-image: url("img/story/ending1.webp?v=2"); background-position: 80% 0; }
-        23.40426% { background-image: url("img/story/ending1.webp?v=2"); background-position: 100% 0; }
-        25.53191% { background-image: url("img/story/ending2.webp?v=2"); background-position: 0% 0; }
-        27.65957% { background-image: url("img/story/ending2.webp?v=2"); background-position: 20% 0; }
-        29.78723% { background-image: url("img/story/ending2.webp?v=2"); background-position: 40% 0; }
-        31.91489% { background-image: url("img/story/ending2.webp?v=2"); background-position: 60% 0; }
-        34.04255% { background-image: url("img/story/ending2.webp?v=2"); background-position: 80% 0; }
-        36.17021% { background-image: url("img/story/ending2.webp?v=2"); background-position: 100% 0; }
-        38.29787% { background-image: url("img/story/ending3.webp?v=2"); background-position: 0% 0; }
-        40.42553% { background-image: url("img/story/ending3.webp?v=2"); background-position: 20% 0; }
-        42.55319% { background-image: url("img/story/ending3.webp?v=2"); background-position: 40% 0; }
-        44.68085% { background-image: url("img/story/ending3.webp?v=2"); background-position: 60% 0; }
-        46.80851% { background-image: url("img/story/ending3.webp?v=2"); background-position: 80% 0; }
-        48.93617% { background-image: url("img/story/ending3.webp?v=2"); background-position: 100% 0; }
-        51.06383% { background-image: url("img/story/ending4.webp?v=2"); background-position: 0% 0; }
-        53.19149% { background-image: url("img/story/ending4.webp?v=2"); background-position: 20% 0; }
-        55.31915% { background-image: url("img/story/ending4.webp?v=2"); background-position: 40% 0; }
-        57.44681% { background-image: url("img/story/ending4.webp?v=2"); background-position: 60% 0; }
-        59.57447% { background-image: url("img/story/ending4.webp?v=2"); background-position: 80% 0; }
-        61.70213% { background-image: url("img/story/ending4.webp?v=2"); background-position: 100% 0; }
-        63.82979% { background-image: url("img/story/ending5.webp?v=2"); background-position: 0% 0; }
-        65.95745% { background-image: url("img/story/ending5.webp?v=2"); background-position: 20% 0; }
-        68.08511% { background-image: url("img/story/ending5.webp?v=2"); background-position: 40% 0; }
-        70.21277% { background-image: url("img/story/ending5.webp?v=2"); background-position: 60% 0; }
-        72.34043% { background-image: url("img/story/ending5.webp?v=2"); background-position: 80% 0; }
-        74.46809% { background-image: url("img/story/ending5.webp?v=2"); background-position: 100% 0; }
-        76.59574% { background-image: url("img/story/ending6.webp?v=2"); background-position: 0% 0; }
-        78.72340% { background-image: url("img/story/ending6.webp?v=2"); background-position: 20% 0; }
-        80.85106% { background-image: url("img/story/ending6.webp?v=2"); background-position: 40% 0; }
-        82.97872% { background-image: url("img/story/ending6.webp?v=2"); background-position: 60% 0; }
-        85.10638% { background-image: url("img/story/ending6.webp?v=2"); background-position: 80% 0; }
-        87.23404% { background-image: url("img/story/ending6.webp?v=2"); background-position: 100% 0; }
-        89.36170% { background-image: url("img/story/ending7.webp?v=2"); background-position: 0% 0; }
-        91.48936% { background-image: url("img/story/ending7.webp?v=2"); background-position: 20% 0; }
-        93.61702% { background-image: url("img/story/ending7.webp?v=2"); background-position: 40% 0; }
-        95.74468% { background-image: url("img/story/ending7.webp?v=2"); background-position: 60% 0; }
-        97.87234% { background-image: url("img/story/ending7.webp?v=2"); background-position: 80% 0; }
-        100.00000% { background-image: url("img/story/ending7.webp?v=2"); background-position: 100% 0; }
-    }
-    @media (max-aspect-ratio: 1/1) {
-        @keyframes ending-position {
-            from { left: 50%; transform: translate(-50%, -50%); }
-            to { left: 50%; transform: translate(-50%, -50%) scale(1.04); }
-        }
-    }
-}
-
-@media (min-aspect-ratio: 1/1) and (max-aspect-ratio: 3/2) {
-    .endingpack { max-width: 63vw; }
-}
-
 @media (max-aspect-ratio: 1/1) {
-    .endingart::before {
-        top: 21%;
-        left: 7%;
-        font-size: 23vw;
+    .endingphoto { height: 118vw; max-height: 100vh; object-fit: cover; }
+}
+@supports (animation-timeline: view()) {
+    .endingtrack { top: 782vh; view-timeline: --ending block; }
+    .endingtrack .endingart {
+        animation: desk-ending 1s ease-in-out both;
+        animation-timeline: --ending;
+        animation-range: contain 0% contain 65%;
     }
-    .endingart::after { bottom: 7%; font-size: 17px; }
-    .story .endingart .endingpack {
-        top: 60%;
-        left: 50%;
-        width: 75.24vw;
-        height: 75.24vw;
+    @keyframes desk-ending {
+        from { opacity: 0; }
+        to { opacity: 1; }
     }
-    .endingtop { background-image: url("img/topshrimpfive720.webp?v=4"); }
 }
 
 .copyline, .copymeasure {
