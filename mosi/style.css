@@ -375,7 +375,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 
 .storyfilm {
     position: relative;
-    height: 890vh;
+    height: 1090vh;
     transform-style: preserve-3d;
 }
 
@@ -462,7 +462,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .pose66 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.0001355774,0, 0,0,1,0, 0,0,0,1); }
 .pose68 { top: 367.340638vh; height: 115.565634vh; transform: translateZ(-3.5789080756vh) matrix3d(1,0,0,0, 0,1,-0.0000728272,0, 0,0,1,0, 0,0,0,1); }
 .pose68 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.0000728272,0, 0,0,1,0, 0,0,0,1); }
-.pose71 { top: 379.053985vh; height: 126vh; transform: translateZ(-3.5797711258vh) matrix3d(1,0,0,0, 0,1,-0.0000218107,0, 0,0,1,0, 0,0,0,1); }
+.pose71 { top: 379.053985vh; height: 112.175260vh; transform: translateZ(-3.5797711258vh) matrix3d(1,0,0,0, 0,1,-0.0000218107,0, 0,0,1,0, 0,0,0,1); }
 .pose71 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.0000218107,0, 0,0,1,0, 0,0,0,1); }
 .pose72 { top: 390.770755vh; height: 115.425260vh; transform: translateZ(-3.5800366772vh) matrix3d(1,0,0,0, 0,1,0.0000218107,0, 0,0,1,0, 0,0,0,1); }
 .pose72 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.0000218107,0, 0,0,1,0, 0,0,0,1); }
@@ -519,6 +519,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     position: absolute;
     display: block;
     overflow: hidden;
+    contain: paint;
 }
 
 .frameimage img {
@@ -581,7 +582,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .group12 .filmimage { top: 15.263158vh; right: 20.263158vh; bottom: 11.052632vh; left: 6.052632vh; }
 .group13 .filmimage { top: 15.263158vh; right: 20.263158vh; bottom: 11.052632vh; left: 5.789474vh; }
 .group14 .filmstill::before {
-    background-image: url("img/topshrimpfive.webp?v=63");
+    background-image: url("img/topshrimpfive.webp?v=4");
     background-size: 75.24% 75.24%;
     background-position: 20.77% 58.08%;
 }
@@ -610,14 +611,29 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     .group11 .filmimage { top: 14.545455vw; right: 19.090909vw; bottom: calc(40vh - 50vw + 10vw); left: 5.454545vw; }
     .group12 .filmimage { top: 14.545455vw; right: 19.545455vw; bottom: calc(40vh - 50vw + 10.454545vw); left: 5.454545vw; }
     .group13 .filmimage { top: 14.545455vw; right: 19.545455vw; bottom: calc(40vh - 50vw + 10.454545vw); left: 5.454545vw; }
-    .group14 .filmstill::before { background-image: url("img/topshrimpfive720.webp?v=63"); }
+    .group14 .filmstill::before { background-image: url("img/topshrimpfive720.webp?v=4"); }
 }
 
 
+/* A single photograph fades in over the original top-down shot. */
+.endingtrack {
+    position: absolute;
+    top: 990vh;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+}
 .endingart {
     position: relative;
     height: 100vh;
     overflow: hidden;
+}
+.endingtrack .endingart { position: sticky; top: 0; }
+.endingdesk {
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background: url("img/desk-plate.webp") center / cover no-repeat;
 }
 .endingcarton {
     position: absolute;
@@ -626,7 +642,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     width: 75.24vh;
     height: 75.24vh;
     transform: translate(-50%, -50%);
-    background: url("img/topshrimpfive.webp?v=63") center / contain no-repeat;
+    background: url("img/topshrimpfive.webp?v=4") center / contain no-repeat;
     filter: drop-shadow(.55vmin .85vmin .55vmin rgba(64, 29, 12, .36))
         drop-shadow(3.2vmin 4.8vmin 1.65vmin rgba(74, 34, 15, .44));
 }
@@ -636,7 +652,27 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
         left: 50%;
         width: 75.24vw;
         height: 75.24vw;
-        background-image: url("img/topshrimpfive720.webp?v=63");
+        background-image: url("img/topshrimpfive720.webp?v=4");
+    }
+}
+@supports (animation-timeline: view()) {
+    .endingtrack { top: 782vh; view-timeline: --ending block; }
+    .endingtrack .endingart, .endingtrack .endingcarton {
+        animation: desk-reveal 1s ease-in-out both;
+        animation-timeline: --ending;
+        animation-range: contain 0% contain 65%;
+    }
+    .endingtrack .endingcarton { animation-name: desk-settle; }
+    @keyframes desk-reveal { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes desk-settle {
+        from {
+            filter: drop-shadow(0 0 0 rgba(64, 29, 12, 0))
+                drop-shadow(0 0 0 rgba(74, 34, 15, 0));
+        }
+        to {
+            filter: drop-shadow(.55vmin .85vmin .55vmin rgba(64, 29, 12, .36))
+                drop-shadow(3.2vmin 4.8vmin 1.65vmin rgba(74, 34, 15, .44));
+        }
     }
 }
 
@@ -1089,7 +1125,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .orderreceipt {
     position: absolute;
     right: auto;
-    top: 50%;
+    bottom: 16px;
     left: 50%;
     min-width: 241px;
     max-width: 340px;
@@ -1100,7 +1136,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     padding: 11px 14px 14px;
     border-top: 5px solid #e64b6a;
     visibility: hidden;
-    transform: translate(-50%, -50%);
+    transform: translate(-50%, 0);
 }
 
 @media (min-width: 764px) {
@@ -1154,7 +1190,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 @keyframes handreceipt {
     from {
         opacity: 0;
-        transform: translate(-50%, calc(-50% + 10px));
+        transform: translateX(-50%) translateY(10px);
     }
 }
 
@@ -2712,7 +2748,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     right: 0;
     bottom: 0;
     left: 0;
-    background: url("img/game/chiliboard.svg?v=63") left center / 400% 100% no-repeat;
+    background: url("img/game/chiliboard.svg?v=6") left center / 400% 100% no-repeat;
 }
 .chiliknife {
     position: absolute;
@@ -3650,6 +3686,13 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     width: 100%;
     height: auto;
 }
+.productfigure .productchef {
+    position: absolute;
+    width: 44%;
+    height: auto;
+    left: 5%;
+    bottom: 23%;
+}
 @media (min-width: 1410px) {
     .productcopy h1 { font-size: 144px; }
 }
@@ -4108,11 +4151,12 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     margin: 0;
     min-width: 0;
 }
+/* Navigating only the player restarts the original clip. */
 .tasteplayer {
     position: relative;
     padding-top: 100%;
 }
-.tastemotion {
+.tastemotion, .tastereplay {
     position: absolute;
     top: 0; right: 0; bottom: 0; left: 0;
 }
@@ -4125,6 +4169,24 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 }
 .tasteplayer:hover .tastemotion, .tasteplayer:focus-within .tastemotion {
     transform: scale(1.035);
+}
+.tastereplay {
+    cursor: pointer;
+    border-radius: 50%;
+}
+.tastereplay:focus { outline: 2px solid #96204d; outline-offset: -2px; }
+.tastevideo {
+    margin: 0;
+    background: #fff5e3;
+}
+.tastevideo video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 .tasteart {
     display: none;
@@ -4266,12 +4328,3 @@ a.logo:hover, a.logo:focus { transform: rotate(-3deg) translateY(-2px); }
 .mixfeedback .mixloss, .stagegrade .slotone { color: #fff4df; background: #711538; }
 .mixfeedback span { box-shadow: 0 2px 7px rgba(82, 20, 43, .27); font-size: 14px; }
 .stagegrade { width: 170px; }
-
-
-
-/* Separate nearly coplanar frames at the middle of the turn. */
-.group8, .group9 {
-    z-index: 1;
-    transform: translateZ(1px);
-}
-.group8 .filmstill, .group9 .filmstill { transform: none; }
