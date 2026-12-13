@@ -624,42 +624,44 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
     position: relative;
     height: 100vh;
     overflow: hidden;
-    background: #fff4df;
 }
 .endingtrack .endingart { position: sticky; top: 0; }
-.endingphoto {
+.endingdesk {
     position: absolute;
-    top: 50%;
-    left: 50%;
-    display: block;
-    width: 150vh;
-    min-width: 100%;
-    max-width: none;
-    height: auto;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background: url("img/desk-plate.webp") center / cover no-repeat;
+}
+.endingcarton {
+    position: absolute;
+    top: 52%;
+    left: calc(55% - 7.237348vh);
+    width: 75.24vh;
+    height: 75.24vh;
     transform: translate(-50%, -50%);
+    background: url("img/topshrimpfive.webp?v=4") center / contain no-repeat;
+    filter: drop-shadow(1.1vh 1.7vh 1.25vh rgba(75, 36, 15, .39));
+}
+@media (max-aspect-ratio: 1/1) {
+    .endingcarton {
+        top: calc(60% + 2.000608vw);
+        left: 50%;
+        width: 75.24vw;
+        height: 75.24vw;
+        background-image: url("img/topshrimpfive720.webp?v=4");
+    }
 }
 @supports (animation-timeline: view()) {
     .endingtrack { top: 782vh; view-timeline: --ending block; }
-    .endingtrack .endingart, .endingtrack .endingphoto {
-        animation: desk-ending 1s ease-in-out both;
+    .endingtrack .endingart, .endingtrack .endingcarton {
+        animation: desk-reveal 1s ease-in-out both;
         animation-timeline: --ending;
         animation-range: contain 0% contain 65%;
     }
-    .endingtrack .endingphoto { animation-name: desk-framing; }
-    @keyframes desk-ending {
-        from { opacity: 0; }
-        to { opacity: 1; }
-    }
-    /* Start with the printed carton aligned to the preceding top-down frame. */
-    @keyframes desk-framing {
-        0%, 30% { top: 53%; left: calc(55% - 6.6vh); width: 132vh; min-width: 0; }
-        100% { top: 50%; left: 50%; width: 150vh; min-width: 100%; }
-    }
-    @media (max-aspect-ratio: 1/1) {
-        @keyframes desk-framing {
-            0%, 30% { top: 61%; left: 50.7%; width: 132vw; min-width: 0; }
-            100% { top: 50%; left: 50%; width: 150vh; min-width: 100%; }
-        }
+    .endingtrack .endingcarton { animation-name: desk-settle; }
+    @keyframes desk-reveal { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes desk-settle {
+        from { filter: drop-shadow(0 0 0 rgba(75, 36, 15, 0)); }
+        to { filter: drop-shadow(1.1vh 1.7vh 1.25vh rgba(75, 36, 15, .39)); }
     }
 }
 
