@@ -462,7 +462,7 @@ footer > span { font: 700 13px/1.4 "Courier New", monospace; }
 .pose66 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.0001355774,0, 0,0,1,0, 0,0,0,1); }
 .pose68 { top: 367.340638vh; height: 115.565634vh; transform: translateZ(-3.5789080756vh) matrix3d(1,0,0,0, 0,1,-0.0000728272,0, 0,0,1,0, 0,0,0,1); }
 .pose68 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.0000728272,0, 0,0,1,0, 0,0,0,1); }
-.pose71 { top: 379.053985vh; height: 112.175260vh; transform: translateZ(-3.5797711258vh) matrix3d(1,0,0,0, 0,1,-0.0000218107,0, 0,0,1,0, 0,0,0,1); }
+.pose71 { top: 379.053985vh; height: 126vh; transform: translateZ(-3.5797711258vh) matrix3d(1,0,0,0, 0,1,-0.0000218107,0, 0,0,1,0, 0,0,0,1); }
 .pose71 .filmstill { transform: matrix3d(1,0,0,0, 0,1,0.0000218107,0, 0,0,1,0, 0,0,0,1); }
 .pose72 { top: 390.770755vh; height: 115.425260vh; transform: translateZ(-3.5800366772vh) matrix3d(1,0,0,0, 0,1,0.0000218107,0, 0,0,1,0, 0,0,0,1); }
 .pose72 .filmstill { transform: matrix3d(1,0,0,0, 0,1,-0.0000218107,0, 0,0,1,0, 0,0,0,1); }
@@ -4267,3 +4267,25 @@ a.logo:hover, a.logo:focus { transform: rotate(-3deg) translateY(-2px); }
 .mixfeedback span { box-shadow: 0 2px 7px rgba(82, 20, 43, .27); font-size: 14px; }
 .stagegrade { width: 170px; }
 
+
+
+.turn-hold {
+    position: absolute;
+    top: 345vh;
+    height: 190vh;
+    left: 0;
+    right: 0;
+    pointer-events: none;
+}
+.turn-still {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100vh;
+    height: 100vh;
+    margin-left: calc(55% - 50vh);
+    background: #fff4df;
+}
+@media (max-aspect-ratio: 1/1) {
+    .turn-still { margin-left: 0; width: 100%; }
+}
